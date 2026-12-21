@@ -1,0 +1,1960 @@
+{
+  "updated": "21 December 2026",
+  "movies": [
+    {
+      "t": "Avengers: Doomsday",
+      "ind": "Hollywood",
+      "lang": "English · Marvel",
+      "rel": "17 Dec 2026 (India)",
+      "relN": 20261217,
+      "running": true,
+      "h": 355,
+      "ghost": "A",
+      "budget": "~$400M",
+      "budgetS": "Reported; Disney hasn't confirmed",
+      "ww": "$975M",
+      "wwS": "Opening weekend, 2nd biggest ever",
+      "wwUSD": 975,
+      "ratio": 2.4,
+      "homeL": "North America",
+      "home": "$365M",
+      "homeS": "Biggest domestic opening in history",
+      "extraL": "India · 4 days",
+      "extra": "₹358.7 cr",
+      "extraS": "₹80.78 cr on Sunday alone",
+      "latest": "$180M opening day",
+      "verdict": "Record opening · Running",
+      "v": "run",
+      "note": "Second only to Endgame globally, and already close to the $1–1.25 billion analysts say it needs to break even. Reviews were divided, so the weekday hold is the real test.",
+      "src": "Collider",
+      "url": "https://collider.com/avengers-doomsday-1-billion-global-box-office-opening-weekend/",
+      "slug": "avengers-doomsday",
+      "poster": "avengers-doomsday",
+      "posterSource": "Nu Metro",
+      "posterSourceUrl": "https://sandbox.numetro.co.za/",
+      "trailer": {
+        "youtubeId": "Wb8Tq_HD4E8",
+        "channel": "Marvel Entertainment"
+      },
+      "reRelease": null,
+      "lastUpdated": "21 December 2026",
+      "daily": {
+        "start": "2026-12-17",
+        "days": [
+          126.5,
+          69.15,
+          80.5,
+          82.5
+        ],
+        "label": "India net",
+        "unit": "₹ cr",
+        "source": "Sacnilk figures reported by Popelyn / Box Office Index",
+        "sourceUrl": "https://popelyn.com/avengers-doomsday-box-office-collection/",
+        "note": "India net collection. Bollywood Hungama put Sunday slightly lower at ₹80.78 crore; ARMOVI keeps one tracker in this table so the running total stays consistent. Day 5 was still only a live estimate when this page was updated, so it is not shown as final."
+      }
+    },
+    {
+      "t": "Dune: Part Three",
+      "ind": "Hollywood",
+      "lang": "English · Warner Bros.",
+      "rel": "18 Dec 2026",
+      "relN": 20261218,
+      "running": true,
+      "h": 32,
+      "ghost": "D",
+      "budget": "~$270M",
+      "budgetS": "Some reports say $250M",
+      "ww": "$181M",
+      "wwS": "Opening weekend, 78 markets",
+      "wwUSD": 181,
+      "ratio": 0.67,
+      "homeL": "North America",
+      "home": "$78M",
+      "homeS": "3,602 theatres; below Part Two's $82.5M",
+      "extraL": "India net",
+      "extra": "₹24.25 cr",
+      "extraS": "Including ₹5 cr previews; 95% English",
+      "latest": "₹6.60 cr India, Sunday",
+      "verdict": "Running · Long road",
+      "v": "run",
+      "note": "Denis Villeneuve's biggest international opening ever at $103M, even without China. The budget is the problem: it needs several strong weeks, and Shah Rukh Khan's King is next in India.",
+      "src": "The Week",
+      "url": "http://www.theweek.in/news/entertainment/2026/12/21/dune-part-three-global-box-office-opening-weekend.html",
+      "slug": "dune-part-three",
+      "poster": "dune-part-three",
+      "posterSource": "Martin Cid",
+      "posterSourceUrl": "https://pt-pt.martincid.com/movies-pt-pt/cinema-2026-o-guia-definitivo-dos-filmes-imperdiveis/",
+      "trailer": {
+        "youtubeId": "uJqaGLmZpGo",
+        "channel": "Warner Bros."
+      },
+      "reRelease": null,
+      "lastUpdated": "21 December 2026",
+      "daily": {
+        "start": "2026-12-18",
+        "days": [
+          5.85,
+          6.8,
+          6.6
+        ],
+        "label": "India net",
+        "unit": "₹ cr",
+        "source": "Sacnilk figures reported by Times of India / Moneycontrol",
+        "sourceUrl": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/dune-part-three-box-office-collection-day-3-earnings-for-timothe-chalamets-latest-release-face-a-dip-over-the-weekend/articleshow/136909256.cms",
+        "note": "India net collection, with paid previews shown separately. The worldwide opening was $181 million.",
+        "previews": 5.0
+      }
+    },
+    {
+      "t": "Eetha",
+      "ind": "Bollywood",
+      "lang": "Hindi · Shraddha Kapoor",
+      "rel": "4 Dec 2026",
+      "relN": 20261204,
+      "running": true,
+      "h": 318,
+      "ghost": "E",
+      "budget": "₹85 cr",
+      "budgetS": "Trade estimate incl. P&A; not official",
+      "ww": "₹158.4 cr",
+      "wwS": "Worldwide gross, 17 days",
+      "wwUSD": 17.6,
+      "ratio": 1.86,
+      "homeL": "India net · 17 days",
+      "home": "₹121.15 cr",
+      "homeS": "Week 1 ₹53.65 cr · Week 2 ₹51.5 cr",
+      "extraL": "Day 17 · Sunday",
+      "extra": "₹7.00 cr",
+      "extraS": "Higher than its opening day",
+      "latest": "Beat Dune on Sunday",
+      "verdict": "Success · Running",
+      "v": "good",
+      "note": "The Lavani musical drama is behaving like a word-of-mouth hit: a ₹6 crore opening, a second week nearly as big as the first, and a 42.5% return on investment by day 17. Budget estimates vary widely between trackers.",
+      "src": "Koimoi",
+      "url": "https://www.koimoi.com/box-office/eetha-box-office-day-17-surpasses-border-2-to-become-the-8th-most-profitable-bollywood-film-of-2026/",
+      "slug": "eetha",
+      "poster": "eetha",
+      "posterSource": "Khabri Chachi",
+      "posterSourceUrl": "https://www.khabrichachi.com/article/eetha-teaser-shraddha-kapoor-trailer-release-date",
+      "trailer": {
+        "youtubeId": "nCa4BGy3MJ8",
+        "channel": "Maddock Films"
+      },
+      "reRelease": null,
+      "lastUpdated": "21 December 2026",
+      "daily": {
+        "start": "2026-12-04",
+        "days": [
+          6.0,
+          9.75,
+          13.0,
+          6.0,
+          7.25,
+          6.25,
+          5.5,
+          6.75,
+          12.0,
+          13.75,
+          5.25,
+          6.25,
+          5.0,
+          3.0,
+          3.5,
+          5.75,
+          7.0
+        ],
+        "label": "India net",
+        "unit": "₹ cr",
+        "source": "Sacnilk day-wise table",
+        "sourceUrl": "https://thefilmy.in/eetha-box-office-collection-day-wise/",
+        "note": "India net collection. Sacnilk's 17-day total is ₹122.00 crore net and ₹160.89 crore worldwide; Koimoi's headline total used in the summary cards is a little lower, which is normal between trackers."
+      },
+      "cardPoster": "eetha-card"
+    },
+    {
+      "t": "Ramayana: Part 1",
+      "ind": "Bollywood",
+      "lang": "Hindi · Ranbir Kapoor, Yash",
+      "rel": "5 Nov 2026",
+      "relN": 20261105,
+      "running": true,
+      "h": 44,
+      "ghost": "R",
+      "budget": "₹4,000 cr*",
+      "budgetS": "*Both parts together, incl. promotion",
+      "ww": "₹1,954 cr",
+      "wwS": "Worldwide gross, 46 days",
+      "wwUSD": 217,
+      "ratio": null,
+      "homeL": "India net · 46 days",
+      "home": "₹1,100.03 cr",
+      "homeS": "India gross ₹1,313.22 cr",
+      "extraL": "Overseas",
+      "extra": "₹640.75 cr",
+      "extraS": "Still adding on day 46",
+      "latest": "₹82 lakh, day 46",
+      "verdict": "Blockbuster run · Budget debated",
+      "v": "mix",
+      "note": "Crossed ₹1,000 crore net in India in 23 days and kept earning after its OTT premiere. No separate Part 1 budget has been published, so a return-on-budget figure would be misleading — Part 2 arrives Diwali 2028.",
+      "src": "NDTV Profit · Sacnilk",
+      "url": "https://www.ndtvprofit.com/entertainment/ramayana-box-office-collection-day-46-ranbirs-film-sees-46-jump-in-earnings-despite-ott-release-12491997",
+      "slug": "ramayana-part-1",
+      "poster": "ramayana-part-1",
+      "posterSource": "Trends News Stories",
+      "posterSourceUrl": "https://trendsnewsstories.com/ramayana-box-office-day-19-collection/",
+      "trailer": {
+        "youtubeId": "lNaSdnz2I8g",
+        "channel": "World Of Ramayana"
+      },
+      "reRelease": null,
+      "lastUpdated": "21 December 2026",
+      "daily": {
+        "start": "2026-11-05",
+        "days": [
+          64.85,
+          48.05,
+          69.8,
+          56.15,
+          107.5,
+          94.1,
+          70.65,
+          53.5,
+          48.1,
+          72.9,
+          75.0,
+          32.0,
+          28.6,
+          23.2,
+          19.35,
+          15.75,
+          27.65,
+          35.6,
+          12.7,
+          17.5,
+          9.5,
+          9.65,
+          8.45,
+          14.65,
+          17.5,
+          5.45,
+          6.75,
+          4.95,
+          4.4,
+          3.2,
+          6.45,
+          8.55,
+          2.45,
+          3.1,
+          2.2,
+          1.95,
+          2.05,
+          4.35,
+          5.1,
+          1.4,
+          1.7,
+          1.25,
+          0.3,
+          0.35,
+          0.56,
+          0.82
+        ],
+        "label": "India net",
+        "unit": "₹ cr",
+        "source": "Sacnilk",
+        "sourceUrl": "https://www.sacnilk.com/news/ramayana_part_1_2026_Box_Office_Collection_Day_Wise_Worldwide",
+        "note": "India net collection for every day of the run so far. Day 47 was still a live estimate when this page was updated, so the table ends with the last settled day."
+      }
+    },
+    {
+      "t": "Love Bite",
+      "ind": "South",
+      "lang": "Tamil · Santhanam",
+      "rel": "18 Dec 2026",
+      "relN": 20261218,
+      "running": true,
+      "h": 150,
+      "ghost": "L",
+      "budget": "~₹10 cr",
+      "budgetS": "Reported",
+      "ww": "₹9.9 cr",
+      "wwS": "India gross; overseas not reported",
+      "wwUSD": 1.1,
+      "ratio": 0.99,
+      "homeL": "India net · 3 days",
+      "home": "₹8.55 cr",
+      "homeS": "Grew every day of the weekend",
+      "extraL": "Day 3 · Sunday",
+      "extra": "₹3.17 cr",
+      "extraS": "Best day of its opening weekend",
+      "latest": "Third-biggest Indian film Sunday",
+      "verdict": "Running · Promising",
+      "v": "run",
+      "note": "A zombie horror-comedy that opened small against two Hollywood tentpoles and still climbed through the weekend — the pattern small Tamil films need for a profitable second week.",
+      "src": "Variety India",
+      "url": "https://varietyindia.com/box-office-weekend-winners-avengers-doomsday-breaks-records-dune-part-three-and-eetha-add-to-the-collections/",
+      "slug": "love-bite",
+      "poster": "love-bite",
+      "posterSource": "Filmibeat",
+      "posterSourceUrl": "https://www.filmibeat.com/tamil/upcoming-movies.html",
+      "trailer": {
+        "youtubeId": "k1tnE89PaxA",
+        "channel": "Think Music India"
+      },
+      "reRelease": null,
+      "lastUpdated": "21 December 2026",
+      "daily": {
+        "start": "2026-12-18",
+        "days": [
+          1.85,
+          3.0,
+          3.7
+        ],
+        "label": "India net",
+        "unit": "₹ cr",
+        "source": "Sacnilk figures reported by Popelyn / Filmibeat",
+        "sourceUrl": "https://www.filmibeat.com/tamil/news/2026/love-bite-box-office-collection-monday-test-is-santhanam-film-set-to-become-biggest-career-grosser-541927.html",
+        "note": "India net collection. Bollywood Hungama's Sunday count was lower at ₹3.17 crore; this table stays with Sacnilk throughout."
+      }
+    },
+    {
+      "t": "Idupu Kayitham",
+      "ind": "South",
+      "lang": "Telugu · Priyadarshi",
+      "rel": "11 Dec 2026",
+      "relN": 20261211,
+      "running": true,
+      "h": 190,
+      "ghost": "I",
+      "budget": "~₹16 cr",
+      "budgetS": "Reported",
+      "ww": "₹32–36 cr",
+      "wwS": "Trackers differ on overseas",
+      "wwUSD": 3.8,
+      "ratio": 2.1,
+      "homeL": "India net · 10 days",
+      "home": "₹26.21 cr",
+      "homeS": "₹8.01 cr in its second weekend",
+      "extraL": "Day 10 · Sunday",
+      "extra": "₹2.79 cr",
+      "extraS": "Stable against the big releases",
+      "latest": "Biggest 11 Dec release",
+      "verdict": "Success · Running",
+      "v": "good",
+      "note": "The rom-com has already passed its reported budget in India net alone, with a second weekend that held up remarkably well while Doomsday took most screens.",
+      "src": "Variety India",
+      "url": "https://varietyindia.com/box-office-weekend-winners-avengers-doomsday-breaks-records-dune-part-three-and-eetha-add-to-the-collections/",
+      "slug": "idupu-kayitham",
+      "poster": "idupu-kayitham",
+      "posterSource": "Box Office India 24",
+      "posterSourceUrl": "https://www.boxofficeindia24.com/movie/idupu-kayitham/box-office-collection",
+      "trailer": {
+        "youtubeId": "OXzG2r75T7I",
+        "channel": "Sukumar Writings"
+      },
+      "reRelease": null,
+      "lastUpdated": "21 December 2026",
+      "daily": {
+        "start": "2026-12-11",
+        "days": [
+          1.85,
+          3.65,
+          4.35,
+          2.5,
+          2.3,
+          2.05,
+          1.5,
+          2.0,
+          2.6,
+          3.41
+        ],
+        "label": "India net",
+        "unit": "₹ cr",
+        "source": "Sacnilk",
+        "sourceUrl": "https://www.sacnilk.com/news/Idupu_Kayitham_2026_Box_Office_Collection_Day_Wise_Worldwide",
+        "note": "India net collection. Sacnilk puts the worldwide total at ₹32.07 crore, while other trackers report a ₹32–36 crore range."
+      }
+    },
+    {
+      "t": "The Hunger Games: Sunrise on the Reaping",
+      "ind": "Hollywood",
+      "lang": "English · Lionsgate",
+      "rel": "20 Nov 2026",
+      "relN": 20261120,
+      "running": true,
+      "h": 18,
+      "ghost": "H",
+      "budget": "$150M",
+      "budgetS": "Reported, before marketing",
+      "ww": "$573.8M",
+      "wwS": "Worldwide, week 5",
+      "wwUSD": 574,
+      "ratio": 3.8,
+      "homeL": "North America",
+      "home": "$301.9M",
+      "homeS": "Losing screens to Doomsday and Dune",
+      "extraL": "Overseas",
+      "extra": "$271.9M",
+      "extraS": "Passed Mockingjay – Part 2",
+      "latest": "~$6M weekend, −55%",
+      "verdict": "Hit · Running",
+      "v": "good",
+      "note": "The Haymitch prequel beat the entire run of the previous Hunger Games film in under two weeks and sits near 3.8× its production budget.",
+      "src": "ComingSoon · Box Office Mojo",
+      "url": "https://www.comingsoon.net/movies/news/2249207-hunger-games-jennifer-lawrence-573m-movie-box-office-drop",
+      "slug": "hunger-games-sunrise-on-the-reaping",
+      "poster": "hunger-games-sunrise-on-the-reaping",
+      "posterSource": "Cineamo",
+      "posterSourceUrl": "https://www.cineamo.com/en-CH/movies/the-hunger-games-sunrise-on-the-reaping",
+      "trailer": {
+        "youtubeId": "lYXtL5TreOE",
+        "channel": "Lionsgate Movies"
+      },
+      "reRelease": null,
+      "lastUpdated": "21 December 2026",
+      "tables": [
+        {
+          "heading": "Weekend-wise box office collection",
+          "intro": "Hollywood studios report this film by weekend rather than publishing a settled India day-wise table, so ARMOVI shows the verified weekend figures instead of inventing daily splits.",
+          "columns": [
+            "Weekend",
+            "Dates",
+            "North America",
+            "Worldwide total"
+          ],
+          "rows": [
+            [
+              "Weekend 1",
+              "20–22 Nov 2026",
+              "$119M",
+              "$224M"
+            ],
+            [
+              "Weekend 2",
+              "27–29 Nov 2026",
+              "$56.2M",
+              "$419M"
+            ],
+            [
+              "Weekend 3",
+              "4–6 Dec 2026",
+              "$22.1M",
+              "$502M"
+            ],
+            [
+              "Weekend 4",
+              "11–13 Dec 2026",
+              "$13.4M",
+              "$555M"
+            ],
+            [
+              "Weekend 5",
+              "18–20 Dec 2026",
+              "~$6.0M (est.)",
+              "$573.8M"
+            ]
+          ],
+          "source": "The Numbers / Box Office Mojo figures via ReelMatrix",
+          "sourceUrl": "https://www.reelmatrix.com/box-office/the-hunger-games-sunrise-on-the-reaping/",
+          "note": "Weekend 5 North America was still an estimate on 21 December. New weekends will be added here while the film stays in cinemas."
+        }
+      ]
+    },
+    {
+      "t": "Vrushakarma",
+      "ind": "South",
+      "lang": "Telugu",
+      "rel": "4 Dec 2026",
+      "relN": 20261204,
+      "running": true,
+      "h": 262,
+      "ghost": "V",
+      "budget": "Not reported",
+      "budgetS": "No confirmed figure found",
+      "ww": "₹73.89 cr",
+      "wwS": "Worldwide, 17 days",
+      "wwUSD": 8.2,
+      "ratio": null,
+      "homeL": "India net · 17 days",
+      "home": "₹52.09 cr",
+      "homeS": "Second in the 4 December race",
+      "extraL": "Day 17",
+      "extra": "₹0.70 cr",
+      "extraS": "Week 3, screens shrinking",
+      "latest": "Past ₹73 cr worldwide",
+      "verdict": "Running",
+      "v": "run",
+      "note": "A solid Telugu run in a crowded December, now winding down as the Christmas releases take over screens.",
+      "src": "Box Office Tracker",
+      "url": "https://www.skyroketproductions.com/articles/box-office-tracker",
+      "slug": "vrushakarma",
+      "poster": "vrushakarma",
+      "posterSource": "IdleBrain",
+      "posterSourceUrl": "https://www.idlebrain.com/news/today/vrushakarma-glimpse-march5.html",
+      "trailer": {
+        "youtubeId": "R3AzRsIqxb0",
+        "channel": "Sri Venkateswara Cine Chitra"
+      },
+      "reRelease": null,
+      "lastUpdated": "21 December 2026",
+      "daily": {
+        "start": "2026-12-04",
+        "days": [
+          9.1,
+          9.1,
+          9.85,
+          3.65,
+          3.4,
+          2.65,
+          2.3,
+          1.7,
+          2.75,
+          2.7,
+          1.0,
+          0.95,
+          0.78,
+          0.46,
+          0.43,
+          0.57,
+          0.7
+        ],
+        "label": "India net",
+        "unit": "₹ cr",
+        "source": "Sacnilk",
+        "sourceUrl": "https://www.sacnilk.com/news/Vrushakarma_2026_Box_Office_Collection_Day_Wise_Worldwide",
+        "note": "India net collection. Sacnilk's worldwide total after 17 days is ₹72.43 crore; the summary tracker reports ₹73.89 crore."
+      }
+    },
+    {
+      "t": "Mayan — Beyond The Shadows",
+      "ind": "South",
+      "lang": "Malayalam",
+      "rel": "3 Dec 2026",
+      "relN": 20261203,
+      "running": true,
+      "h": 220,
+      "ghost": "M",
+      "budget": "Not reported",
+      "budgetS": "No confirmed figure found",
+      "ww": "₹69.15 cr",
+      "wwS": "Worldwide, 18 days",
+      "wwUSD": 7.7,
+      "ratio": null,
+      "homeL": "India net · 18 days",
+      "home": "₹34.29 cr",
+      "homeS": "Overseas nearly matches India",
+      "extraL": "Day 18",
+      "extra": "₹0.85 cr",
+      "extraS": "Still holding in week 3",
+      "latest": "Past ₹69 cr worldwide",
+      "verdict": "Running",
+      "v": "run",
+      "note": "Typical Malayalam economics: the diaspora markets contribute about half the worldwide total, which is why these films travel so well on modest budgets.",
+      "src": "Box Office Tracker",
+      "url": "https://www.skyroketproductions.com/articles/box-office-tracker",
+      "slug": "mayan-beyond-the-shadows",
+      "poster": "mayan-beyond-the-shadows",
+      "posterSource": "DesiFilmy",
+      "posterSourceUrl": "https://desifilmy.com/hi/ananya-pandays-bae-is-back-call-me-bae-season-2-streams-december-17-with-shruti-haasan-joining-the-chaos-2/",
+      "trailer": {
+        "youtubeId": "Y488C2KfdmQ",
+        "channel": "Universal Music South"
+      },
+      "reRelease": null,
+      "lastUpdated": "21 December 2026",
+      "daily": {
+        "start": "2026-12-03",
+        "days": [
+          3.0,
+          3.05,
+          4.3,
+          5.0,
+          2.65,
+          2.35,
+          1.75,
+          1.45,
+          1.65,
+          2.4,
+          2.25,
+          0.75,
+          0.67,
+          0.53,
+          0.44,
+          0.52,
+          0.68,
+          0.85
+        ],
+        "label": "India net",
+        "unit": "₹ cr",
+        "source": "Sacnilk",
+        "sourceUrl": "https://www.sacnilk.com/movie/Mayan__Beyond_The_Shadows_2026",
+        "note": "India net collection. Overseas markets contribute close to half of the ₹69.15 crore worldwide total."
+      }
+    },
+    {
+      "t": "Maatrubhumi: May War Rest in Peace",
+      "ind": "Bollywood",
+      "lang": "Hindi",
+      "rel": "4 Dec 2026",
+      "relN": 20261204,
+      "running": true,
+      "h": 210,
+      "ghost": "M",
+      "budget": "Not reported",
+      "budgetS": "No confirmed figure found",
+      "ww": "₹54.97 cr",
+      "wwS": "Worldwide, 17 days",
+      "wwUSD": 6.1,
+      "ratio": null,
+      "homeL": "India net · 17 days",
+      "home": "₹35.47 cr",
+      "homeS": "Trailing the 4 December race",
+      "extraL": "Day 17",
+      "extra": "₹0.11 cr",
+      "extraS": "Collections now very small",
+      "latest": "Week 3, fading",
+      "verdict": "Running · Weak hold",
+      "v": "mix",
+      "note": "Released the same day as Eetha and never recovered the screens it lost — by day 17 it was earning a fraction of its rival's Sunday.",
+      "src": "Box Office Tracker",
+      "url": "https://www.skyroketproductions.com/articles/box-office-tracker",
+      "slug": "maatrubhumi-may-war-rest-in-peace",
+      "poster": "maatrubhumi-may-war-rest-in-peace",
+      "posterSource": "Bollywood MDB",
+      "posterSourceUrl": "https://www.bollywoodmdb.com/movies/action-2026",
+      "trailer": {
+        "youtubeId": "fA8-gXDoAk8",
+        "channel": "Salman Khan Films"
+      },
+      "reRelease": null,
+      "lastUpdated": "21 December 2026",
+      "daily": {
+        "start": "2026-12-04",
+        "days": [
+          6.75,
+          7.0,
+          7.75,
+          2.5,
+          2.5,
+          1.75,
+          1.6,
+          0.9,
+          1.25,
+          1.4,
+          0.55,
+          0.6,
+          0.5,
+          0.15,
+          0.07,
+          0.09,
+          0.11
+        ],
+        "label": "India net",
+        "unit": "₹ cr",
+        "source": "Sacnilk",
+        "sourceUrl": "https://www.sacnilk.com/quicknews/Battle_of_Galwan_2026_Box_Office_Collection_Day_17",
+        "note": "India net collection. Sacnilk still files the film under its earlier title, Battle of Galwan."
+      }
+    },
+    {
+      "t": "Spider-Man: Brand New Day",
+      "ind": "Hollywood",
+      "lang": "English · Tom Holland",
+      "rel": "31 Jul 2026",
+      "relN": 20260731,
+      "running": false,
+      "h": 0,
+      "ghost": "S",
+      "budget": "$225–275M",
+      "budgetS": "Reported range",
+      "ww": "$2.54B",
+      "wwS": "Biggest film of 2026",
+      "wwUSD": 2540,
+      "ratio": 9.5,
+      "homeL": "Worldwide",
+      "home": "$2,539.9M",
+      "homeS": "137 days in cinemas",
+      "extraL": "Opening",
+      "extra": "$360M domestic",
+      "extraS": "Record until Doomsday broke it",
+      "latest": "Re-release $8.89M",
+      "verdict": "All-time blockbuster",
+      "v": "good",
+      "note": "More than twice the year's third-biggest film. Doomsday would need an extraordinary hold to come close, which tells you how big this run was. Sony also brought it back on 4 December in an extended cut, and that re-release added another $8.89 million in the US and Canada through 17 December — it has its own page below, so the two runs don't get mixed together.",
+      "src": "WION",
+      "url": "https://www.wionews.com/photos/yearender-2026-hollywood-s-biggest-box-office-blockbusters-from-the-odyssey-to-spider-man-brand-new-day-movies-that-ruled-the-big-screen-1797358852433",
+      "slug": "spider-man-brand-new-day",
+      "poster": "spider-man-brand-new-day",
+      "posterSource": "Tyrell Herald",
+      "posterSourceUrl": "https://tyrellherald.com/fr/cine/",
+      "trailer": {
+        "youtubeId": "8TZMtslA3UY",
+        "channel": "Spider-Man"
+      },
+      "reRelease": {
+        "releaseDate": "4 December 2026",
+        "releaseDateShort": "4 Dec 2026",
+        "relN": 20261204,
+        "running": false,
+        "billedAs": "Spider-Man: [Brand New] Brand New Day",
+        "total": "$8.89M",
+        "totalNote": "Added in the US & Canada, 4–17 December 2026 · Box Office Mojo",
+        "description": "Spider-Man: Brand New Day re-release box office collection: the extended cut added $8.89M in the US & Canada from 4 to 17 December 2026, after a $5.0M opening weekend from 2,239 cinemas, lifting the domestic total to $967.98M. France and US dates, the India position and named sources on ARMOVI.",
+        "summary": "Sony brought Spider-Man: Brand New Day back as an extended cut, billed as “Spider-Man: [Brand New] Brand New Day” — France on 2 December 2026, then about 2,200 US cinemas on 4 December, with about seven extra minutes and two new post-credit scenes. It opened to $5.0 million from 2,239 cinemas over 4–6 December, fifth place, and had added $8.89 million in the US and Canada by 17 December, taking the combined domestic total to $967.98 million. No India re-release date had been announced. ARMOVI missed this run in its first update; the re-release now has its own page, with the original total, the re-release addition and the combined total kept clearly apart.",
+        "faqAnswer": "Yes. An extended cut billed as “Spider-Man: [Brand New] Brand New Day” opened in France on 2 December 2026 and in about 2,200 US cinemas on 4 December. It took $5.0 million over its opening weekend and $8.89 million in the US and Canada through 17 December, and it has its own ARMOVI page. No India date had been announced as of 22 December 2026.",
+        "note": "This was a real second run, not a few leftover screens. Sony's extended cut, billed as “Spider-Man: [Brand New] Brand New Day”, adds about seven minutes and two new post-credit scenes that lead into Avengers: Doomsday. It opened in France on 2 December 2026, then expanded into about 2,200 US cinemas on Friday 4 December with no previews — a film that had dwindled to a handful of screens was suddenly back in the top five, fifth place with $5,005,119 from 2,239 cinemas over 4–6 December. A second weekend of $1,696,878 followed, and with the weekdays in between the extended cut had added $8,891,801 in the US and Canada by 17 December.",
+        "note2": "ARMOVI keeps this run on its own page for a simple reason: the worldwide total on the original page already covers December. Adding $8.89 million to that $2.54 billion would count the same tickets twice. The tables below therefore show the domestic position before the re-release, what the re-release added, and the combined total, each with its date and tracker. India isn't part of this run at all — no India date for the extended cut had been announced as of 22 December 2026.",
+        "trailerNote": "Sony's extended-cut promo was a short social clip, and ARMOVI couldn't find an official re-release trailer on the Sony or Spider-Man YouTube channels as of 22 December 2026, so the player above is the official trailer from the original release.",
+        "glanceStats": [
+          [
+            "Opening weekend",
+            "$5.0M",
+            "4–6 December · 2,239 cinemas · fifth place"
+          ],
+          [
+            "Before the re-release",
+            "$959.08M",
+            "US & Canada through 3 December"
+          ],
+          [
+            "Combined domestic",
+            "$967.98M",
+            "Through 17 December · Box Office Mojo"
+          ],
+          [
+            "Combined worldwide",
+            "$2.54B",
+            "WION total · already includes December"
+          ],
+          [
+            "India",
+            "₹501.03 cr",
+            "Net, original run only · Sacnilk · no India re-release"
+          ]
+        ],
+        "collectionHeading": "Re-release collection, weekend by weekend",
+        "collectionIntro": "The extended cut only, from the tracker's own weekend charts. ARMOVI shows the reported weekends and the settled running total — no day-wise splits have been guessed to fill the gaps.",
+        "tables": [
+          {
+            "heading": "The extended cut in US and Canadian cinemas",
+            "intro": "From a handful of screens to fifth place in one weekend, two weeks before Doomsday took the big rooms.",
+            "columns": [
+              "Stage",
+              "Collection",
+              "Note"
+            ],
+            "rows": [
+              [
+                "4–6 Dec",
+                "$5,005,119",
+                "Opening weekend · fifth place · 2,239 cinemas · $2,235 per cinema · combined domestic $964,088,523"
+              ],
+              [
+                "11–13 Dec",
+                "$1,696,878",
+                "Second weekend · eleventh place · 2,064 cinemas · down 66.1% · combined domestic $967,330,814"
+              ],
+              [
+                "4–17 Dec",
+                "$8,891,801",
+                "The whole reported stretch, weekdays included · combined domestic $967,975,205"
+              ]
+            ],
+            "note": "Box Office Pro and the Associated Press/Rentrak reporting put the opening weekend at about $5 million in fifth place; Box Office Mojo's own chart gives the exact $5,005,119, so this table stays with Mojo. The $8,891,801 is Mojo's domestic total through 17 December ($967,975,205) minus its total through 3 December ($959,083,404), the day before the extended cut opened. The film isn't listed in Mojo's 18–20 December weekend chart, so 17 December is the last settled domestic figure used here. France opened the cut on 2 December; the charts used here don't carry a separate French figure, so none is shown.",
+            "source": "Box Office Mojo",
+            "sourceUrl": "https://www.boxofficemojo.com/weekend/2026W49/",
+            "sources": [
+              {
+                "label": "Box Office Mojo · weekend 4–6 December",
+                "url": "https://www.boxofficemojo.com/weekend/2026W49/"
+              },
+              {
+                "label": "Box Office Mojo · weekend 11–13 December",
+                "url": "https://www.boxofficemojo.com/weekend/2026W50/"
+              },
+              {
+                "label": "Box Office Mojo · week 11–17 December",
+                "url": "https://www.boxofficemojo.com/weekly/2026W50/?ref_=bo_rl_table_5"
+              },
+              {
+                "label": "Box Office Mojo · weekend 18–20 December",
+                "url": "https://www.boxofficemojo.com/weekend/2026W51/?ref_=bo_wey_table_2"
+              },
+              {
+                "label": "9to5marvel, citing Box Office Pro",
+                "url": "https://www.9to5marvel.com/spider-man-brand-new-day/"
+              }
+            ]
+          },
+          {
+            "heading": "How the totals add up",
+            "intro": "Original run, re-release addition and combined total, kept apart so nothing gets counted twice.",
+            "columns": [
+              "Stage",
+              "Collection",
+              "Note"
+            ],
+            "rows": [
+              [
+                "Before re-release",
+                "$959.08M",
+                "US & Canada through 3 December 2026 · Box Office Mojo"
+              ],
+              [
+                "+ Re-release",
+                "$8.89M",
+                "4–17 December, US & Canada · the opening weekend alone was $5.0M"
+              ],
+              [
+                "= Combined domestic",
+                "$967.98M",
+                "Through 17 December · $967,975,205 · Box Office Mojo"
+              ],
+              [
+                "Worldwide combined",
+                "$2,539.9M",
+                "ARMOVI's WION total from the 21 December update · it already includes December, so the $8.89M isn't added again · other trackers range from about $2.506B to $2.54B by date"
+              ],
+              [
+                "India, original only",
+                "₹501.03 cr net",
+                "₹599.29 cr gross · Sacnilk · no India re-release date announced"
+              ]
+            ],
+            "note": "Trackers don't agree to the last million on a film this size, and their totals were taken on different dates. Each line above names its tracker and date instead of blending them into one false-precision number.",
+            "source": "Box Office Mojo",
+            "sourceUrl": "https://www.boxofficemojo.com/weekly/2026W50/?ref_=bo_rl_table_5",
+            "sources": [
+              {
+                "label": "Box Office Mojo · domestic through 17 December",
+                "url": "https://www.boxofficemojo.com/weekly/2026W50/?ref_=bo_rl_table_5"
+              },
+              {
+                "label": "WION · worldwide total",
+                "url": "https://www.wionews.com/photos/yearender-2026-hollywood-s-biggest-box-office-blockbusters-from-the-odyssey-to-spider-man-brand-new-day-movies-that-ruled-the-big-screen-1797358852433"
+              },
+              {
+                "label": "Sacnilk · India",
+                "url": "https://www.sacnilk.com/latest-boxoffice-collection/hindi-movies-2026"
+              }
+            ]
+          }
+        ],
+        "faq": [
+          [
+            "What is the Spider-Man: Brand New Day re-release box office collection?",
+            "The extended cut added $8,891,801 in the US and Canada between 4 and 17 December 2026, per Box Office Mojo. Its opening weekend, 4–6 December, was $5,005,119 from 2,239 cinemas, which put it fifth for the weekend; the second weekend brought $1,696,878."
+          ],
+          [
+            "When was Spider-Man: Brand New Day re-released, and what's new in it?",
+            "France got it first, on 2 December 2026, and it opened in about 2,200 US cinemas on 4 December with no previews. Sony billed the extended cut as “Spider-Man: [Brand New] Brand New Day”; it adds about seven minutes of footage and two new post-credit scenes that set up Avengers: Doomsday."
+          ],
+          [
+            "Did the re-release come to India?",
+            "No India date had been announced as of 22 December 2026, in cinemas or otherwise, so there is no India re-release collection. India's figure stays the original run's ₹501.03 crore net and ₹599.29 crore gross, per Sacnilk."
+          ],
+          [
+            "What is the combined total now?",
+            "$967,975,205 in the US and Canada through 17 December 2026 (Box Office Mojo), up from $959,083,404 before the extended cut. Worldwide, ARMOVI keeps WION's $2,539.9 million, which already covers December; other trackers range from about $2.506 billion to $2.54 billion depending on the date."
+          ],
+          [
+            "What was the budget of Spider-Man: Brand New Day?",
+            "$225–275 million, a reported range rather than a studio-confirmed figure. A re-release doesn't carry a production budget of its own, which is why this page doesn't show a return-on-budget ratio for the extended cut."
+          ]
+        ],
+        "sources": [
+          {
+            "label": "Box Office Mojo · weekend 4–6 December 2026",
+            "url": "https://www.boxofficemojo.com/weekend/2026W49/"
+          },
+          {
+            "label": "Box Office Mojo · weekend 11–13 December 2026",
+            "url": "https://www.boxofficemojo.com/weekend/2026W50/"
+          },
+          {
+            "label": "Box Office Mojo · week 11–17 December 2026",
+            "url": "https://www.boxofficemojo.com/weekly/2026W50/?ref_=bo_rl_table_5"
+          },
+          {
+            "label": "9to5marvel · dates, extended cut and Box Office Pro weekend",
+            "url": "https://www.9to5marvel.com/spider-man-brand-new-day/"
+          },
+          {
+            "label": "Sacnilk · India net and gross",
+            "url": "https://www.sacnilk.com/latest-boxoffice-collection/hindi-movies-2026"
+          },
+          {
+            "label": "WION · worldwide total",
+            "url": "https://www.wionews.com/photos/yearender-2026-hollywood-s-biggest-box-office-blockbusters-from-the-odyssey-to-spider-man-brand-new-day-movies-that-ruled-the-big-screen-1797358852433"
+          }
+        ],
+        "scope": "US & Canada",
+        "cardLabel": "US re-release",
+        "periodShort": "4–17 Dec 2026",
+        "searchTotal": "$8.89M US"
+      },
+      "lastUpdated": "22 December 2026",
+      "tables": [
+        {
+          "heading": "Verified collection milestones",
+          "intro": "The checked numbers that define this theatrical run.",
+          "columns": [
+            "Stage",
+            "Collection",
+            "Note"
+          ],
+          "rows": [
+            [
+              "North America opening",
+              "$360M",
+              "A record until Doomsday"
+            ],
+            [
+              "Worldwide combined",
+              "$2,539.9M",
+              "Biggest film of 2026 · already includes the December re-release period"
+            ],
+            [
+              "Theatrical run",
+              "137 days",
+              "As reported by WION · the 4–17 December re-release is tracked separately below"
+            ]
+          ],
+          "source": "WION",
+          "sourceUrl": "https://www.wionews.com/photos/yearender-2026-hollywood-s-biggest-box-office-blockbusters-from-the-odyssey-to-spider-man-brand-new-day-movies-that-ruled-the-big-screen-1797358852433",
+          "note": "Hollywood trackers publish this run mainly through weekend and closing totals; a settled public day-wise archive was not available from the source used, so no daily splits have been invented. Because this worldwide total already covers December, ARMOVI does not add the re-release's $8.89 million on top of it — that would count the same tickets twice. Other trackers put the worldwide total between about $2.506 billion and $2.54 billion, depending on the tracker and the date."
+        },
+        {
+          "heading": "India collection",
+          "intro": "The highest-grossing Hollywood film ever in India, and the only one past ₹500 crore net.",
+          "columns": [
+            "Measure",
+            "Collection",
+            "Note"
+          ],
+          "rows": [
+            [
+              "India net",
+              "₹501.03 cr",
+              "All languages combined"
+            ],
+            [
+              "India gross",
+              "₹599.29 cr",
+              "Before tax is taken out"
+            ],
+            [
+              "Hindi net",
+              "₹181.24 cr",
+              "The dubbed Hindi version alone"
+            ]
+          ],
+          "source": "Sacnilk (figures till 19 December 2026)",
+          "sourceUrl": "https://www.sacnilk.com/latest-boxoffice-collection/hindi-movies-2026",
+          "note": "Original run only: no India date for the December extended cut had been announced as of 22 December 2026, so there is no India re-release collection to add. Some trackers differ from Sacnilk on this film; this table stays with Sacnilk throughout."
+        }
+      ]
+    },
+    {
+      "t": "The Odyssey",
+      "ind": "Hollywood",
+      "lang": "English · Christopher Nolan",
+      "rel": "17 Jul 2026",
+      "relN": 20260717,
+      "running": false,
+      "h": 205,
+      "ghost": "O",
+      "budget": "$250M",
+      "budgetS": "Reported production budget",
+      "ww": "$1.81B",
+      "wwS": "Nolan's biggest film ever",
+      "wwUSD": 1811,
+      "ratio": 7.2,
+      "homeL": "Worldwide",
+      "home": "$1.811B",
+      "homeS": "Universal's biggest release ever",
+      "extraL": "Format",
+      "extra": "Shot on IMAX film",
+      "extraS": "Premium screens drove the hold",
+      "latest": "Run largely complete",
+      "verdict": "Blockbuster",
+      "v": "good",
+      "note": "An ancient epic with Matt Damon as Odysseus, sold as a theatrical event rather than content — and audiences treated it that way for months.",
+      "src": "WION",
+      "url": "https://www.wionews.com/photos/yearender-2026-hollywood-s-biggest-box-office-blockbusters-from-the-odyssey-to-spider-man-brand-new-day-movies-that-ruled-the-big-screen-1797358852433",
+      "slug": "the-odyssey",
+      "poster": "the-odyssey",
+      "posterSource": "Deep Focus Review",
+      "posterSourceUrl": "https://www.deepfocusreview.com/reviews/the-odyssey/",
+      "trailer": {
+        "youtubeId": "f_bKjZeJBBI",
+        "channel": "Universal Pictures"
+      },
+      "reRelease": null,
+      "lastUpdated": "21 December 2026",
+      "tables": [
+        {
+          "heading": "Verified collection milestones",
+          "intro": "The checked numbers that define this theatrical run.",
+          "columns": [
+            "Stage",
+            "Collection",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Worldwide closing",
+              "$1.811B",
+              "Universal's biggest release ever"
+            ],
+            [
+              "Production budget",
+              "$250M",
+              "Reported"
+            ],
+            [
+              "Format",
+              "IMAX film",
+              "Premium screens drove the hold"
+            ]
+          ],
+          "source": "WION",
+          "sourceUrl": "https://www.wionews.com/photos/yearender-2026-hollywood-s-biggest-box-office-blockbusters-from-the-odyssey-to-spider-man-brand-new-day-movies-that-ruled-the-big-screen-1797358852433",
+          "note": "A settled public day-wise archive was not available from the source used. This page keeps the verified closing position rather than estimating individual days."
+        }
+      ]
+    },
+    {
+      "t": "Toy Story 5",
+      "ind": "Hollywood",
+      "lang": "English · Pixar",
+      "rel": "19 Jun 2026",
+      "relN": 20260619,
+      "running": false,
+      "h": 196,
+      "ghost": "T",
+      "budget": "~$250M",
+      "budgetS": "Reported",
+      "ww": "$1.15B",
+      "wwS": "Third billion-dollar Toy Story",
+      "wwUSD": 1150,
+      "ratio": 4.6,
+      "homeL": "Worldwide",
+      "home": "$1,149.5M",
+      "homeS": "Biggest film in the franchise",
+      "extraL": "Franchise",
+      "extra": "Past $4B total",
+      "extraS": "First animated series to do it thrice",
+      "latest": "Run complete",
+      "verdict": "Blockbuster",
+      "v": "good",
+      "note": "Animation supplied two of the year's five billion-dollar films, alongside The Super Mario Galaxy Movie.",
+      "src": "WION",
+      "url": "https://www.wionews.com/photos/yearender-2026-hollywood-s-biggest-box-office-blockbusters-from-the-odyssey-to-spider-man-brand-new-day-movies-that-ruled-the-big-screen-1797358852433",
+      "slug": "toy-story-5",
+      "poster": "toy-story-5",
+      "posterSource": "Disney Malaysia",
+      "posterSourceUrl": "https://www.disney.my/movies",
+      "trailer": {
+        "youtubeId": "c51ND9Hdbw0",
+        "channel": "Pixar"
+      },
+      "reRelease": null,
+      "lastUpdated": "21 December 2026",
+      "tables": [
+        {
+          "heading": "Verified collection milestones",
+          "intro": "The checked numbers that define this theatrical run.",
+          "columns": [
+            "Stage",
+            "Collection",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Worldwide closing",
+              "$1,149.5M",
+              "Biggest Toy Story film"
+            ],
+            [
+              "Franchise total",
+              "Past $4B",
+              "Three billion-dollar entries"
+            ],
+            [
+              "Production budget",
+              "~$250M",
+              "Reported"
+            ]
+          ],
+          "source": "WION",
+          "sourceUrl": "https://www.wionews.com/photos/yearender-2026-hollywood-s-biggest-box-office-blockbusters-from-the-odyssey-to-spider-man-brand-new-day-movies-that-ruled-the-big-screen-1797358852433",
+          "note": "A settled public day-wise archive was not available from the source used, so ARMOVI shows the checked milestones only."
+        }
+      ]
+    },
+    {
+      "t": "Michael",
+      "ind": "Hollywood",
+      "lang": "English · Jaafar Jackson",
+      "rel": "2026",
+      "relN": 20260424,
+      "running": false,
+      "h": 285,
+      "ghost": "M",
+      "budget": "$155–200M",
+      "budgetS": "Reported range",
+      "ww": "$1.03B",
+      "wwS": "First biopic ever past $1 billion",
+      "wwUSD": 1030,
+      "ratio": 5.8,
+      "homeL": "Worldwide",
+      "home": "~$1.03B",
+      "homeS": "Biggest film in Lionsgate's history",
+      "extraL": "Director",
+      "extra": "Antoine Fuqua",
+      "extraS": "Jaafar Jackson plays his own uncle",
+      "latest": "Run complete",
+      "verdict": "Blockbuster",
+      "v": "good",
+      "note": "Mixed reviews didn't matter at all. The Michael Jackson biopic became the first biographical film to cross a billion dollars worldwide.",
+      "src": "WION",
+      "url": "https://www.wionews.com/photos/yearender-2026-hollywood-s-biggest-box-office-blockbusters-from-the-odyssey-to-spider-man-brand-new-day-movies-that-ruled-the-big-screen-1797358852433",
+      "slug": "michael",
+      "poster": "michael",
+      "posterSource": "Tom + Lorenzo",
+      "posterSourceUrl": "https://tomandlorenzo.com/2026/02/michael-starring-jaafar-jackson-and-colman-domingo-official-trailer-poster-and-new-images/",
+      "trailer": {
+        "youtubeId": "mbtgEE6rkxw",
+        "channel": "Lionsgate Movies"
+      },
+      "reRelease": null,
+      "lastUpdated": "21 December 2026",
+      "tables": [
+        {
+          "heading": "Verified collection milestones",
+          "intro": "The checked numbers that define this theatrical run.",
+          "columns": [
+            "Stage",
+            "Collection",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Worldwide closing",
+              "~$1.03B",
+              "First biopic past $1 billion"
+            ],
+            [
+              "Studio record",
+              "Lionsgate's biggest film",
+              ""
+            ],
+            [
+              "Production budget",
+              "$155–200M",
+              "Reported range"
+            ]
+          ],
+          "source": "WION",
+          "sourceUrl": "https://www.wionews.com/photos/yearender-2026-hollywood-s-biggest-box-office-blockbusters-from-the-odyssey-to-spider-man-brand-new-day-movies-that-ruled-the-big-screen-1797358852433",
+          "note": "A settled public day-wise archive was not available from the source used, so no daily figures have been guessed."
+        }
+      ]
+    },
+    {
+      "t": "The Super Mario Galaxy Movie",
+      "ind": "Hollywood",
+      "lang": "English · Animation",
+      "rel": "1 Apr 2026",
+      "relN": 20260401,
+      "running": false,
+      "h": 130,
+      "ghost": "M",
+      "budget": "$110M",
+      "budgetS": "Reported production budget",
+      "ww": "$1.013B",
+      "wwS": "First billion-dollar film of 2026",
+      "wwUSD": 1013,
+      "ratio": 9.2,
+      "homeL": "North America",
+      "home": "$429.8M",
+      "homeS": "42% of the worldwide total",
+      "extraL": "Opening",
+      "extra": "$372.6M worldwide",
+      "extraS": "Biggest global opening until December",
+      "latest": "Run complete",
+      "verdict": "Blockbuster",
+      "v": "good",
+      "note": "Crossed a billion on 7 June, on less than a third of Doomsday's budget. Family animation remains Hollywood's most reliable return on investment.",
+      "src": "WION · Box Office Mojo",
+      "url": "https://www.wionews.com/photos/yearender-2026-hollywood-s-biggest-box-office-blockbusters-from-the-odyssey-to-spider-man-brand-new-day-movies-that-ruled-the-big-screen-1797358852433",
+      "slug": "super-mario-galaxy-movie",
+      "poster": "super-mario-galaxy-movie",
+      "posterSource": "Cinema Issy Cœur de Ville",
+      "posterSourceUrl": "https://www.commerces-issycoeurdeville.com/cinema/321820-novocaine",
+      "trailer": {
+        "youtubeId": "LX9kXRRJlPw",
+        "channel": "Nintendo of America"
+      },
+      "reRelease": null,
+      "lastUpdated": "21 December 2026",
+      "tables": [
+        {
+          "heading": "Verified collection milestones",
+          "intro": "The checked numbers that define this theatrical run.",
+          "columns": [
+            "Stage",
+            "Collection",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Worldwide opening",
+              "$372.6M",
+              "Biggest global opening until December"
+            ],
+            [
+              "Crossed $1 billion",
+              "7 June 2026",
+              "First billion-dollar film of 2026"
+            ],
+            [
+              "North America",
+              "$429.8M",
+              "42% of worldwide"
+            ],
+            [
+              "Worldwide closing",
+              "$1.013B",
+              "Budget $110M"
+            ]
+          ],
+          "source": "WION · Box Office Mojo",
+          "sourceUrl": "https://www.wionews.com/photos/yearender-2026-hollywood-s-biggest-box-office-blockbusters-from-the-odyssey-to-spider-man-brand-new-day-movies-that-ruled-the-big-screen-1797358852433",
+          "note": "The opening and closing milestones are verified; a complete settled day-wise table was not available from the source used."
+        }
+      ]
+    },
+    {
+      "t": "Dhurandhar: The Revenge",
+      "ind": "Bollywood",
+      "lang": "Hindi · Ranveer Singh",
+      "rel": "19 Mar 2026",
+      "relN": 20260319,
+      "running": false,
+      "h": 8,
+      "ghost": "D",
+      "budget": "₹250–255 cr*",
+      "budgetS": "*Both parts shot together",
+      "ww": "₹1,813 cr",
+      "wwS": "Sacnilk; Hungama says ₹1,852 cr",
+      "wwUSD": 201,
+      "ratio": 7.2,
+      "homeL": "India net",
+      "home": "₹1,149.30 cr",
+      "homeS": "Most ever for a Hindi film at home",
+      "extraL": "Opening",
+      "extra": "₹102.55 cr day 1",
+      "extraS": "Plus ₹43 cr paid previews",
+      "latest": "101-day run",
+      "verdict": "All-time blockbuster",
+      "v": "good",
+      "note": "The first Bollywood film past ₹1,000 crore net in India, and the two Dhurandhar films together crossed ₹3,100 crore worldwide within a year — without releasing in Pakistan or the Gulf.",
+      "src": "ETV Bharat · Sacnilk",
+      "url": "https://www.etvbharat.com/en/entertainment/yearender-2026-ramayana-dhurandhar-2-bethlehem-kudumba-unit-and-more-biggest-indian-blockbusters-enn26121507066",
+      "slug": "dhurandhar-the-revenge",
+      "poster": "dhurandhar-the-revenge",
+      "posterSource": "Wow News 24x7",
+      "posterSourceUrl": "https://www.wownews24x7.com/dhurandhar-2-box-office-day-7-prediction-ranveer-singhs-sequel-eyes-part-1-record",
+      "trailer": {
+        "youtubeId": "NHk7scrb_9I",
+        "channel": "JioStudios"
+      },
+      "reRelease": null,
+      "lastUpdated": "21 December 2026",
+      "tables": [
+        {
+          "heading": "Opening days — India net",
+          "intro": "The film opened with paid previews and then produced four enormous days in a row.",
+          "columns": [
+            "Day",
+            "Date",
+            "India net",
+            "Running total"
+          ],
+          "rows": [
+            [
+              "Previews",
+              "18 Mar 2026",
+              "₹43.00 cr",
+              "₹43.00 cr"
+            ],
+            [
+              "Day 1",
+              "19 Mar 2026",
+              "₹102.55 cr",
+              "₹145.55 cr"
+            ],
+            [
+              "Day 2",
+              "20 Mar 2026",
+              "₹80.72 cr",
+              "₹226.27 cr"
+            ],
+            [
+              "Day 3",
+              "21 Mar 2026",
+              "₹113.00 cr",
+              "₹339.27 cr"
+            ],
+            [
+              "Day 4",
+              "22 Mar 2026",
+              "₹114.85 cr",
+              "₹454.12 cr"
+            ],
+            [
+              "Day 5",
+              "23 Mar 2026",
+              "₹65.00 cr",
+              "₹519.12 cr"
+            ]
+          ],
+          "source": "Sacnilk",
+          "sourceUrl": "https://www.sacnilk.com/news/Dhurandhar_2_2026_Box_Office_Collection_Day_Wise_Worldwide",
+          "note": ""
+        },
+        {
+          "heading": "Week-wise and closing totals",
+          "intro": "Sacnilk's week totals show how front-loaded the record was — and how long the tail lasted afterwards.",
+          "columns": [
+            "Period",
+            "India net",
+            "Position"
+          ],
+          "rows": [
+            [
+              "Week 1 (Days 0–8)",
+              "₹674.17 cr",
+              "Previews included"
+            ],
+            [
+              "Week 2 (Days 9–15)",
+              "₹263.65 cr",
+              "−60.9% from Week 1"
+            ],
+            [
+              "Week 3 (Days 16–22)",
+              "₹110.60 cr",
+              "Still above ₹100 cr"
+            ],
+            [
+              "After Day 58",
+              "₹1,144.82 cr",
+              "₹26 lakh on Day 58"
+            ],
+            [
+              "After Day 74",
+              "₹1,148.70 cr",
+              "₹1,812.75 cr worldwide"
+            ],
+            [
+              "Closing total",
+              "₹1,149.30 cr",
+              "₹1,813 cr worldwide · 101-day run"
+            ]
+          ],
+          "source": "Sacnilk",
+          "sourceUrl": "https://www.sacnilk.com/news/Dhurandhar_2_2026_Box_Office_Collection_Day_Wise_Worldwide",
+          "note": "ARMOVI has not republished every late-run day because the tracker's public archive was not fully verifiable day by day; the opening days, week totals and closing position above are the checked figures."
+        }
+      ],
+      "cardPoster": "dhurandhar-the-revenge-card"
+    },
+    {
+      "t": "Jailer 2",
+      "ind": "South",
+      "lang": "Tamil · Rajinikanth",
+      "rel": "15 Oct 2026",
+      "relN": 20261015,
+      "running": false,
+      "h": 275,
+      "ghost": "J",
+      "budget": "~₹350 cr",
+      "budgetS": "Koimoi estimate; others say ₹250–290 cr",
+      "ww": "₹835.9 cr",
+      "wwS": "Highest-grossing Tamil film ever",
+      "wwUSD": 93,
+      "ratio": 2.4,
+      "homeL": "India net",
+      "home": "₹475.25 cr",
+      "homeS": "₹334.35 cr in the opening week alone",
+      "extraL": "Overseas",
+      "extra": "₹275–280 cr",
+      "extraS": "A third of the worldwide total",
+      "latest": "Closed after 6 weeks",
+      "verdict": "All-time blockbuster",
+      "v": "good",
+      "note": "The first Tamil film past ₹800 crore worldwide, comfortably ahead of 2.0. Its Telugu version alone did ₹86 crore net — Tamil cinema was the South's strongest exporter this year.",
+      "src": "Koimoi",
+      "url": "https://www.koimoi.com/box-office/jailer-2-box-office-closing-collection-kollywoods-highest-grossing-film-concludes-its-glorious-run-after-6-weeks/",
+      "slug": "jailer-2",
+      "poster": "jailer-2",
+      "posterSource": "CineJosh",
+      "posterSourceUrl": "https://www.cinejosh.com/news-list/3/21/gossips.html",
+      "trailer": {
+        "youtubeId": "FW_PPcr1sPE",
+        "channel": "Sun TV"
+      },
+      "reRelease": null,
+      "lastUpdated": "21 December 2026",
+      "tables": [
+        {
+          "heading": "Opening 11 days — India net",
+          "intro": "Rajinikanth's sequel took ₹334.35 crore net in its first eight days, before the second weekend lifted it close to ₹400 crore.",
+          "columns": [
+            "Day",
+            "Date",
+            "India net",
+            "Running total"
+          ],
+          "rows": [
+            [
+              "Day 1",
+              "15 Oct 2026",
+              "₹59.70 cr",
+              "₹59.70 cr"
+            ],
+            [
+              "Day 2",
+              "16 Oct 2026",
+              "₹37.10 cr",
+              "₹96.80 cr"
+            ],
+            [
+              "Day 3",
+              "17 Oct 2026",
+              "₹47.25 cr",
+              "₹144.05 cr"
+            ],
+            [
+              "Day 4",
+              "18 Oct 2026",
+              "₹55.85 cr",
+              "₹199.90 cr"
+            ],
+            [
+              "Day 5",
+              "19 Oct 2026",
+              "₹42.35 cr",
+              "₹242.25 cr"
+            ],
+            [
+              "Day 6",
+              "20 Oct 2026",
+              "₹46.80 cr",
+              "₹289.05 cr"
+            ],
+            [
+              "Day 7",
+              "21 Oct 2026",
+              "₹28.15 cr",
+              "₹317.20 cr"
+            ],
+            [
+              "Day 8",
+              "22 Oct 2026",
+              "₹17.15 cr",
+              "₹334.35 cr"
+            ],
+            [
+              "Day 9",
+              "23 Oct 2026",
+              "₹14.50 cr",
+              "₹348.85 cr"
+            ],
+            [
+              "Day 10",
+              "24 Oct 2026",
+              "₹24.15 cr",
+              "₹373.00 cr"
+            ],
+            [
+              "Day 11",
+              "25 Oct 2026",
+              "₹25.70 cr",
+              "₹398.70 cr"
+            ]
+          ],
+          "source": "Box Office Index day-wise table",
+          "sourceUrl": "https://boxofficeindex.co/film/jailer-2/",
+          "note": ""
+        },
+        {
+          "heading": "Week-wise and closing totals",
+          "intro": "Some reports call the first eight days the opening week (₹334.35 crore); the week table below uses standard seven-day weeks.",
+          "columns": [
+            "Period",
+            "India net",
+            "Position"
+          ],
+          "rows": [
+            [
+              "Week 1 (Days 1–7)",
+              "₹317.20 cr",
+              "₹583.80 cr worldwide (Koimoi)"
+            ],
+            [
+              "Week 2 (Days 8–14)",
+              "₹106.45 cr",
+              "Second weekend held well"
+            ],
+            [
+              "Week 3 (Days 15–21)",
+              "₹42.40 cr",
+              ""
+            ],
+            [
+              "Week 4 (Days 22–28)",
+              "₹7.00 cr",
+              "Screens falling away"
+            ],
+            [
+              "Closing total",
+              "₹475.25 cr",
+              "₹835.9 cr worldwide · about 6 weeks"
+            ]
+          ],
+          "source": "Box Office Index · Koimoi",
+          "sourceUrl": "https://www.koimoi.com/movie/jailer-2/",
+          "note": "Late-run daily figures differ between trackers, so this page keeps the verified opening stretch and week totals rather than mixing sources."
+        }
+      ]
+    },
+    {
+      "t": "Bethlehem Kudumba Unit",
+      "ind": "South",
+      "lang": "Malayalam · Nivin Pauly",
+      "rel": "21 Aug 2026",
+      "relN": 20260821,
+      "running": false,
+      "h": 168,
+      "ghost": "B",
+      "budget": "₹25 cr",
+      "budgetS": "Reported",
+      "ww": "₹331.10 cr",
+      "wwS": "Highest-grossing Malayalam film ever",
+      "wwUSD": 36.8,
+      "ratio": 13.2,
+      "homeL": "India",
+      "home": "₹192.65 cr",
+      "homeS": "India net about ₹165 cr",
+      "extraL": "Overseas",
+      "extra": "₹138.45 cr",
+      "extraS": "Diaspora markets carried it",
+      "latest": "Run complete",
+      "verdict": "All-time blockbuster",
+      "v": "good",
+      "note": "A tender romantic comedy set in a Catholic parish near Ernakulam, and it out-grossed every Mohanlal and Mammootty blockbuster. Nivin Pauly's comeback of the year.",
+      "src": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/entertainment/mollywood-2026-biggest-hits-flops-and-malayalam-films-that-won-audiences-article-14106777.html",
+      "slug": "bethlehem-kudumba-unit",
+      "poster": "bethlehem-kudumba-unit",
+      "posterSource": "Odeon Gisborne",
+      "posterSourceUrl": "https://www.odeongisborne.co.nz/movie/bethlehem-kudumba-unit",
+      "trailer": {
+        "youtubeId": "fk0JHh1P9H0",
+        "channel": "BHAVANA STUDIOS"
+      },
+      "reRelease": null,
+      "lastUpdated": "21 December 2026",
+      "tables": [
+        {
+          "heading": "Opening week — India net",
+          "intro": "A ₹4.90 crore opening day turned into an ₹8.75 crore seventh day — the clearest word-of-mouth pattern of the year.",
+          "columns": [
+            "Day",
+            "Date",
+            "India net",
+            "Running total"
+          ],
+          "rows": [
+            [
+              "Day 1",
+              "21 Aug 2026",
+              "₹4.90 cr",
+              "₹4.90 cr"
+            ],
+            [
+              "Day 2",
+              "22 Aug 2026",
+              "₹7.15 cr",
+              "₹12.05 cr"
+            ],
+            [
+              "Day 3",
+              "23 Aug 2026",
+              "₹8.80 cr",
+              "₹20.85 cr"
+            ],
+            [
+              "Day 4",
+              "24 Aug 2026",
+              "₹6.90 cr",
+              "₹27.75 cr"
+            ],
+            [
+              "Day 5",
+              "25 Aug 2026",
+              "₹7.90 cr",
+              "₹35.65 cr"
+            ],
+            [
+              "Day 6",
+              "26 Aug 2026",
+              "₹7.90 cr",
+              "₹43.55 cr"
+            ],
+            [
+              "Day 7",
+              "27 Aug 2026",
+              "₹8.75 cr",
+              "₹52.30 cr"
+            ]
+          ],
+          "source": "Sacnilk trade data via MovezBox",
+          "sourceUrl": "https://www.movezbox.com/box-office/bethlehem-kudumba-unit/day/41",
+          "note": ""
+        },
+        {
+          "heading": "Week-wise collection",
+          "intro": "Week 2 nearly matched Week 1, which is why a ₹25 crore film finished as Malayalam cinema's biggest grosser.",
+          "columns": [
+            "Period",
+            "India net",
+            "Position"
+          ],
+          "rows": [
+            [
+              "Week 1",
+              "₹52.30 cr",
+              "32% of the Day 41 total"
+            ],
+            [
+              "Week 2",
+              "₹49.85 cr",
+              "Almost no drop"
+            ],
+            [
+              "Week 3",
+              "₹33.30 cr",
+              ""
+            ],
+            [
+              "Week 4",
+              "₹16.79 cr",
+              ""
+            ],
+            [
+              "Week 5",
+              "₹8.84 cr",
+              ""
+            ],
+            [
+              "Week 6 (to Day 41)",
+              "₹3.26 cr",
+              "₹164.34 cr India net"
+            ],
+            [
+              "Worldwide closing",
+              "₹331.10 cr",
+              "₹138.45 cr from overseas"
+            ]
+          ],
+          "source": "Sacnilk trade data via MovezBox · Moneycontrol",
+          "sourceUrl": "https://www.moneycontrol.com/entertainment/mollywood-2026-biggest-hits-flops-and-malayalam-films-that-won-audiences-article-14106777.html",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "t": "Vaazha II: Biopic of a Billion Bros",
+      "ind": "South",
+      "lang": "Malayalam · Hashir & gang",
+      "rel": "2 Apr 2026",
+      "relN": 20260402,
+      "running": false,
+      "h": 96,
+      "ghost": "V",
+      "budget": "₹10–12 cr",
+      "budgetS": "Reported",
+      "ww": "₹235.04 cr",
+      "wwS": "Highest-grossing film ever in Kerala",
+      "wwUSD": 26.1,
+      "ratio": 20,
+      "homeL": "Kerala alone",
+      "home": "Past ₹124 cr",
+      "homeS": "₹100 cr in Kerala in 16 days",
+      "extraL": "Return",
+      "extra": "~20× budget",
+      "extraS": "Best return on budget of 2026",
+      "latest": "Run complete",
+      "verdict": "All-time blockbuster",
+      "v": "good",
+      "note": "Young social-media creators, a relatable coming-of-age comedy and a budget smaller than a single action sequence in Ramayana. This is the film producers will cite all through 2027.",
+      "src": "Outlook India · Sacnilk",
+      "url": "https://www.outlookindia.com/art-entertainment/year-ender-2026-jailer-2-to-bethlehem-kudumba-unit-the-highest-grossing-south-indian-movies",
+      "slug": "vaazha-ii-biopic-of-a-billion-bros",
+      "poster": "vaazha-ii-biopic-of-a-billion-bros",
+      "posterSource": "Cinema Clock",
+      "posterSourceUrl": "https://www.cinemaclock.com/movies/vaazha-ii-biopic-of-a-billion-bros-2026",
+      "trailer": {
+        "youtubeId": "0ESCE9ExwyA",
+        "channel": "Think Music India"
+      },
+      "reRelease": null,
+      "lastUpdated": "21 December 2026",
+      "tables": [
+        {
+          "heading": "Opening 10 days — India net",
+          "intro": "The sequel grew through its first weekend and was still earning ₹7.60 crore on its second Saturday.",
+          "columns": [
+            "Day",
+            "Date",
+            "India net",
+            "Running total"
+          ],
+          "rows": [
+            [
+              "Day 1",
+              "2 Apr 2026",
+              "₹4.75 cr",
+              "₹4.75 cr"
+            ],
+            [
+              "Day 2",
+              "3 Apr 2026",
+              "₹5.50 cr",
+              "₹10.25 cr"
+            ],
+            [
+              "Day 3",
+              "4 Apr 2026",
+              "₹7.20 cr",
+              "₹17.45 cr"
+            ],
+            [
+              "Day 4",
+              "5 Apr 2026",
+              "₹8.55 cr",
+              "₹26.00 cr"
+            ],
+            [
+              "Day 5",
+              "6 Apr 2026",
+              "₹7.10 cr",
+              "₹33.10 cr"
+            ],
+            [
+              "Day 6",
+              "7 Apr 2026",
+              "₹7.10 cr",
+              "₹40.20 cr"
+            ],
+            [
+              "Day 7",
+              "8 Apr 2026",
+              "₹7.00 cr",
+              "₹47.20 cr"
+            ],
+            [
+              "Day 8",
+              "9 Apr 2026",
+              "₹7.85 cr",
+              "₹55.05 cr"
+            ],
+            [
+              "Day 9",
+              "10 Apr 2026",
+              "₹6.35 cr",
+              "₹61.40 cr"
+            ],
+            [
+              "Day 10",
+              "11 Apr 2026",
+              "₹7.60 cr",
+              "₹69.00 cr"
+            ]
+          ],
+          "source": "Sacnilk trade data via MovezBox",
+          "sourceUrl": "https://www.movezbox.com/box-office/vaazha-2-biopic-of-a-billion-bros/day/18",
+          "note": ""
+        },
+        {
+          "heading": "Weeks and milestones",
+          "intro": "Kerala alone crossed ₹100 crore in 16 days, on a reported budget of only ₹10–12 crore.",
+          "columns": [
+            "Period",
+            "Collection",
+            "Position"
+          ],
+          "rows": [
+            [
+              "Week 1 (India net)",
+              "₹47.20 cr",
+              ""
+            ],
+            [
+              "Week 2 (India net)",
+              "₹45.30 cr",
+              "Barely below Week 1"
+            ],
+            [
+              "After Day 18 (India net)",
+              "₹107.15 cr",
+              "₹4.30 cr on Day 18"
+            ],
+            [
+              "Kerala",
+              "Past ₹124 cr",
+              "Highest ever in the state"
+            ],
+            [
+              "Worldwide closing",
+              "₹235.04 cr",
+              "About 20× the budget"
+            ]
+          ],
+          "source": "Sacnilk trade data · Outlook India",
+          "sourceUrl": "https://www.outlookindia.com/art-entertainment/year-ender-2026-jailer-2-to-bethlehem-kudumba-unit-the-highest-grossing-south-indian-movies",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "t": "Peddi",
+      "ind": "South",
+      "lang": "Telugu · Ram Charan",
+      "rel": "4 Jun 2026",
+      "relN": 20260604,
+      "running": false,
+      "h": 24,
+      "ghost": "P",
+      "budget": "₹300–350 cr",
+      "budgetS": "Reported range",
+      "ww": "₹341.90 cr",
+      "wwS": "Top Telugu grosser of 2026",
+      "wwUSD": 38,
+      "ratio": 1.05,
+      "homeL": "India net",
+      "home": "₹244.64 cr",
+      "homeS": "₹217.86 cr of it Telugu alone",
+      "extraL": "Overseas",
+      "extra": "₹52.90 cr",
+      "extraS": "Dubbed versions collapsed early",
+      "latest": "Run complete",
+      "verdict": "Below average · Budget too big",
+      "v": "mix",
+      "note": "Number one on the Telugu chart and still a commercial miss. Spend ₹300 crore-plus and the Hindi, Tamil and Malayalam markets have to show up — they didn't.",
+      "src": "Moneycontrol · Sacnilk",
+      "url": "https://www.moneycontrol.com/entertainment/year-ender-2026-from-big-budgets-to-big-losses-10-biggest-box-office-disasters-of-2026-article-14107776.html",
+      "slug": "peddi",
+      "poster": "peddi",
+      "posterSource": "Ticgetz",
+      "posterSourceUrl": "https://www.ticgetz.com/",
+      "trailer": {
+        "youtubeId": "sF2dj7ycZvA",
+        "channel": "Vriddhi Cinemas"
+      },
+      "reRelease": null,
+      "lastUpdated": "21 December 2026",
+      "tables": [
+        {
+          "heading": "Opening days — India net",
+          "intro": "A huge Telugu opening, then a steep Monday fall that told the rest of the story.",
+          "columns": [
+            "Day",
+            "Date",
+            "India net",
+            "Running total"
+          ],
+          "rows": [
+            [
+              "Day 1",
+              "4 Jun 2026",
+              "₹51.00 cr",
+              "₹51.00 cr"
+            ],
+            [
+              "Day 2",
+              "5 Jun 2026",
+              "₹26.90 cr",
+              "₹77.90 cr"
+            ],
+            [
+              "Day 3",
+              "6 Jun 2026",
+              "₹29.10 cr",
+              "₹107.00 cr"
+            ],
+            [
+              "Day 4",
+              "7 Jun 2026",
+              "₹32.15 cr",
+              "₹139.15 cr"
+            ],
+            [
+              "Day 5",
+              "8 Jun 2026",
+              "₹12.35 cr",
+              "₹151.50 cr"
+            ],
+            [
+              "Day 6",
+              "9 Jun 2026",
+              "₹9.70 cr",
+              "₹161.20 cr"
+            ]
+          ],
+          "source": "Sacnilk trade data via MovezBox",
+          "sourceUrl": "https://www.movezbox.com/box-office/peddi/day/6",
+          "note": ""
+        },
+        {
+          "heading": "Closing position",
+          "intro": "Peddi finished as 2026's top Telugu grosser and still missed the commercial line because the budget was so large.",
+          "columns": [
+            "Measure",
+            "Collection",
+            "Note"
+          ],
+          "rows": [
+            [
+              "India net",
+              "₹244.64 cr",
+              "₹217.86 cr Telugu alone"
+            ],
+            [
+              "Overseas",
+              "₹52.90 cr",
+              "Dubbed versions collapsed early"
+            ],
+            [
+              "Worldwide",
+              "₹341.90 cr",
+              "Budget ₹300–350 cr"
+            ],
+            [
+              "Verdict",
+              "Below average",
+              "Trade assessment"
+            ]
+          ],
+          "source": "Moneycontrol · Sacnilk",
+          "sourceUrl": "https://www.moneycontrol.com/entertainment/year-ender-2026-from-big-budgets-to-big-losses-10-biggest-box-office-disasters-of-2026-article-14107776.html",
+          "note": "A complete settled day-wise archive was not available from the sources checked, so ARMOVI shows the verified opening stretch and closing totals."
+        }
+      ]
+    }
+  ]
+}
