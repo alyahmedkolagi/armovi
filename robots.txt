@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://armovi.netlify.app/sitemap.xml
