@@ -46,7 +46,7 @@
         browser sends no Referer, so YouTube blocks the player no matter
         what the code says. In that case we show an honest card with the
         poster and a Watch-on-YouTube button instead of YouTube's raw
-        error screen. On Netlify (https) the same tap plays inline. */
+        error screen. On the live site (https) the same tap plays inline. */
   function trailerCanEmbed(){
     return /^https?:$/.test(location.protocol) &&
            !!location.origin && location.origin !== "null";
