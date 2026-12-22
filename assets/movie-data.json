@@ -1,5 +1,5 @@
 {
-  "updated": "21 December 2026",
+  "updated": "22 December 2026",
   "movies": [
     {
       "t": "Avengers: Doomsday",
@@ -12,20 +12,20 @@
       "ghost": "A",
       "budget": "~$400M",
       "budgetS": "Reported; Disney hasn't confirmed",
-      "ww": "$975M",
-      "wwS": "Opening weekend, 2nd biggest ever",
-      "wwUSD": 975,
+      "ww": "$977.2M",
+      "wwS": "Worldwide opening weekend, revised actual",
+      "wwUSD": 977.2,
       "ratio": 2.4,
       "homeL": "North America",
       "home": "$365M",
-      "homeS": "Biggest domestic opening in history",
-      "extraL": "India · 4 days",
-      "extra": "₹358.7 cr",
-      "extraS": "₹80.78 cr on Sunday alone",
-      "latest": "$180M opening day",
+      "homeS": "Domestic opening record — beat Spider-Man: Brand New Day ($360.1M)",
+      "extraL": "India · 5 days",
+      "extra": "~₹379.7 cr",
+      "extraS": "Monday ₹21.84 cr (Bollywood Hungama), −73% vs Sunday",
+      "latest": "₹21.84 cr India, Monday",
       "verdict": "Record opening · Running",
       "v": "run",
-      "note": "Second only to Endgame globally, and already close to the $1–1.25 billion analysts say it needs to break even. Reviews were divided, so the weekday hold is the real test.",
+      "note": "Disney's Monday actuals, reported 21 December, revised the worldwide opening up to $977.2 million (overseas $612.2 million; China $120.9 million, UK $55.9 million, India $41.6 million over the opening), with a record $365 million domestic opening that beat Spider-Man: Brand New Day's $360.1 million. It was expected to cross $1 billion on Monday or Tuesday — that crossing had not been confirmed in the sources used for this update. In India, Monday fell about 73% from Sunday, so the weekday hold is now the real test.",
       "src": "Collider",
       "url": "https://collider.com/avengers-doomsday-1-billion-global-box-office-opening-weekend/",
       "slug": "avengers-doomsday",
@@ -37,21 +37,23 @@
         "channel": "Marvel Entertainment"
       },
       "reRelease": null,
-      "lastUpdated": "21 December 2026",
+      "lastUpdated": "22 December 2026",
       "daily": {
         "start": "2026-12-17",
         "days": [
           126.5,
           69.15,
           80.5,
-          82.5
+          82.5,
+          21.0
         ],
         "label": "India net",
         "unit": "₹ cr",
         "source": "Sacnilk figures reported by Popelyn / Box Office Index",
         "sourceUrl": "https://popelyn.com/avengers-doomsday-box-office-collection/",
-        "note": "India net collection. Bollywood Hungama put Sunday slightly lower at ₹80.78 crore; ARMOVI keeps one tracker in this table so the running total stays consistent. Day 5 was still only a live estimate when this page was updated, so it is not shown as final."
-      }
+        "note": "India net collection. Day 5 (Monday 21 December) is shown as about ₹21 crore, in line with other trackers; Bollywood Hungama's All India Report for 21 December (published 22 December) put Monday at ₹21.84 crore against ₹80.78 crore on Sunday, a fall of about 73%. Trackers differ slightly, so India's five-day total sits around ₹379–380 crore; this table sums to ₹379.65 crore. Bollywood Hungama also put Sunday slightly lower than this table's Sacnilk figure."
+      },
+      "liveEstimate": null
     },
     {
       "t": "Dune: Part Three",
@@ -65,19 +67,19 @@
       "budget": "~$270M",
       "budgetS": "Some reports say $250M",
       "ww": "$181M",
-      "wwS": "Opening weekend, 78 markets",
+      "wwS": "Worldwide opening weekend, final ($78M North America + $103M international)",
       "wwUSD": 181,
       "ratio": 0.67,
       "homeL": "North America",
       "home": "$78M",
-      "homeS": "3,602 theatres; below Part Two's $82.5M",
-      "extraL": "India net",
-      "extra": "₹24.25 cr",
-      "extraS": "Including ₹5 cr previews; 95% English",
-      "latest": "₹6.60 cr India, Sunday",
+      "homeS": "3,602 theatres; below Part Two’s $82.5M",
+      "extraL": "India net · 4 days",
+      "extra": "₹26.64 cr",
+      "extraS": "Including ₹5 cr previews; Monday ₹2.39 cr",
+      "latest": "₹2.39 cr India, Monday",
       "verdict": "Running · Long road",
       "v": "run",
-      "note": "Denis Villeneuve's biggest international opening ever at $103M, even without China. The budget is the problem: it needs several strong weeks, and Shah Rukh Khan's King is next in India.",
+      "note": "The worldwide opening settled at $181 million — $78 million in North America and $103 million internationally (Deadline / Warner Bros. Monday count, unchanged). Denis Villeneuve's biggest international opening ever, even without China. The budget is the problem: it needs several strong weeks, and Shah Rukh Khan's King arrives in India on 24 December.",
       "src": "The Week",
       "url": "http://www.theweek.in/news/entertainment/2026/12/21/dune-part-three-global-box-office-opening-weekend.html",
       "slug": "dune-part-three",
@@ -89,21 +91,23 @@
         "channel": "Warner Bros."
       },
       "reRelease": null,
-      "lastUpdated": "21 December 2026",
+      "lastUpdated": "22 December 2026",
       "daily": {
         "start": "2026-12-18",
         "days": [
           5.85,
           6.8,
-          6.6
+          6.6,
+          2.39
         ],
         "label": "India net",
         "unit": "₹ cr",
         "source": "Sacnilk figures reported by Times of India / Moneycontrol",
         "sourceUrl": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/dune-part-three-box-office-collection-day-3-earnings-for-timothe-chalamets-latest-release-face-a-dip-over-the-weekend/articleshow/136909256.cms",
-        "note": "India net collection, with paid previews shown separately. The worldwide opening was $181 million.",
+        "note": "India net collection, with paid previews shown separately. Monday 21 December was ₹2.39 crore per Bollywood Hungama (about ₹2.40 crore on other trackers), down from ₹6.52 crore on Sunday. The four-day India net total including previews is about ₹26.64 crore.",
         "previews": 5.0
-      }
+      },
+      "liveEstimate": null
     },
     {
       "t": "Eetha",
@@ -116,20 +120,20 @@
       "ghost": "E",
       "budget": "₹85 cr",
       "budgetS": "Trade estimate incl. P&A; not official",
-      "ww": "₹158.4 cr",
-      "wwS": "Worldwide gross, 17 days",
-      "wwUSD": 17.6,
-      "ratio": 1.86,
-      "homeL": "India net · 17 days",
-      "home": "₹121.15 cr",
-      "homeS": "Week 1 ₹53.65 cr · Week 2 ₹51.5 cr",
-      "extraL": "Day 17 · Sunday",
-      "extra": "₹7.00 cr",
-      "extraS": "Higher than its opening day",
-      "latest": "Beat Dune on Sunday",
+      "ww": "₹164.24 cr",
+      "wwS": "Worldwide gross, 18 days (Sacnilk)",
+      "wwUSD": 18.2,
+      "ratio": 1.93,
+      "homeL": "India net · 18 days",
+      "home": "₹124.75 cr",
+      "homeS": "India gross ₹148.09 cr · overseas ₹16.15 cr",
+      "extraL": "Day 18 · Monday",
+      "extra": "₹2.75 cr",
+      "extraS": "Bollywood Hungama: ₹2.65 cr",
+      "latest": "₹2.75 cr on Monday",
       "verdict": "Success · Running",
       "v": "good",
-      "note": "The Lavani musical drama is behaving like a word-of-mouth hit: a ₹6 crore opening, a second week nearly as big as the first, and a 42.5% return on investment by day 17. Budget estimates vary widely between trackers.",
+      "note": "The Lavani musical drama is behaving like a word-of-mouth hit: a ₹6 crore opening, a second week nearly as big as the first, and ₹164.24 crore worldwide in 18 days (Sacnilk, through Monday 21 December). Budget estimates vary widely between trackers.",
       "src": "Koimoi",
       "url": "https://www.koimoi.com/box-office/eetha-box-office-day-17-surpasses-border-2-to-become-the-8th-most-profitable-bollywood-film-of-2026/",
       "slug": "eetha",
@@ -141,7 +145,7 @@
         "channel": "Maddock Films"
       },
       "reRelease": null,
-      "lastUpdated": "21 December 2026",
+      "lastUpdated": "22 December 2026",
       "daily": {
         "start": "2026-12-04",
         "days": [
@@ -161,15 +165,17 @@
           3.0,
           3.5,
           5.75,
-          7.0
+          7.0,
+          2.75
         ],
         "label": "India net",
         "unit": "₹ cr",
         "source": "Sacnilk day-wise table",
         "sourceUrl": "https://thefilmy.in/eetha-box-office-collection-day-wise/",
-        "note": "India net collection. Sacnilk's 17-day total is ₹122.00 crore net and ₹160.89 crore worldwide; Koimoi's headline total used in the summary cards is a little lower, which is normal between trackers."
+        "note": "India net collection (Sacnilk). Day 18, Monday 21 December, was ₹2.75 crore net on Sacnilk; Bollywood Hungama put it slightly lower at ₹2.65 crore. Sacnilk's 18-day totals: ₹124.75 crore India net, ₹148.09 crore India gross, ₹16.15 crore overseas, ₹164.24 crore worldwide."
       },
-      "cardPoster": "eetha-card"
+      "cardPoster": "eetha-card",
+      "liveEstimate": null
     },
     {
       "t": "Ramayana: Part 1",
@@ -183,19 +189,19 @@
       "budget": "₹4,000 cr*",
       "budgetS": "*Both parts together, incl. promotion",
       "ww": "₹1,954 cr",
-      "wwS": "Worldwide gross, 46 days",
+      "wwS": "Worldwide gross, 47 days (Sacnilk incl. overseas estimate)",
       "wwUSD": 217,
       "ratio": null,
-      "homeL": "India net · 46 days",
-      "home": "₹1,100.03 cr",
-      "homeS": "India gross ₹1,313.22 cr",
+      "homeL": "India net · 47 days",
+      "home": "~₹1,100.3 cr",
+      "homeS": "Crossed ₹1,100 cr net on day 46 (20 Dec)",
       "extraL": "Overseas",
       "extra": "₹640.75 cr",
-      "extraS": "Still adding on day 46",
-      "latest": "₹82 lakh, day 46",
+      "extraS": "Sacnilk estimate, through day 46",
+      "latest": "₹26.49 lakh, day 47",
       "verdict": "Blockbuster run · Budget debated",
       "v": "mix",
-      "note": "Crossed ₹1,000 crore net in India in 23 days and kept earning after its OTT premiere. No separate Part 1 budget has been published, so a return-on-budget figure would be misleading — Part 2 arrives Diwali 2028.",
+      "note": "Crossed ₹1,100 crore net in India on day 46 (Sunday 20 December, ₹1,100.03 crore; seventh weekend ₹1.73 crore) and is still running, though daily numbers are now small after Doomsday and Dune took the screens — ₹26.49 lakh on Monday 21 December per Bollywood Hungama. Worldwide is about ₹1,953.97 crore on Sacnilk including its overseas estimate; other reports put it around ₹1,947–1,952 crore. No separate Part 1 budget has been published, so a return-on-budget figure would be misleading — Part 2 arrives Diwali 2028.",
       "src": "NDTV Profit · Sacnilk",
       "url": "https://www.ndtvprofit.com/entertainment/ramayana-box-office-collection-day-46-ranbirs-film-sees-46-jump-in-earnings-despite-ott-release-12491997",
       "slug": "ramayana-part-1",
@@ -207,7 +213,7 @@
         "channel": "World Of Ramayana"
       },
       "reRelease": null,
-      "lastUpdated": "21 December 2026",
+      "lastUpdated": "22 December 2026",
       "daily": {
         "start": "2026-11-05",
         "days": [
@@ -256,14 +262,16 @@
           0.3,
           0.35,
           0.56,
-          0.82
+          0.82,
+          0.26
         ],
         "label": "India net",
         "unit": "₹ cr",
         "source": "Sacnilk",
         "sourceUrl": "https://www.sacnilk.com/news/ramayana_part_1_2026_Box_Office_Collection_Day_Wise_Worldwide",
-        "note": "India net collection for every day of the run so far. Day 47 was still a live estimate when this page was updated, so the table ends with the last settled day."
-      }
+        "note": "India net collection for every day of the run so far (Sacnilk through day 46). Day 47, Monday 21 December, is shown as ₹0.26 crore from Bollywood Hungama's ₹26.49 lakh across five languages; BOI24 put it nearer ₹0.30 crore, so the India net total is about ₹1,100.3 crore. Worldwide reports range from about ₹1,947 crore to Sacnilk's ₹1,953.97 crore including its overseas estimate."
+      },
+      "liveEstimate": null
     },
     {
       "t": "Love Bite",
@@ -276,20 +284,20 @@
       "ghost": "L",
       "budget": "~₹10 cr",
       "budgetS": "Reported",
-      "ww": "₹9.9 cr",
-      "wwS": "India gross; overseas not reported",
-      "wwUSD": 1.1,
-      "ratio": 0.99,
-      "homeL": "India net · 3 days",
-      "home": "₹8.55 cr",
-      "homeS": "Grew every day of the weekend",
-      "extraL": "Day 3 · Sunday",
-      "extra": "₹3.17 cr",
-      "extraS": "Best day of its opening weekend",
-      "latest": "Third-biggest Indian film Sunday",
+      "ww": "₹12.13 cr",
+      "wwS": "India gross / worldwide, 4 days (Sacnilk)",
+      "wwUSD": 1.35,
+      "ratio": 1.21,
+      "homeL": "India net · 4 days",
+      "home": "₹10.50 cr",
+      "homeS": "Sacnilk total; BOI24 says ₹10.30 cr net",
+      "extraL": "Day 4 · Monday",
+      "extra": "₹1.80 cr",
+      "extraS": "Bollywood Hungama: about ₹1.36 cr",
+      "latest": "₹1.80 cr on Monday",
       "verdict": "Running · Promising",
       "v": "run",
-      "note": "A zombie horror-comedy that opened small against two Hollywood tentpoles and still climbed through the weekend — the pattern small Tamil films need for a profitable second week.",
+      "note": "A zombie horror-comedy that opened small against two Hollywood tentpoles, climbed through the weekend and held ₹1.80 crore on Monday 21 December (Sacnilk) — the pattern small Tamil films need for a profitable second week. Trackers differ: BOI24 puts the four-day net at ₹10.30 crore and worldwide at ₹12.93 crore including ₹1.09 crore overseas, while Bollywood Hungama's Monday figure was about ₹1.36 crore.",
       "src": "Variety India",
       "url": "https://varietyindia.com/box-office-weekend-winners-avengers-doomsday-breaks-records-dune-part-three-and-eetha-add-to-the-collections/",
       "slug": "love-bite",
@@ -301,20 +309,22 @@
         "channel": "Think Music India"
       },
       "reRelease": null,
-      "lastUpdated": "21 December 2026",
+      "lastUpdated": "22 December 2026",
       "daily": {
         "start": "2026-12-18",
         "days": [
           1.85,
           3.0,
-          3.7
+          3.7,
+          1.8
         ],
         "label": "India net",
         "unit": "₹ cr",
         "source": "Sacnilk figures reported by Popelyn / Filmibeat",
         "sourceUrl": "https://www.filmibeat.com/tamil/news/2026/love-bite-box-office-collection-monday-test-is-santhanam-film-set-to-become-biggest-career-grosser-541927.html",
-        "note": "India net collection. Bollywood Hungama's Sunday count was lower at ₹3.17 crore; this table stays with Sacnilk throughout."
-      }
+        "note": "India net collection (Sacnilk). Day 4, Monday 21 December: ₹1.80 crore; Sacnilk's four-day India net total is ₹10.50 crore with ₹12.13 crore India gross/worldwide and overseas not separately reported — the daily figures in this table sum to ₹10.35 crore, so Sacnilk's headline total appears to include a small revision to earlier days. BOI24 reports ₹10.30 crore net and ₹12.93 crore worldwide including ₹1.09 crore overseas; Bollywood Hungama put Monday at about ₹1.36 crore."
+      },
+      "liveEstimate": null
     },
     {
       "t": "Idupu Kayitham",
@@ -327,20 +337,20 @@
       "ghost": "I",
       "budget": "~₹16 cr",
       "budgetS": "Reported",
-      "ww": "₹32–36 cr",
-      "wwS": "Trackers differ on overseas",
-      "wwUSD": 3.8,
-      "ratio": 2.1,
-      "homeL": "India net · 10 days",
-      "home": "₹26.21 cr",
-      "homeS": "₹8.01 cr in its second weekend",
-      "extraL": "Day 10 · Sunday",
-      "extra": "₹2.79 cr",
-      "extraS": "Stable against the big releases",
-      "latest": "Biggest 11 Dec release",
+      "ww": "₹38.18 cr",
+      "wwS": "Worldwide gross, 11 days (Sacnilk)",
+      "wwUSD": 4.24,
+      "ratio": 2.39,
+      "homeL": "India net · 11 days",
+      "home": "₹28.00 cr",
+      "homeS": "India gross ₹32.18 cr · overseas ₹6.00 cr",
+      "extraL": "Day 11 · Monday",
+      "extra": "₹1.75 cr",
+      "extraS": "Bollywood Hungama: ₹1.28 cr",
+      "latest": "₹1.75 cr on Monday",
       "verdict": "Success · Running",
       "v": "good",
-      "note": "The rom-com has already passed its reported budget in India net alone, with a second weekend that held up remarkably well while Doomsday took most screens.",
+      "note": "The rom-com has already passed its reported budget in India net alone, and held ₹1.75 crore on Monday 21 December (Sacnilk) in its second week while Doomsday took most screens. Trackers differ a little: Bollywood Hungama put Monday at ₹1.28 crore and BOI24's totals are ₹28.33 crore net / ₹37.11 crore worldwide.",
       "src": "Variety India",
       "url": "https://varietyindia.com/box-office-weekend-winners-avengers-doomsday-breaks-records-dune-part-three-and-eetha-add-to-the-collections/",
       "slug": "idupu-kayitham",
@@ -352,7 +362,7 @@
         "channel": "Sukumar Writings"
       },
       "reRelease": null,
-      "lastUpdated": "21 December 2026",
+      "lastUpdated": "22 December 2026",
       "daily": {
         "start": "2026-12-11",
         "days": [
@@ -365,14 +375,16 @@
           1.5,
           2.0,
           2.6,
-          3.41
+          3.41,
+          1.75
         ],
         "label": "India net",
         "unit": "₹ cr",
         "source": "Sacnilk",
         "sourceUrl": "https://www.sacnilk.com/news/Idupu_Kayitham_2026_Box_Office_Collection_Day_Wise_Worldwide",
-        "note": "India net collection. Sacnilk puts the worldwide total at ₹32.07 crore, while other trackers report a ₹32–36 crore range."
-      }
+        "note": "India net collection (Sacnilk). Day 11, Monday 21 December: ₹1.75 crore; Sacnilk totals are ₹28.00 crore India net, ₹32.18 crore India gross, ₹6.00 crore overseas and ₹38.18 crore worldwide — the daily figures here sum to ₹27.96 crore, a rounding/revision gap of ₹0.04 crore. Bollywood Hungama put Monday at ₹1.28 crore; BOI24 reports ₹28.33 crore net and ₹37.11 crore worldwide."
+      },
+      "liveEstimate": null
     },
     {
       "t": "The Hunger Games: Sunrise on the Reaping",
@@ -470,20 +482,20 @@
       "ghost": "V",
       "budget": "Not reported",
       "budgetS": "No confirmed figure found",
-      "ww": "₹73.89 cr",
-      "wwS": "Worldwide, 17 days",
-      "wwUSD": 8.2,
+      "ww": "₹74.33 cr",
+      "wwS": "Worldwide gross, 18 days (Sacnilk)",
+      "wwUSD": 8.26,
       "ratio": null,
-      "homeL": "India net · 17 days",
-      "home": "₹52.09 cr",
+      "homeL": "India net · 18 days",
+      "home": "₹52.47 cr",
       "homeS": "Second in the 4 December race",
-      "extraL": "Day 17",
-      "extra": "₹0.70 cr",
+      "extraL": "Day 18 · Monday",
+      "extra": "₹0.38 cr",
       "extraS": "Week 3, screens shrinking",
-      "latest": "Past ₹73 cr worldwide",
+      "latest": "ZEE5 from 25 Dec (reported)",
       "verdict": "Running",
       "v": "run",
-      "note": "A solid Telugu run in a crowded December, now winding down as the Christmas releases take over screens.",
+      "note": "A solid Telugu run in a crowded December, now winding down as the Christmas releases take over screens. It is reported to move to ZEE5 on Friday 25 December.",
       "src": "Box Office Tracker",
       "url": "https://www.skyroketproductions.com/articles/box-office-tracker",
       "slug": "vrushakarma",
@@ -495,7 +507,7 @@
         "channel": "Sri Venkateswara Cine Chitra"
       },
       "reRelease": null,
-      "lastUpdated": "21 December 2026",
+      "lastUpdated": "22 December 2026",
       "daily": {
         "start": "2026-12-04",
         "days": [
@@ -515,14 +527,16 @@
           0.46,
           0.43,
           0.57,
-          0.7
+          0.7,
+          0.38
         ],
         "label": "India net",
         "unit": "₹ cr",
         "source": "Sacnilk",
         "sourceUrl": "https://www.sacnilk.com/news/Vrushakarma_2026_Box_Office_Collection_Day_Wise_Worldwide",
-        "note": "India net collection. Sacnilk's worldwide total after 17 days is ₹72.43 crore; the summary tracker reports ₹73.89 crore."
-      }
+        "note": "India net collection (Sacnilk). Day 18, Monday 21 December: ₹0.38 crore, taking India net to ₹52.47 crore and worldwide to ₹74.33 crore. The film is reported to stream on ZEE5 from Friday 25 December."
+      },
+      "liveEstimate": null
     },
     {
       "t": "Mayan — Beyond The Shadows",
@@ -535,17 +549,17 @@
       "ghost": "M",
       "budget": "Not reported",
       "budgetS": "No confirmed figure found",
-      "ww": "₹69.15 cr",
-      "wwS": "Worldwide, 18 days",
+      "ww": "₹69.15–69.64 cr",
+      "wwS": "Worldwide gross, 19 days (trackers differ)",
       "wwUSD": 7.7,
       "ratio": null,
-      "homeL": "India net · 18 days",
-      "home": "₹34.29 cr",
+      "homeL": "India net · 19 days",
+      "home": "₹34.72 cr",
       "homeS": "Overseas nearly matches India",
-      "extraL": "Day 18",
-      "extra": "₹0.85 cr",
+      "extraL": "Day 19 · Monday",
+      "extra": "₹0.43 cr",
       "extraS": "Still holding in week 3",
-      "latest": "Past ₹69 cr worldwide",
+      "latest": "₹0.43 cr on Monday",
       "verdict": "Running",
       "v": "run",
       "note": "Typical Malayalam economics: the diaspora markets contribute about half the worldwide total, which is why these films travel so well on modest budgets.",
@@ -560,7 +574,7 @@
         "channel": "Universal Music South"
       },
       "reRelease": null,
-      "lastUpdated": "21 December 2026",
+      "lastUpdated": "22 December 2026",
       "daily": {
         "start": "2026-12-03",
         "days": [
@@ -581,14 +595,16 @@
           0.44,
           0.52,
           0.68,
-          0.85
+          0.85,
+          0.43
         ],
         "label": "India net",
         "unit": "₹ cr",
         "source": "Sacnilk",
         "sourceUrl": "https://www.sacnilk.com/movie/Mayan__Beyond_The_Shadows_2026",
-        "note": "India net collection. Overseas markets contribute close to half of the ₹69.15 crore worldwide total."
-      }
+        "note": "India net collection (Sacnilk). Day 19, Monday 21 December: ₹0.43 crore, taking India net to ₹34.72 crore. Worldwide is reported between about ₹69.15 crore and ₹69.64 crore depending on the tracker, with overseas markets contributing close to half."
+      },
+      "liveEstimate": null
     },
     {
       "t": "Maatrubhumi: May War Rest in Peace",
@@ -601,20 +617,20 @@
       "ghost": "M",
       "budget": "Not reported",
       "budgetS": "No confirmed figure found",
-      "ww": "₹54.97 cr",
-      "wwS": "Worldwide, 17 days",
+      "ww": "~₹54.97–55.05 cr",
+      "wwS": "Worldwide gross, 18 days (trackers differ)",
       "wwUSD": 6.1,
       "ratio": null,
-      "homeL": "India net · 17 days",
-      "home": "₹35.47 cr",
+      "homeL": "India net · 18 days",
+      "home": "~₹35.5 cr",
       "homeS": "Trailing the 4 December race",
-      "extraL": "Day 17",
-      "extra": "₹0.11 cr",
-      "extraS": "Collections now very small",
+      "extraL": "Day 18 · Monday",
+      "extra": "₹6.39 lakh",
+      "extraS": "Bollywood Hungama, 21 December",
       "latest": "Week 3, fading",
       "verdict": "Running · Weak hold",
       "v": "mix",
-      "note": "Released the same day as Eetha and never recovered the screens it lost — by day 17 it was earning a fraction of its rival's Sunday.",
+      "note": "Released the same day as Eetha and never recovered the screens it lost — by Monday 21 December it was down to ₹6.39 lakh (Bollywood Hungama), a fraction of its rival's day. India net is about ₹35.47–35.54 crore and worldwide about ₹54.97–55.05 crore depending on the tracker.",
       "src": "Box Office Tracker",
       "url": "https://www.skyroketproductions.com/articles/box-office-tracker",
       "slug": "maatrubhumi-may-war-rest-in-peace",
@@ -626,7 +642,7 @@
         "channel": "Salman Khan Films"
       },
       "reRelease": null,
-      "lastUpdated": "21 December 2026",
+      "lastUpdated": "22 December 2026",
       "daily": {
         "start": "2026-12-04",
         "days": [
@@ -646,14 +662,16 @@
           0.15,
           0.07,
           0.09,
-          0.11
+          0.11,
+          0.06
         ],
         "label": "India net",
         "unit": "₹ cr",
         "source": "Sacnilk",
         "sourceUrl": "https://www.sacnilk.com/quicknews/Battle_of_Galwan_2026_Box_Office_Collection_Day_17",
-        "note": "India net collection. Sacnilk still files the film under its earlier title, Battle of Galwan."
-      }
+        "note": "India net collection (Sacnilk through day 17). Day 18, Monday 21 December, is shown as ₹0.06 crore from Bollywood Hungama's ₹6.39 lakh; other trackers put it near ₹0.07 crore. India net is about ₹35.47–35.54 crore and worldwide about ₹54.97–55.05 crore. Sacnilk still files the film under its earlier title, Battle of Galwan."
+      },
+      "liveEstimate": null
     },
     {
       "t": "Spider-Man: Brand New Day",
@@ -675,11 +693,11 @@
       "homeS": "137 days in cinemas",
       "extraL": "Opening",
       "extra": "$360M domestic",
-      "extraS": "Record until Doomsday broke it",
+      "extraS": "Record until Doomsday’s $365M opening (21 Dec actuals)",
       "latest": "Re-release $8.89M",
       "verdict": "All-time blockbuster",
       "v": "good",
-      "note": "More than twice the year's third-biggest film. Doomsday would need an extraordinary hold to come close, which tells you how big this run was. Sony also brought it back on 4 December in an extended cut, and that re-release added another $8.89 million in the US and Canada through 17 December — it has its own page below, so the two runs don't get mixed together.",
+      "note": "More than twice the year's third-biggest film. Doomsday has since beaten its $360.1 million domestic opening record with $365 million (Disney actuals reported 21 December), but would need an extraordinary hold to come close on the total, which tells you how big this run was. Sony also brought it back on 4 December in an extended cut, and that re-release added another $8.89 million in the US and Canada through 17 December — it has its own page below, so the two runs don't get mixed together.",
       "src": "WION",
       "url": "https://www.wionews.com/photos/yearender-2026-hollywood-s-biggest-box-office-blockbusters-from-the-odyssey-to-spider-man-brand-new-day-movies-that-ruled-the-big-screen-1797358852433",
       "slug": "spider-man-brand-new-day",

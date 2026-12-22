@@ -6,7 +6,7 @@ var ARMOVI_MOVIES = [
   "lang": "English · Marvel",
   "rel": "17 Dec 2026 (India)",
   "running": true,
-  "ww": "$975M",
+  "ww": "$977.2M",
   "href": "avengers-doomsday-box-office-collection.html",
   "poster": "avengers-doomsday"
  },
@@ -26,7 +26,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Shraddha Kapoor",
   "rel": "4 Dec 2026",
   "running": true,
-  "ww": "₹158.4 cr",
+  "ww": "₹164.24 cr",
   "href": "eetha-box-office-collection.html",
   "poster": "eetha"
  },
@@ -46,7 +46,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Santhanam",
   "rel": "18 Dec 2026",
   "running": true,
-  "ww": "₹9.9 cr",
+  "ww": "₹12.13 cr",
   "href": "love-bite-box-office-collection.html",
   "poster": "love-bite"
  },
@@ -56,7 +56,7 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu · Priyadarshi",
   "rel": "11 Dec 2026",
   "running": true,
-  "ww": "₹32–36 cr",
+  "ww": "₹38.18 cr",
   "href": "idupu-kayitham-box-office-collection.html",
   "poster": "idupu-kayitham"
  },
@@ -76,7 +76,7 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu",
   "rel": "4 Dec 2026",
   "running": true,
-  "ww": "₹73.89 cr",
+  "ww": "₹74.33 cr",
   "href": "vrushakarma-box-office-collection.html",
   "poster": "vrushakarma"
  },
@@ -86,7 +86,7 @@ var ARMOVI_MOVIES = [
   "lang": "Malayalam",
   "rel": "3 Dec 2026",
   "running": true,
-  "ww": "₹69.15 cr",
+  "ww": "₹69.15–69.64 cr",
   "href": "mayan-beyond-the-shadows-box-office-collection.html",
   "poster": "mayan-beyond-the-shadows"
  },
@@ -96,7 +96,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi",
   "rel": "4 Dec 2026",
   "running": true,
-  "ww": "₹54.97 cr",
+  "ww": "~₹54.97–55.05 cr",
   "href": "maatrubhumi-may-war-rest-in-peace-box-office-collection.html",
   "poster": "maatrubhumi-may-war-rest-in-peace"
  },
