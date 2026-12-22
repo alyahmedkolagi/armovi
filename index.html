@@ -22,14 +22,14 @@
 <!-- Site name for Google Search: without this (and og:site_name above)
      Google fell back to "Netlify", the host, above the URL. -->
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "WebSite", "name": "ARMOVI", "alternateName": "ARMOVI Box Office", "url": "https://armovi.netlify.app/"}
+{"@context": "https://schema.org", "@type": "WebSite", "name": "ARMOVI", "alternateName": "ARMOVI Box Office", "url": "https://armovi.box-officecollections.workers.dev/"}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="canonical" href="https://armovi.netlify.app/" />
+<link rel="canonical" href="https://armovi.box-officecollections.workers.dev/" />
 <meta property="og:type" content="website" />
-<meta property="og:url" content="https://armovi.netlify.app/" />
+<meta property="og:url" content="https://armovi.box-officecollections.workers.dev/" />
 <meta property="og:title" content="ARMOVI — Box Office Collection, Budget vs Worldwide Collection" />
 <meta property="og:description" content="ARMOVI — day-wise box office collection for Bollywood, Hollywood and South Indian movies, live updated 22 December 2026. Avengers: Doomsday Day 6 India live estimate ₹17.09 cr as of 16:00 IST (BoxOfficeIndia24, not final) after a $977.2M worldwide opening; Eetha Day 19 live estimate ₹2.84 cr; Ramayana ₹1,100 cr India net settled. Budget, India net, worldwide total, official trailer and sources for every film." />
 <meta property="og:image" content="https://i.ytimg.com/vi/Wb8Tq_HD4E8/hqdefault.jpg" />
@@ -425,7 +425,7 @@
      land on "Webpage not available". So every article also lives in
      this file as an inert <template>, and the router at the bottom
      clones the right one in here. The standalone pages under
-     assets/movies/ still exist for Netlify and Google, generated from
+     assets/movies/ still exist for Cloudflare and Google, generated from
      the same data by the same script.
 
      These rules mirror assets/article.css, scoped to #movie-view so
@@ -862,7 +862,7 @@
 <!-- One movie's full article lands here when its poster is tapped. The
      Muse phone app serves only this entry page, so articles open in
      this view instead of navigating to a second HTML document; the
-     standalone pages under assets/movies/ remain the Netlify/Google
+     standalone pages under assets/movies/ remain the Cloudflare/Google
      copies. The router in the script at the bottom fills this in. -->
 <main class="wrap" id="movie-view" hidden></main>
 
@@ -5332,7 +5332,7 @@ document.getElementById("social-close").addEventListener("click", function(){
 
    Links still point at the real standalone pages. Crawlers, no-JS
    visitors and ctrl/cmd-clicks follow them to assets/movies/, which
-   is what Netlify and Google need; ordinary taps are intercepted
+   is what Cloudflare and Google need; ordinary taps are intercepted
    here. Hash changes push real history entries, so the Android back
    button walks back through movies and returns to the homepage where
    the reader left it. */
@@ -5466,7 +5466,7 @@ document.addEventListener("click", function(e){
       browser sends no Referer, so YouTube blocks the player no matter
       what the code says. In that case we show an honest card with the
       poster and a Watch-on-YouTube button instead of YouTube's raw
-      error screen. On Netlify (https) the same tap plays inline. */
+      error screen. On the live site (https) the same tap plays inline. */
 function trailerCanEmbed(){
   return /^https?:$/.test(location.protocol) &&
          !!location.origin && location.origin !== "null";
