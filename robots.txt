@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://armovi.alyahmedfb.workers.dev/sitemap.xml
+Sitemap: https://armovi.box-officecollections.workers.dev/sitemap.xml
