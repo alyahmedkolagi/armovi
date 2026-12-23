@@ -11,6 +11,16 @@ var ARMOVI_MOVIES = [
   "poster": "avengers-doomsday"
  },
  {
+  "t": "King",
+  "ind": "Bollywood",
+  "lang": "Hindi · Shah Rukh Khan, Suhana Khan",
+  "rel": "24 Dec 2026",
+  "running": true,
+  "ww": "₹25.76 cr",
+  "href": "king-box-office-collection.html",
+  "poster": "king"
+ },
+ {
   "t": "Dune: Part Three",
   "ind": "Hollywood",
   "lang": "English · Warner Bros.",
