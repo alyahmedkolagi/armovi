@@ -6,7 +6,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Tamil · Telugu · Shah Rukh Khan, Suhana Khan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹23.15 cr",
+  "ww": "₹47.27 cr",
   "href": "king-box-office-collection.html",
   "poster": "king"
  },
@@ -26,7 +26,7 @@ var ARMOVI_MOVIES = [
   "lang": "Malayalam · Mohanlal, Meera Jasmine",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹16.92 cr",
+  "ww": "₹8.37 cr",
   "href": "athimanoharam-box-office-collection.html",
   "poster": "athimanoharam"
  },
@@ -36,7 +36,7 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu · Nandamuri Balakrishna, Kajal Aggarwal",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹7.99 cr",
+  "ww": "₹9.49 cr",
   "href": "dada-box-office-collection.html",
   "poster": "dada"
  },
@@ -56,7 +56,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Jiiva, Rajisha Vijayan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹75 lakh",
+  "ww": "₹0.84 cr",
   "href": "thagappan-box-office-collection.html",
   "poster": "thagappan"
  },
@@ -66,7 +66,7 @@ var ARMOVI_MOVIES = [
   "lang": "Kannada · Dhananjaya, Reeshma Nanaiah",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹29.69 lakh",
+  "ww": "₹52.93 lakh",
   "href": "anna-from-mexico-box-office-collection.html",
   "poster": "anna-from-mexico"
  },
