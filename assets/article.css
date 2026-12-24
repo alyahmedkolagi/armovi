@@ -109,7 +109,14 @@ h1 .h1-suffix{display:block;font-size:.46em;line-height:1.05;letter-spacing:.07e
 h1 .h1-suffix .thin{color:var(--red2)}
 .meta-line{color:var(--muted);font-size:.95rem;margin:0 0 22px}
 .meta-line b{color:#fff}
-.hero-grid{display:grid;gap:16px;align-items:start}
+/* minmax(0,1fr), never a bare implicit column: a glance stat value
+   set nowrap ("Day 1 live \u20b936.84 cr net (BOI24, 2:41 pm IST)") sized
+   the column to its own min-content and blew the whole article past
+   phone width -- trailer and stat card clipped at the right edge,
+   the page reading as a desktop site. King/Athimanoharam/Dada hit
+   it first; the column now cannot exceed the wrap. */
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:start}
+.hero-grid>*{min-width:0;max-width:100%}
 @media(min-width:920px){.hero-grid{grid-template-columns:minmax(0,1.65fr) minmax(280px,1fr)}}
 
 /* trailer occupies the poster slot */
@@ -153,16 +160,16 @@ h1 .h1-suffix .thin{color:var(--red2)}
 .big-s{font-size:.84rem;color:var(--muted);margin-top:4px}
 .stat-list{display:grid;margin-top:16px}
 .stat{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid rgba(255,255,255,.09)}
-.stat .l{font-size:.82rem;color:var(--muted);font-weight:700}
+.stat .l{font-size:.82rem;color:var(--muted);font-weight:700;flex:1 1 auto;min-width:0}
 .stat .l small{display:block;color:var(--faint);font-weight:500;margin-top:2px;line-height:1.4}
-.stat .n{font-family:"Bebas Neue","Arial Narrow","Roboto Condensed",sans-serif-condensed,sans-serif;font-size:1.5rem;letter-spacing:.03em;white-space:nowrap;text-align:right}
+.stat .n{font-family:"Bebas Neue","Arial Narrow","Roboto Condensed",sans-serif-condensed,sans-serif;font-size:1.5rem;letter-spacing:.03em;text-align:right;flex:0 1 auto;min-width:0;overflow-wrap:break-word}
 /* The verdict lives here, in full. Homepage poster cards carry no
    verdict pill: "Record opening", "Below average" and "All-time
    blockbuster" truncated beside the "Day-wise" link at phone widths.
    This pill wraps instead of clipping, whatever the label. */
 .verdict-wrap{margin-top:16px;display:grid;gap:7px;justify-items:start}
 .verdict-label{font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
-.verdict{display:inline-flex;font-size:.88rem;font-weight:800;line-height:1.35;padding:8px 15px;border-radius:999px;border:1px solid;
+.verdict{display:inline-flex;max-width:100%;font-size:.88rem;font-weight:800;line-height:1.35;padding:8px 15px;border-radius:999px;border:1px solid;
   white-space:normal;overflow-wrap:normal;word-break:normal;text-align:left}
 .verdict.good{color:#7cf0b2;border-color:rgba(47,214,122,.45);background:rgba(47,214,122,.10)}
 .verdict.run{color:#ffd7da;border-color:rgba(229,9,20,.55);background:rgba(229,9,20,.12)}
@@ -191,8 +198,8 @@ section{padding-top:clamp(30px,5vw,48px)}
 .table-panel{border-radius:22px;padding:clamp(16px,3vw,26px);margin-top:18px}
 .table-panel h3{font-family:"Bebas Neue","Arial Narrow","Roboto Condensed",sans-serif-condensed,sans-serif;text-transform:uppercase;font-weight:400;font-size:1.65rem;letter-spacing:.03em;margin:0}
 .table-panel .intro{color:var(--muted);font-size:.92rem;margin:7px 0 16px;max-width:48rem}
-.day-chips{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin:0 0 16px}
-@media(min-width:700px){.day-chips{grid-template-columns:repeat(4,1fr)}}
+.day-chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:0 0 16px}
+@media(min-width:700px){.day-chips{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .day-chip{background:rgba(0,0,0,.34);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:12px 14px}
 .day-chip .l{font-size:.66rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
 .day-chip .n{font-family:"Bebas Neue","Arial Narrow","Roboto Condensed",sans-serif-condensed,sans-serif;font-size:1.65rem;line-height:1.05;margin-top:4px}
@@ -203,8 +210,12 @@ caption{text-align:left;color:var(--faint);font-size:.8rem;padding-bottom:8px}
 th{font-size:.68rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--faint);
   text-align:right;padding:10px 8px;border-bottom:1px solid rgba(255,255,255,.16)}
 th:first-child,td:first-child{text-align:left;padding-left:2px}
-td{padding:10px 8px;border-bottom:1px solid rgba(255,255,255,.07);text-align:right;font-variant-numeric:tabular-nums;vertical-align:top}
-td:first-child{font-weight:800;white-space:nowrap}
+td{overflow-wrap:break-word;padding:10px 8px;border-bottom:1px solid rgba(255,255,255,.07);text-align:right;font-variant-numeric:tabular-nums;vertical-align:top}
+/* first cells wrap: advance tables name a tracker snapshot there
+   ("BOI24 \u00b7 India \u00b7 closed 2:00 am IST, 24 Dec"), and nowrap
+   pushed those tables past phone width. Day rows keep their date
+   on its own line via td .date below. */
+td:first-child{font-weight:800}
 td .date{display:block;font-size:.76rem;color:var(--faint);font-weight:600;white-space:normal}
 tbody tr:hover{background:rgba(255,255,255,.04)}
 tr.latest{background:rgba(229,9,20,.10)}

@@ -459,7 +459,10 @@
   #movie-view h1 .h1-suffix .thin{color:var(--red2)}
   #movie-view .meta-line{color:var(--muted); font-size:.95rem; margin:0 0 22px}
   #movie-view .meta-line b{color:#fff}
-  #movie-view .hero-grid{display:grid; gap:16px; align-items:start}
+  /* minmax(0,1fr): a nowrap glance value must never size this column
+     past phone width (see assets/article.css, same fix). */
+  #movie-view .hero-grid{display:grid; grid-template-columns:minmax(0,1fr); gap:16px; align-items:start}
+  #movie-view .hero-grid>*{min-width:0; max-width:100%}
   @media(min-width:920px){ #movie-view .hero-grid{grid-template-columns:minmax(0,1.65fr) minmax(280px,1fr)} }
 
   /* the trailer occupies the poster slot, exactly as on the standalone page */
@@ -515,15 +518,15 @@
   #movie-view .stat-list{display:grid; margin-top:16px}
   #movie-view .stat{display:flex; justify-content:space-between; gap:16px; padding:12px 0;
     border-top:1px solid rgba(255,255,255,.09)}
-  #movie-view .stat .l{font-size:.82rem; color:var(--muted); font-weight:700}
+  #movie-view .stat .l{font-size:.82rem; color:var(--muted); font-weight:700; flex:1 1 auto; min-width:0}
   #movie-view .stat .l small{display:block; color:var(--faint); font-weight:500; margin-top:2px; line-height:1.4}
   #movie-view .stat .n{font-family:"Bebas Neue","Arial Narrow","Roboto Condensed",sans-serif-condensed,sans-serif;
-    font-size:1.5rem; letter-spacing:.03em; white-space:nowrap; text-align:right}
+    font-size:1.5rem; letter-spacing:.03em; text-align:right; flex:0 1 auto; min-width:0; overflow-wrap:break-word}
   /* the full verdict, readable at any width — it wraps, never clips */
   #movie-view .verdict-wrap{margin-top:16px; display:grid; gap:7px; justify-items:start}
   #movie-view .verdict-label{font-size:.66rem; font-weight:800; letter-spacing:.12em;
     text-transform:uppercase; color:var(--faint)}
-  #movie-view .verdict{display:inline-flex; font-size:.88rem; font-weight:800; line-height:1.35;
+  #movie-view .verdict{display:inline-flex; max-width:100%; font-size:.88rem; font-weight:800; line-height:1.35;
     padding:8px 15px; border-radius:999px; border:1px solid; white-space:normal;
     overflow-wrap:normal; word-break:normal; text-align:left}
   #movie-view .verdict.good{color:#7cf0b2; border-color:rgba(47,214,122,.45); background:rgba(47,214,122,.10)}
@@ -548,8 +551,8 @@
   #movie-view .table-panel h3{font-family:"Bebas Neue","Arial Narrow","Roboto Condensed",sans-serif-condensed,sans-serif;
     text-transform:uppercase; font-weight:400; font-size:1.65rem; letter-spacing:.03em; margin:0}
   #movie-view .table-panel .intro{color:var(--muted); font-size:.92rem; margin:7px 0 16px; max-width:48rem}
-  #movie-view .day-chips{display:grid; grid-template-columns:repeat(2,1fr); gap:9px; margin:0 0 16px}
-  @media(min-width:700px){ #movie-view .day-chips{grid-template-columns:repeat(4,1fr)} }
+  #movie-view .day-chips{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; margin:0 0 16px}
+  @media(min-width:700px){ #movie-view .day-chips{grid-template-columns:repeat(4,minmax(0,1fr))} }
   #movie-view .day-chip{background:rgba(0,0,0,.34); border:1px solid rgba(255,255,255,.09);
     border-radius:14px; padding:12px 14px}
   #movie-view .day-chip .l{font-size:.66rem; font-weight:800; letter-spacing:.1em;
@@ -563,9 +566,9 @@
   #movie-view th{font-size:.68rem; font-weight:800; letter-spacing:.09em; text-transform:uppercase;
     color:var(--faint); text-align:right; padding:10px 8px; border-bottom:1px solid rgba(255,255,255,.16)}
   #movie-view th:first-child, #movie-view td:first-child{text-align:left; padding-left:2px}
-  #movie-view td{padding:10px 8px; border-bottom:1px solid rgba(255,255,255,.07); text-align:right;
+  #movie-view td{overflow-wrap:break-word; padding:10px 8px; border-bottom:1px solid rgba(255,255,255,.07); text-align:right;
     font-variant-numeric:tabular-nums; vertical-align:top}
-  #movie-view td:first-child{font-weight:800; white-space:nowrap}
+  #movie-view td:first-child{font-weight:800} /* wraps: advance-table tracker snapshots are long (see article.css) */
   #movie-view td .date{display:block; font-size:.76rem; color:var(--faint); font-weight:600; white-space:normal}
   #movie-view tbody tr:hover{background:rgba(255,255,255,.04)}
   #movie-view tr.latest{background:rgba(229,9,20,.10)}
