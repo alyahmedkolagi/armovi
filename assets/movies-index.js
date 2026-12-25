@@ -6,7 +6,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Tamil · Telugu · Shah Rukh Khan, Suhana Khan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹47.27 cr",
+  "ww": "₹99.05 cr",
   "href": "king-box-office-collection.html",
   "poster": "king"
  },
@@ -21,12 +21,32 @@ var ARMOVI_MOVIES = [
   "poster": "avengers-doomsday"
  },
  {
+  "t": "Irandu Vaanam",
+  "ind": "South",
+  "lang": "Tamil · Vishnu Vishal, Mamitha Baiju",
+  "rel": "25 Dec 2026",
+  "running": true,
+  "ww": "₹1.82 cr",
+  "href": "irandu-vaanam-box-office-collection.html",
+  "poster": "irandu-vaanam"
+ },
+ {
+  "t": "Reality",
+  "ind": "South",
+  "lang": "Telugu · Kiran Abbavaram, Devika Bhatt",
+  "rel": "25 Dec 2026",
+  "running": true,
+  "ww": "₹2.16 cr",
+  "href": "reality-box-office-collection.html",
+  "poster": "reality"
+ },
+ {
   "t": "Athimanoharam",
   "ind": "South",
   "lang": "Malayalam · Mohanlal, Meera Jasmine",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹8.37 cr",
+  "ww": "₹9.25 cr",
   "href": "athimanoharam-box-office-collection.html",
   "poster": "athimanoharam"
  },
@@ -36,7 +56,7 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu · Nandamuri Balakrishna, Kajal Aggarwal",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹9.49 cr",
+  "ww": "₹21.75 cr",
   "href": "dada-box-office-collection.html",
   "poster": "dada"
  },
@@ -56,7 +76,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Jiiva, Rajisha Vijayan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹0.84 cr",
+  "ww": "₹0.90 cr",
   "href": "thagappan-box-office-collection.html",
   "poster": "thagappan"
  },
@@ -66,7 +86,7 @@ var ARMOVI_MOVIES = [
   "lang": "Kannada · Dhananjaya, Reeshma Nanaiah",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹52.93 lakh",
+  "ww": "₹0.69 cr",
   "href": "anna-from-mexico-box-office-collection.html",
   "poster": "anna-from-mexico"
  },
@@ -76,7 +96,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Prabhu Deva, Yogi Babu",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹22.02 lakh",
+  "ww": "₹0.52 cr",
   "href": "moonwalk-box-office-collection.html",
   "poster": "moonwalk"
  },
@@ -116,7 +136,7 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu · Priyadarshi",
   "rel": "11 Dec 2026",
   "running": true,
-  "ww": "₹40.07 cr",
+  "ww": "₹43.28 cr",
   "href": "idupu-kayitham-box-office-collection.html",
   "poster": "idupu-kayitham"
  },
