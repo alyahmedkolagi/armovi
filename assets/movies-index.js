@@ -6,7 +6,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Tamil · Telugu · Shah Rukh Khan, Suhana Khan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹188.30 cr",
+  "ww": "₹183.90 cr",
   "href": "king-box-office-collection.html",
   "poster": "king"
  },
@@ -16,7 +16,7 @@ var ARMOVI_MOVIES = [
   "lang": "English · Marvel",
   "rel": "17 Dec 2026 (India)",
   "running": true,
-  "ww": "$1.08B",
+  "ww": "$1.253B",
   "href": "avengers-doomsday-box-office-collection.html",
   "poster": "avengers-doomsday"
  },
@@ -26,7 +26,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Vishnu Vishal, Mamitha Baiju",
   "rel": "25 Dec 2026",
   "running": true,
-  "ww": "₹2.77 cr",
+  "ww": "₹3.50 cr",
   "href": "irandu-vaanam-box-office-collection.html",
   "poster": "irandu-vaanam"
  },
@@ -36,9 +36,29 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu · Kiran Abbavaram, Devika Bhatt",
   "rel": "25 Dec 2026",
   "running": true,
-  "ww": "₹6.05 cr",
+  "ww": "₹7.45 cr",
   "href": "reality-box-office-collection.html",
   "poster": "reality"
+ },
+ {
+  "t": "Jumanji: Open World",
+  "ind": "Hollywood",
+  "lang": "English · Sony Pictures · Dwayne Johnson, Kevin Hart, Jack Black",
+  "rel": "25 Dec 2026 (North America)",
+  "running": true,
+  "ww": "$5.6M",
+  "href": "jumanji-open-world-box-office-collection.html",
+  "poster": "jumanji-open-world"
+ },
+ {
+  "t": "Werwulf",
+  "ind": "Hollywood",
+  "lang": "English · Focus Features · Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe",
+  "rel": "25 Dec 2026 (North America)",
+  "running": true,
+  "ww": "$2.35M",
+  "href": "werwulf-box-office-collection.html",
+  "poster": "werwulf"
  },
  {
   "t": "Athimanoharam",
@@ -46,7 +66,7 @@ var ARMOVI_MOVIES = [
   "lang": "Malayalam · Mohanlal, Meera Jasmine",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹19.42 cr",
+  "ww": "₹41.90 cr",
   "href": "athimanoharam-box-office-collection.html",
   "poster": "athimanoharam"
  },
@@ -56,7 +76,7 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu · Nandamuri Balakrishna, Kajal Aggarwal",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹21.75 cr",
+  "ww": "₹29.40 cr",
   "href": "dada-box-office-collection.html",
   "poster": "dada"
  },
@@ -66,7 +86,7 @@ var ARMOVI_MOVIES = [
   "lang": "English · Warner Bros.",
   "rel": "18 Dec 2026",
   "running": true,
-  "ww": "$181M",
+  "ww": "$251.67M",
   "href": "dune-part-three-box-office-collection.html",
   "poster": "dune-part-three"
  },
@@ -86,7 +106,7 @@ var ARMOVI_MOVIES = [
   "lang": "Kannada · Dhananjaya, Reeshma Nanaiah",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹0.69 cr",
+  "ww": "₹1.91 cr",
   "href": "anna-from-mexico-box-office-collection.html",
   "poster": "anna-from-mexico"
  },
@@ -96,7 +116,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Prabhu Deva, Yogi Babu",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹0.52 cr",
+  "ww": "₹0.94 cr",
   "href": "moonwalk-box-office-collection.html",
   "poster": "moonwalk"
  },
