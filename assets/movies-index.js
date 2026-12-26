@@ -6,7 +6,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Tamil · Telugu · Shah Rukh Khan, Suhana Khan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹183.90 cr",
+  "ww": "₹256.55 cr",
   "href": "king-box-office-collection.html",
   "poster": "king"
  },
@@ -46,7 +46,7 @@ var ARMOVI_MOVIES = [
   "lang": "English · Sony Pictures · Dwayne Johnson, Kevin Hart, Jack Black",
   "rel": "25 Dec 2026 (North America)",
   "running": true,
-  "ww": "$5.6M",
+  "ww": "$25.85M",
   "href": "jumanji-open-world-box-office-collection.html",
   "poster": "jumanji-open-world"
  },
@@ -56,7 +56,7 @@ var ARMOVI_MOVIES = [
   "lang": "English · Focus Features · Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe",
   "rel": "25 Dec 2026 (North America)",
   "running": true,
-  "ww": "$2.35M",
+  "ww": "$9.25M",
   "href": "werwulf-box-office-collection.html",
   "poster": "werwulf"
  },
