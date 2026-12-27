@@ -6,7 +6,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Tamil · Telugu · Shah Rukh Khan, Suhana Khan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹257.75 cr",
+  "ww": "₹326.82 cr",
   "href": "king-box-office-collection.html",
   "poster": "king"
  },
@@ -46,7 +46,7 @@ var ARMOVI_MOVIES = [
   "lang": "English · Sony Pictures · Dwayne Johnson, Kevin Hart, Jack Black",
   "rel": "25 Dec 2026 (North America)",
   "running": true,
-  "ww": "$25.85M",
+  "ww": "$114M",
   "href": "jumanji-open-world-box-office-collection.html",
   "poster": "jumanji-open-world"
  },
@@ -56,7 +56,7 @@ var ARMOVI_MOVIES = [
   "lang": "English · Focus Features · Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe",
   "rel": "25 Dec 2026 (North America)",
   "running": true,
-  "ww": "$9.25M",
+  "ww": "$20M",
   "href": "werwulf-box-office-collection.html",
   "poster": "werwulf"
  },
@@ -66,7 +66,7 @@ var ARMOVI_MOVIES = [
   "lang": "English · Paramount Pictures · David Corenswet, Michael Shannon",
   "rel": "25 Dec 2026 (North America)",
   "running": true,
-  "ww": "$4.43M",
+  "ww": "$9.4M",
   "href": "mr-irrelevant-box-office-collection.html",
   "poster": "mr-irrelevant"
  },
@@ -86,7 +86,7 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu · Nandamuri Balakrishna, Kajal Aggarwal",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹32.60 cr",
+  "ww": "₹35.85 cr",
   "href": "dada-box-office-collection.html",
   "poster": "dada"
  },

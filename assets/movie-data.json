@@ -1,5 +1,5 @@
 {
- "updated": "27 December 2026 (afternoon live update)",
+ "updated": "27 December 2026 (night early-estimate update)",
  "movies": [
   {
    "t": "King",
@@ -12,30 +12,30 @@
    "ghost": "K",
    "budget": "₹350–400 cr",
    "budgetS": "Reported range; not confirmed by the makers",
-   "ww": "₹257.75 cr",
-   "wwS": "Worldwide gross, 3 days settled, revised Sun 27 Dec afternoon (Sacnilk); overseas crossed ₹100 cr",
-   "wwUSD": 28.6,
-   "ratio": 0.74,
-   "ratioNote": "Break-even line: at a reported ₹350–400 cr budget, the rough 2.5× theatrical break-even sits near ₹875–1,000 cr worldwide gross. Three settled days stand at ₹257.75 cr worldwide (Sacnilk revised, 27 Dec afternoon).",
-   "glanceLabel": "Worldwide collection · 3 days settled, revised",
-   "wwLabel": "Worldwide · 3 days settled, revised",
-   "statusText": "<b>Day 4 live</b> — Sun 27 Dec, ₹18.44 cr India net so far (Sacnilk live estimate as of 4:03 PM IST, not final); Day 3 revised to ₹36.55 cr net, 3-day ₹131.55 cr / ₹257.75 cr worldwide",
+   "ww": "₹326.82 cr",
+   "wwS": "Worldwide gross, 4 days incl. Day 4 early estimate, Sun 27 Dec night (Sacnilk); crossed ₹300 cr worldwide and ₹150 cr India net",
+   "wwUSD": 36.3,
+   "ratio": 0.93,
+   "ratioNote": "Break-even line: at a reported ₹350–400 cr budget, the rough 2.5× theatrical break-even sits near ₹875–1,000 cr worldwide gross. Four days incl. the Day 4 early estimate stand at ₹326.82 cr worldwide gross (Sacnilk, 27 Dec night; may revise tomorrow morning).",
+   "glanceLabel": "Worldwide collection · 4 days incl. Day 4 early estimate",
+   "wwLabel": "Worldwide · 4 days incl. Day 4 early estimate",
+   "statusText": "<b>Day 4 early estimate</b> — Sun 27 Dec night, ₹36.75 cr India net (Sacnilk early estimate, may revise tomorrow morning); 4-day ₹168.30 cr net / ₹326.82 cr worldwide gross — crossed ₹150 cr India net and ₹300 cr worldwide",
    "pageTitle": "King Box Office Collection Day Wise | ARMOVI",
-   "description": "King box office collection day wise: Shah Rukh Khan's King released Thursday 24 December 2026 in Hindi, Tamil and Telugu, against a reported ₹350–400 cr budget. Day 3 revised to ₹36.55 cr India net, 3-day ₹131.55 cr net / ₹257.75 cr worldwide gross (Sacnilk revised, Sun 27 Dec 2026 afternoon); Day 1 ₹49.25 cr, Day 2 ₹45.75 cr. Trailer, budget, verdict and day-wise table, updated 27 December 2026 (afternoon live update).",
+   "description": "King box office collection day wise: Shah Rukh Khan's King released Thursday 24 December 2026 in Hindi, Tamil and Telugu, against a reported ₹350–400 cr budget. Day 4 early estimate ₹36.75 cr India net, 4-day ₹168.30 cr net / ₹326.82 cr worldwide gross (Sacnilk, Sun 27 Dec 2026 night; may revise tomorrow morning); Day 3 revised to ₹36.55 cr, Day 1 ₹49.25 cr, Day 2 ₹45.75 cr. Trailer, budget, verdict and day-wise table, updated 27 December 2026 (night early-estimate update).",
    "collectionHeading": "Collection, day by day",
-   "collectionIntro": "Live banner above = Sunday running estimate; table = settled Sacnilk series through Sat 26 Dec (Day 3 revised Sun afternoon). Other trackers/advance below, labelled.",
+   "collectionIntro": "Banner above = Sunday Day 4 early estimate; table = Sacnilk series with the Day 4 row labelled early estimate (may revise tomorrow morning). Other trackers/advance below, labelled.",
    "note2": "Advance booking (tickets sold before release), live estimates and settled collection are three different kinds of number and must not be added together. Each figure on this page keeps its tracker, date and scope; tracker disagreements are shown as a range, never merged into the Sacnilk table.",
    "searchTerms": "shah rukh khan srk suhana khan siddharth anand advance booking red chillies",
-   "homeL": "India net · 3 days settled, revised",
-   "home": "₹131.55 cr",
-   "homeS": "Sacnilk: Day 1 ₹49.25 cr + Day 2 ₹45.75 cr + Day 3 ₹36.55 cr revised",
-   "extraL": "Day 4 live · Sun 27 Dec (not final)",
-   "extra": "₹18.44 cr net so far",
-   "extraS": "Sacnilk live, 4:03 PM IST · 9,465 shows · 4-day ₹149.99 cr incl. live · Bollywood Hungama live ₹17.68 cr (separate)",
-   "latest": "Day 4 live ₹18.44 cr net so far (Sacnilk, 4:03 PM IST, not final), 4-day ₹149.99 cr incl. live; Day 3 revised ₹36.55 cr, 3-day ₹131.55 cr / ₹257.75 cr WW",
-   "verdict": "Day 4 live ₹18.44 cr net so far (Sacnilk, 4:03 PM IST, not final) · Day 3 revised ₹36.55 cr, 3-day ₹131.55 cr / ₹257.75 cr WW",
+   "homeL": "India net · 4 days incl. Day 4 early estimate",
+   "home": "₹168.30 cr",
+   "homeS": "Sacnilk: Day 1 ₹49.25 cr + Day 2 ₹45.75 cr + Day 3 ₹36.55 cr revised + Day 4 ₹36.75 cr early estimate (27 Dec night)",
+   "extraL": "Day 4 early estimate · Sun 27 Dec night",
+   "extra": "₹36.75 cr net",
+   "extraS": "Sacnilk early estimate, may revise tomorrow morning · Hindi ₹36.25 cr, Telugu ₹35 lakh, Tamil ₹15 lakh · India gross ₹201.82 cr, overseas ₹125 cr total",
+   "latest": "Day 4 early estimate ₹36.75 cr India net (Sacnilk, Sun 27 Dec night, may revise tomorrow morning), 4-day ₹168.30 cr net / ₹201.82 cr India gross / ₹326.82 cr worldwide gross; crossed ₹150 cr India net and ₹300 cr worldwide",
+   "verdict": "Crossed ₹150 cr India net and ₹300 cr worldwide · Day 4 early estimate ₹36.75 cr net (Sacnilk, 27 Dec night, may revise) · 4-day ₹168.30 cr / ₹326.82 cr WW",
    "v": "run",
-   "note": "Shah Rukh Khan returns with director Siddharth Anand (Pathaan) in King, released Thursday 24 December 2026 in Hindi, Tamil and Telugu (Red Chillies with Marflix; Suhana Khan, Deepika Padukone). Day 1 settled at ₹49.25 crore India net — Hindi ₹48.25 crore, Telugu ₹0.65 crore, Tamil ₹0.35 crore — with ₹59.05 crore India gross from 18,232 shows, about ₹40 crore overseas and ₹99.05 crore worldwide gross (Sacnilk final). BOI24's final reads ₹48.80 crore net / ₹57.58 crore gross and some reports ₹48.50 crore net / ₹98.15 crore worldwide — a ₹48.50–49.25 crore range; the table stays on Sacnilk. Day 1 advance had closed at ₹32.81 crore gross incl. block seats (Sacnilk), kept separate below. Against a reported ₹350–400 crore budget (rough 2.5× break-even near ₹875–1,000 crore worldwide), the Christmas weekend hold decides the verdict. Day 2 was REVISED by Sacnilk on Sat 26 Dec afternoon: ₹45.25→₹45.75 crore net, 2-day ₹95.00 crore, worldwide to Day 2 ₹183.90 crore (morning ₹94.50/₹188.30 crore superseded). BOI24 reads Day 2 at ₹45.69 crore (2-day ₹94.49 crore), Bollywood Hungama ₹44.07 crore — separate series below. Day 3 was revised Sun afternoon to ₹36.55 crore net (16,574 shows): 3-day ₹131.55 crore, ₹257.75 crore worldwide, overseas past ₹100 crore. Day 4 live: ₹18.44 crore net so far, 4:03 PM IST (Sacnilk, 9,465 shows, not final); 4-day ₹149.99 crore incl. live. Bollywood Hungama live Day 4 ₹17.68 crore (separate). A trimmed version (8 cuts, about 8 minutes 54 seconds shorter) reaches theatres from Sunday 27 December, as reported. Day 4 advance: ₹21.36 crore gross, 655,423 tickets by 10:00 pm IST 26 Dec (Sacnilk), kept separate.",
+   "note": "Shah Rukh Khan returns with director Siddharth Anand (Pathaan) in King, released Thursday 24 December 2026 in Hindi, Tamil and Telugu (Red Chillies with Marflix; Suhana Khan, Deepika Padukone). Day 1 settled at ₹49.25 crore India net — Hindi ₹48.25 crore, Telugu ₹0.65 crore, Tamil ₹0.35 crore — with ₹59.05 crore India gross from 18,232 shows, about ₹40 crore overseas and ₹99.05 crore worldwide gross (Sacnilk final). BOI24's final reads ₹48.80 crore net / ₹57.58 crore gross and some reports ₹48.50 crore net / ₹98.15 crore worldwide — a ₹48.50–49.25 crore range; the table stays on Sacnilk. Day 1 advance had closed at ₹32.81 crore gross incl. block seats (Sacnilk), kept separate below. Against a reported ₹350–400 crore budget (rough 2.5× break-even near ₹875–1,000 crore worldwide), the Christmas weekend hold decides the verdict. Day 2 was REVISED by Sacnilk on Sat 26 Dec afternoon: ₹45.25→₹45.75 crore net, 2-day ₹95.00 crore, worldwide to Day 2 ₹183.90 crore (morning ₹94.50/₹188.30 crore superseded). BOI24 reads Day 2 at ₹45.69 crore (2-day ₹94.49 crore), Bollywood Hungama ₹44.07 crore — separate series below. Day 3 was revised Sun afternoon to ₹36.55 crore net (16,574 shows): 3-day ₹131.55 crore, ₹257.75 crore worldwide, overseas past ₹100 crore. Day 4 early estimate (Sun 27 Dec night, Sacnilk, may revise tomorrow morning): ₹36.75 crore India net — Hindi ₹36.25 crore, Telugu ₹35 lakh, Tamil ₹15 lakh — for a 4-day ₹168.30 crore India net, ₹201.82 crore India gross, overseas Day 4 ₹25 crore / total ₹125 crore and ₹326.82 crore worldwide gross; King has crossed ₹150 crore India net and ₹300 crore worldwide. A trimmed version (8 cuts, about 8 minutes 54 seconds shorter) reaches theatres from Sunday 27 December, as reported. Day 4 advance: ₹21.36 crore gross, 655,423 tickets by 10:00 pm IST 26 Dec (Sacnilk), kept separate.",
    "src": "Sacnilk · BOI24",
    "url": "https://www.sacnilk.com/movie/King_2026",
    "slug": "king",
@@ -47,11 +47,11 @@
     "channel": "Red Chillies Entertainment"
    },
    "reRelease": null,
-   "lastUpdated": "27 December 2026 (afternoon live update)",
+   "lastUpdated": "27 December 2026 (night early-estimate update)",
    "tables": [
     {
      "heading": "Day-wise box office collection",
-     "intro": "Every settled day of the run in one table, Sacnilk series. A new row is added each morning while the film stays in cinemas.",
+     "intro": "Every day of the run in one table, Sacnilk series. Days 1–3 are settled (Day 3 revised); the Day 4 row is Sunday's early estimate and may revise tomorrow morning.",
      "columns": [
       "Day",
       "India net",
@@ -76,11 +76,17 @@
        "₹36.55 cr",
        "₹131.55 cr",
        "Settled, revised Sun afternoon · Sacnilk"
+      ],
+      [
+       "Day 4 · Sun 27 Dec 2026",
+       "₹36.75 cr",
+       "₹168.30 cr",
+       "Early estimate · Sacnilk, 27 Dec night — may revise"
       ]
      ],
-     "source": "Sacnilk settled series, revised Sun 27 Dec 2026 afternoon (through Sat 26 Dec)",
+     "source": "Sacnilk series, Sun 27 Dec 2026 night (Day 4 early estimate)",
      "sourceUrl": "https://www.sacnilk.com/movie/King_2026",
-     "note": "Day 1: Hindi ₹48.25 cr, Telugu ₹0.65 cr, Tamil ₹0.35 cr; India gross ₹59.05 cr, worldwide ₹99.05 cr. Day 2 revised 26 Dec afternoon: ₹45.25→₹45.75 cr net. Day 3 revised Sun 27 Dec afternoon: ₹35.55→₹36.55 cr net from 16,574 shows; 3-day ₹131.55 cr net, overseas crossed ₹100 cr, worldwide ₹257.75 cr. Other trackers and advance stay below."
+     "note": "Day 1: Hindi ₹48.25 cr, Telugu ₹0.65 cr, Tamil ₹0.35 cr; India gross ₹59.05 cr, worldwide ₹99.05 cr. Day 2 revised 26 Dec afternoon: ₹45.25→₹45.75 cr net. Day 3 revised Sun 27 Dec: ₹35.55→₹36.55 cr net; 3-day ₹131.55 cr net, worldwide through Day 3 ₹257.75 cr. Day 4 early estimate ₹36.75 cr net (Hindi ₹36.25 cr, Telugu ₹35 lakh, Tamil ₹15 lakh); 4-day ₹168.30 cr net, ₹201.82 cr India gross, overseas total ₹125 cr, worldwide gross ₹326.82 cr (Sacnilk, 27 Dec night — may revise tomorrow morning). Other trackers and advance stay below."
     },
     {
      "heading": "Other trackers, shown separately",
@@ -173,7 +179,7 @@
    "faq": [
     [
      "What is the King box office collection?",
-     "King released Thu 24 Dec 2026. Day 1 ₹49.25 crore net, Day 2 ₹45.75 crore, Day 3 revised to ₹36.55 crore — 3-day ₹131.55 crore net / ₹257.75 crore worldwide (Sacnilk revised, Sun 27 Dec afternoon). Day 4 live: ₹18.44 crore net so far as of 4:03 PM IST (Sacnilk, not final), 4-day ₹149.99 crore incl. live."
+     "King released Thu 24 Dec 2026. Day 1 ₹49.25 crore net, Day 2 ₹45.75 crore, Day 3 revised to ₹36.55 crore, Day 4 early estimate ₹36.75 crore — 4-day ₹168.30 crore India net / ₹326.82 crore worldwide gross (Sacnilk, Sun 27 Dec night; Day 4 may revise tomorrow morning)."
     ],
     [
      "When did King release, and in which languages?",
@@ -189,13 +195,13 @@
     ]
    ],
    "liveEstimate": {
-    "label": "Day 4 live estimate — India net so far",
-    "value": "₹18.44 cr",
-    "asOf": "Sun 27 Dec 2026, 4:03 PM IST",
+    "label": "Day 4 early estimate — India net",
+    "value": "₹36.75 cr",
+    "asOf": "Sun 27 Dec 2026, night IST",
     "source": "Sacnilk",
     "sourceUrl": "https://www.sacnilk.com/movie/King_2026",
-    "scope": "tracked-shows running estimate — shows reported so far only (9,465 shows)",
-    "note": "Hindi ₹18.17 cr, Telugu ₹18 lakh, Tamil ₹9 lakh. 4-day ₹149.99 cr net / ₹179.51 cr gross incl. live. Bollywood Hungama live Day 4 ₹17.68 cr — separate series."
+    "scope": "early estimate for the full day — India net",
+    "note": "Hindi ₹36.25 cr, Telugu ₹35 lakh, Tamil ₹15 lakh. 4-day ₹168.30 cr India net, ₹201.82 cr India gross, overseas Day 4 ₹25 cr / total ₹125 cr, worldwide gross ₹326.82 cr. Day 3 revised to ₹36.55 cr (3-day ₹131.55 cr net, worldwide through Day 3 ₹257.75 cr)."
    }
   },
   {
@@ -211,19 +217,19 @@
    "budgetS": "Reported; Disney hasn't confirmed",
    "ww": "~$1.32B",
    "wwNote": "reported 26 Dec 2026 · as-of date applies",
-   "wwS": "Worldwide ~$1.32B as reported 26 Dec — no newer total by Sun afternoon; NA Christmas Day $38.6–40M, first week $519M",
+   "wwS": "Worldwide ~$1.32B as last reported 26 Dec — stale/as-of, no newer worldwide total tonight; North America Christmas weekend estimate $118M, NA cumulative ~$637M (Variety via reports, 27 Dec — weekend estimate, not final)",
    "wwUSD": 1320,
    "ratio": 3.3,
-   "homeL": "North America · first week",
-   "home": "$519M",
-   "homeS": "First week North America $519M; Christmas Day (Fri 25 Dec) $38.6M (The Numbers) to $40M (Variety) · second weekend projection ~$122.8–125M — projection, not settled",
-   "extraL": "India net · 11 days incl. Day 11 live",
-   "extra": "₹471.78 cr",
-   "extraS": "Incl. Day 11 live ₹9.33 cr so far (Sacnilk, 4:03 PM IST, not final) · gross ₹562.56 cr incl. live · settled 10-day ₹462.45 cr",
-   "latest": "Day 11 live ₹9.33 cr net so far (Sacnilk, 4:03 PM IST, not final), 11-day ₹471.78 cr incl. live; WW ~$1.32B reported 26 Dec; NA weekend projection ~$120–125M",
-   "verdict": "Record opening · $1B in 6 days · Day 11 live ₹9.33 cr India net so far (Sacnilk, 4:03 PM IST, not final), 11-day ₹471.78 cr incl. live · WW ~$1.32B reported 26 Dec",
+   "homeL": "North America · Christmas weekend estimate",
+   "home": "$118M",
+   "homeS": "NA Christmas weekend estimate $118M, NA cumulative ~$637M (Variety via reports, Sun 27 Dec — estimate, not final) · first week NA $519M; Christmas Day $38.6–40M",
+   "extraL": "India net · 11 days incl. Day 11 early estimate",
+   "extra": "₹476.50 cr",
+   "extraS": "Incl. Day 11 early estimate ₹14.05 cr (Sacnilk, Sun 27 Dec night, may revise) · India gross ₹568.35 cr · settled 10-day ₹462.45 cr",
+   "latest": "Day 11 early estimate ₹14.05 cr India net (Sacnilk, Sun 27 Dec night, may revise tomorrow morning), 11-day ₹476.50 cr net / ₹568.35 cr India gross; WW ~$1.32B last reported 26 Dec (stale); NA Christmas weekend estimate $118M, NA cumulative ~$637M (Variety via reports, 27 Dec)",
+   "verdict": "Record opening · $1B in 6 days · Day 11 early estimate ₹14.05 cr India net (Sacnilk, 27 Dec night, may revise), 11-day ₹476.50 cr · WW ~$1.32B reported 26 Dec (stale)",
    "v": "run",
-   "note": "Crossed $1 billion worldwide on Monday 21 December, its sixth day — tied as the second-fastest ever with Spider-Man: Brand New Day. Worldwide stands at ~$1.32 billion as reported on Saturday 26 December 2026 (that as-of date applies; the $1.253 billion listing of 25 Dec is superseded). In India, Day 10 (Sat 26 Dec) settled at ₹14.05 crore net from 6,230 shows, for ₹462.45 crore India net and ₹551.55 crore India gross in ten days (Sacnilk settled, Sun 27 Dec morning). Language totals: English ₹259.60 crore, Hindi ₹158.15 crore, Tamil ₹26.80 crore, Telugu ₹17.90 crore. Bollywood Hungama’s separate series reads Day 10 at ₹14.16 crore with a running total of ~₹457.30 crore — shown as a labelled note, never mixed into the Sacnilk table. North America: Christmas Day $38.6 million (The Numbers) to $40 million (Variety), first week $519 million; the ~$122.8–125 million second weekend is a projection, not settled collection.",
+   "note": "Crossed $1 billion worldwide on Monday 21 December, its sixth day — tied as the second-fastest ever with Spider-Man: Brand New Day. Worldwide stands at ~$1.32 billion as reported on Saturday 26 December 2026 (that as-of date applies; the $1.253 billion listing of 25 Dec is superseded). In India, Day 10 (Sat 26 Dec) settled at ₹14.05 crore net from 6,230 shows, for ₹462.45 crore India net and ₹551.55 crore India gross in ten days (Sacnilk settled, Sun 27 Dec morning). Language totals: English ₹259.60 crore, Hindi ₹158.15 crore, Tamil ₹26.80 crore, Telugu ₹17.90 crore. Bollywood Hungama’s separate series reads Day 10 at ₹14.16 crore with a running total of ~₹457.30 crore — shown as a labelled note, never mixed into the Sacnilk table. North America: Christmas Day $38.6 million (The Numbers) to $40 million (Variety), first week $519 million; the Christmas weekend estimate is $118 million with an NA cumulative of ~$637 million (Variety via reports, Sun 27 Dec — weekend estimate, not final). Day 11 early estimate (Sun 27 Dec night, Sacnilk, may revise tomorrow morning): ₹14.05 crore India net — English ₹7.50 crore, Hindi ₹5.50 crore, Tamil ₹90 lakh, Telugu ₹15 lakh — for an 11-day ₹476.50 crore India net and ₹568.35 crore India gross. Worldwide stays at ~$1.32 billion as last reported on 26 December (stale/as-of; no newer worldwide total tonight).",
    "src": "Collider",
    "url": "https://collider.com/avengers-doomsday-1-billion-global-box-office-opening-weekend/",
    "slug": "avengers-doomsday",
@@ -235,7 +241,7 @@
     "channel": "Marvel Entertainment"
    },
    "reRelease": null,
-   "lastUpdated": "27 December 2026 (afternoon live update)",
+   "lastUpdated": "27 December 2026 (night early-estimate update)",
    "daily": {
     "start": "2026-12-17",
     "days": [
@@ -254,15 +260,15 @@
     "unit": "₹ cr",
     "source": "Sacnilk day-wise series (settled through Sat 26 December 2026)",
     "sourceUrl": "https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_Box_Office_Collection_Day_8",
-    "note": "India net collection (Sacnilk). Day 10, Sat 26 December: ₹14.05 crore net from 6,230 shows. Ten settled days: ₹462.45 crore India net and ₹551.55 crore India gross. Language totals: English ₹259.60 crore, Hindi ₹158.15 crore, Tamil ₹26.80 crore, Telugu ₹17.90 crore. Bollywood Hungama’s separate series reads Day 10 at ₹14.16 crore, running total ~₹457.30 crore; BOI24 read Day 9 at ₹16.70 crore nett, total ₹449.87 crore. Neither is mixed into this Sacnilk table. Day 11 live: ₹9.33 crore net so far, 4:03 PM IST (Sacnilk, not final) — in the live banner above, not this settled table."
+    "note": "India net collection (Sacnilk). Day 10, Sat 26 December: ₹14.05 crore net from 6,230 shows. Ten settled days: ₹462.45 crore India net and ₹551.55 crore India gross. Language totals: English ₹259.60 crore, Hindi ₹158.15 crore, Tamil ₹26.80 crore, Telugu ₹17.90 crore. Bollywood Hungama’s separate series reads Day 10 at ₹14.16 crore, running total ~₹457.30 crore; BOI24 read Day 9 at ₹16.70 crore nett, total ₹449.87 crore. Neither is mixed into this Sacnilk table. Day 11 early estimate: ₹14.05 crore India net (Sacnilk, Sun 27 Dec night, may revise tomorrow morning) — in the banner above, not this settled table; 11-day ₹476.50 crore net / ₹568.35 crore India gross incl. the estimate."
    },
    "liveEstimate": {
-    "label": "Day 11 live estimate — India net so far",
-    "value": "₹9.33 cr",
-    "asOf": "Sun 27 Dec 2026, 4:03 PM IST",
+    "label": "Day 11 early estimate — India net",
+    "value": "₹14.05 cr",
+    "asOf": "Sun 27 Dec 2026, night IST",
     "source": "Sacnilk",
-    "scope": "tracked-shows running estimate — shows reported so far only (4,041 shows)",
-    "note": "English ₹4.99 cr, Hindi ₹3.64 cr, Tamil ₹60 lakh, Telugu ₹10 lakh. 11-day ₹471.78 cr net / ₹562.56 cr gross incl. live; settled table through Day 10. WW ~$1.32B as reported 26 Dec."
+    "scope": "early estimate for the full day — India net",
+    "note": "English ₹7.50 cr, Hindi ₹5.50 cr, Tamil ₹90 lakh, Telugu ₹15 lakh. 11-day ₹476.50 cr India net, ₹568.35 cr India gross. Worldwide ~$1.32B as last reported 26 Dec (stale/as-of — no newer total tonight); NA Christmas weekend estimate $118M, NA cumulative ~$637M (Variety via reports, 27 Dec)."
    }
   },
   {
@@ -277,15 +283,15 @@
    "budget": "Not officially reported",
    "budgetS": "No official budget figure published — ARMOVI does not guess one",
    "ww": "₹9.27 cr",
-   "wwS": "India nett, 2 days settled on BOI24’s series (Sun 27 Dec); Day 1 worldwide was ₹3.50 cr gross — no settled Day 2 worldwide in this series yet",
+   "wwS": "India nett, 2 days settled on BOI24's series (Sun 27 Dec); Day 3 early estimate ₹9.80 cr on the Bolly Bourse/Sacnilk-based series (10:03 PM IST) — separate series, 3-day ~₹19.15 cr there",
    "wwUSD": 1.03,
    "wwLabel": "India nett · 2 days settled (BOI24)",
    "glanceLabel": "India collection · 2 days settled (BOI24)",
    "ratio": null,
    "ratioNote": "The budget is not officially reported, so there is no return-on-budget ratio to show. Advance booking is not settled collection.",
-   "statusText": "<b>Day 3 live (separate series)</b> — Sun 27 Dec, ₹3.79 cr net by 1:03 PM IST (Bolly Bourse live, not final); settled BOI24 table: 2-day ₹9.27 cr nett through Sat 26 Dec",
+   "statusText": "<b>Day 3 early estimate (separate series)</b> — Sun 27 Dec night, ₹9.80 cr India net (Bolly Bourse live board 10:03 PM IST, Sacnilk-based, may revise tomorrow morning), 3-day ~₹19.15 cr on that series; settled BOI24 table: 2-day ₹9.27 cr nett through Sat 26 Dec",
    "pageTitle": "Irandu Vaanam Box Office Collection — Budget, India & Worldwide Collection | ARMOVI",
-   "description": "Irandu Vaanam box office collection: Vishnu Vishal and Mamitha Baiju's Tamil romance-fantasy (Telugu: Rendu Aakashalu) released Friday 25 December 2026. Budget not officially reported. Day 2 settled ₹6.50 cr India nett, 2-day ₹9.27 cr nett, ₹10.66 cr India gross (BOI24 settled, Sun 27 Dec 2026). Trailer, cast and day-wise table, updated 27 December 2026 (afternoon live update).",
+   "description": "Irandu Vaanam box office collection: Vishnu Vishal and Mamitha Baiju's Tamil romance-fantasy (Telugu: Rendu Aakashalu) released Friday 25 December 2026. Budget not officially reported. Day 3 early estimate ₹9.80 cr India net, 3-day ~₹19.15 cr (Bolly Bourse live board 10:03 PM IST Sun 27 Dec 2026, Sacnilk-based series; may revise tomorrow morning); BOI24 settled 2-day ₹9.27 cr nett. Trailer, cast and day-wise table, updated 27 December 2026 (night early-estimate update).",
    "collectionHeading": "Collection, day by day",
    "collectionIntro": "Irandu Vaanam opened Friday 25 December. The day-wise table carries the settled BOI24 series; Sacnilk's close reading and advance booking stay in their own labelled series below.",
    "note2": "Advance booking is tickets sold before release, not settled collection: block seats are bulk-held seats some trackers count and others exclude, which is why the same advance carries two gross figures. ARMOVI keeps each reading with its tracker and time and never folds advance figures into the settled day-wise table.",
@@ -293,13 +299,13 @@
    "homeL": "India nett · 2 days settled",
    "home": "₹9.27 cr",
    "homeS": "BOI24 settled through Sat 26 Dec · India gross ₹10.66 cr",
-   "extraL": "Day 3 live · Sun 27 Dec (separate series)",
-   "extra": "₹3.79 cr net so far",
-   "extraS": "Bolly Bourse live, 1:03 PM IST · their live total ₹13.14 cr · BOI24 settled 2-day ₹9.27 cr unchanged",
-   "latest": "Day 3 live ₹3.79 cr net by 1:03 PM IST, live total ₹13.14 cr (Bolly Bourse series, not final); BOI24 settled 2-day ₹9.27 cr unchanged",
-   "verdict": "Day 3 live ₹3.79 cr net so far (Bolly Bourse, 1:03 PM IST, not final) · Day 2 settled ₹6.50 cr nett, 2-day ₹9.27 cr (BOI24)",
+   "extraL": "Day 3 early estimate · Sun 27 Dec night (separate series)",
+   "extra": "₹9.80 cr net",
+   "extraS": "Bolly Bourse live board 10:03 PM IST, Sacnilk-based · 3-day ~₹19.15 cr on that series (Day 1 ₹3.05 cr, Day 2 ₹6.30 cr) · BOI24 settled 2-day ₹9.27 cr unchanged",
+   "latest": "Day 3 early estimate ₹9.80 cr India net, 3-day ~₹19.15 cr (Bolly Bourse live board 10:03 PM IST Sun 27 Dec, Sacnilk-based series, may revise tomorrow morning); BOI24 settled 2-day ₹9.27 cr nett unchanged",
+   "verdict": "Day 3 early estimate ₹9.80 cr net, 3-day ~₹19.15 cr (Bolly Bourse/Sacnilk-based, 27 Dec night, may revise) · BOI24 settled 2-day ₹9.27 cr",
    "v": "run",
-   "note": "Vishnu Vishal and Mamitha Baiju headline Irandu Vaanam (director Ram Kumar, Sathya Jyothi Films), a Tamil romance-fantasy released Friday 25 December 2026, also in Telugu as Rendu Aakashalu (2 hours 39 minutes, U/A 13+). Day 1 settled at ₹2.77 crore India nett and ₹3.19 crore India gross, with ₹31.3 lakh overseas for ₹3.50 crore worldwide gross (BOI24 final, Fri 25 Dec); Sacnilk reads the day close at ₹2.75 crore net. Final advance booking before release stood at ₹1.82 crore gross including block seats (₹1.14 crore excluding them) from 1.28 lakh tickets across 2,924 shows (Sacnilk) and stays separate below. The budget is not officially reported. Day 2 (Sat 26 Dec) settled at ₹6.50 crore India nett, for a 2-day ₹9.27 crore nett and ₹10.66 crore India gross (BOI24 settled, Sun 27 Dec). Sacnilk’s separate series revised Day 1 to ₹3.05 crore with Day 2 at ₹6.30 crore, total ₹9.35 crore, gross ₹10.85 crore — a labelled note only, never mixed into the BOI24 table. Day 3 live (separate series): Bolly Bourse ₹3.79 crore net by 1:03 PM IST, live total ₹13.14 crore, day projection ~₹15 crore (projection, not collection); tracked gross ₹5.29 crore, 3:21 PM IST (Sacnic). BOI24 table unchanged.",
+   "note": "Vishnu Vishal and Mamitha Baiju headline Irandu Vaanam (director Ram Kumar, Sathya Jyothi Films), a Tamil romance-fantasy released Friday 25 December 2026, also in Telugu as Rendu Aakashalu (2 hours 39 minutes, U/A 13+). Day 1 settled at ₹2.77 crore India nett and ₹3.19 crore India gross, with ₹31.3 lakh overseas for ₹3.50 crore worldwide gross (BOI24 final, Fri 25 Dec); Sacnilk reads the day close at ₹2.75 crore net. Final advance booking before release stood at ₹1.82 crore gross including block seats (₹1.14 crore excluding them) from 1.28 lakh tickets across 2,924 shows (Sacnilk) and stays separate below. The budget is not officially reported. Day 2 (Sat 26 Dec) settled at ₹6.50 crore India nett, for a 2-day ₹9.27 crore nett and ₹10.66 crore India gross (BOI24 settled, Sun 27 Dec). Sacnilk’s separate series revised Day 1 to ₹3.05 crore with Day 2 at ₹6.30 crore, total ₹9.35 crore, gross ₹10.85 crore — a labelled note only, never mixed into the BOI24 table. Day 3 early estimate (separate series, Sun 27 Dec night): ₹9.80 crore India net on the Bolly Bourse live board at 10:03 PM IST (Sacnilk-based series; Day 1 ₹3.05 crore, Day 2 ₹6.30 crore), 3-day ~₹19.15 crore — may revise tomorrow morning, and never folded into the BOI24 settled table.",
    "src": "Sacnilk",
    "url": null,
    "slug": "irandu-vaanam",
@@ -311,7 +317,7 @@
     "channel": "Saregama Tamil"
    },
    "reRelease": null,
-   "lastUpdated": "27 December 2026 (afternoon live update)",
+   "lastUpdated": "27 December 2026 (night early-estimate update)",
    "tables": [
     {
      "heading": "Day-wise box office collection",
@@ -369,7 +375,7 @@
    "faq": [
     [
      "What is the Irandu Vaanam box office collection?",
-     "Irandu Vaanam released on Friday 25 December 2026. Day 1 settled at ₹2.77 crore India nett and Day 2 (Sat 26 Dec) at ₹6.50 crore, for a 2-day ₹9.27 crore nett and ₹10.66 crore India gross (BOI24 settled, Sun 27 Dec). Sacnilk reads Day 1 revised ₹3.05 crore, Day 2 ₹6.30 crore, total ₹9.35 crore on its own series. Final advance before release was ₹1.82 crore gross including block seats (Sacnilk), kept separate."
+     "Irandu Vaanam released on Friday 25 December 2026. Day 3 early estimate ₹9.80 crore India net, 3-day ~₹19.15 crore (Bolly Bourse live board 10:03 PM IST Sun 27 Dec, Sacnilk-based series; may revise tomorrow morning). On BOI24's settled series: Day 1 ₹2.77 crore nett, Day 2 ₹6.50 crore, 2-day ₹9.27 crore nett / ₹10.66 crore India gross. Final advance before release was ₹1.82 crore gross including block seats (Sacnilk), kept separate."
     ],
     [
      "What was the budget of Irandu Vaanam?",
@@ -385,12 +391,12 @@
     ]
    ],
    "liveEstimate": {
-    "label": "Day 3 live estimate — India net so far (Bolly Bourse series)",
-    "value": "₹3.79 cr",
-    "asOf": "Sun 27 Dec 2026, 1:03 PM IST",
+    "label": "Day 3 early estimate — India net (Bolly Bourse/Sacnilk-based series)",
+    "value": "₹9.80 cr",
+    "asOf": "Sun 27 Dec 2026, 10:03 PM IST",
     "source": "Bolly Bourse",
-    "scope": "live tracked figure so far — not a full-day final",
-    "note": "Bolly Bourse live total ₹13.14 cr (their series: Day 1 revised ₹3.05 cr, Day 2 ₹6.30 cr) — never folded into BOI24 table (2-day ₹9.27 cr). Tracked gross ₹5.29 cr so far, 3:21 PM IST (Sacnic). Day projection ~₹15 cr — projection, not collection."
+    "scope": "early estimate for the full day — India net, Sacnilk-based series",
+    "note": "3-day ~₹19.15 cr on that series (Day 1 ₹3.05 cr, Day 2 ₹6.30 cr; 2-day ₹9.35 cr net, ₹10.85 cr gross/WW as previously labelled) — never folded into the BOI24 settled table (2-day ₹9.27 cr nett)."
    }
   },
   {
@@ -405,15 +411,15 @@
    "budget": "Not officially reported",
    "budgetS": "Reported the biggest of Kiran Abbavaram's career; no figure published — ARMOVI does not guess one",
    "ww": "₹12.65 cr",
-   "wwS": "India nett, 2 days settled on BOI24’s series (Sun 27 Dec); Day 1 worldwide was ₹7.45 cr gross — no settled Day 2 worldwide in this series yet",
+   "wwS": "India nett, 2 days settled on BOI24's series (Sun 27 Dec); Day 3 early estimate ₹6.97 cr on the Bolly Bourse series (10:03 PM IST) — separate series, 3-day ~₹20.62 cr there",
    "wwUSD": 1.41,
    "wwLabel": "India nett · 2 days settled (BOI24)",
    "glanceLabel": "India collection · 2 days settled (BOI24)",
    "ratio": null,
    "ratioNote": "The budget is not officially reported, so there is no return-on-budget ratio to show. Advance booking is not settled collection.",
-   "statusText": "<b>Day 3 live (separate series)</b> — Sun 27 Dec, ₹2.28 cr net by 1:03 PM IST (Bolly Bourse live, not final); settled BOI24 table: 2-day ₹12.65 cr nett through Sat 26 Dec",
+   "statusText": "<b>Day 3 early estimate (separate series)</b> — Sun 27 Dec night, ₹6.97 cr India net (Bolly Bourse live board 10:03 PM IST, may revise tomorrow morning), 3-day ~₹20.62 cr on that series; settled BOI24 table: 2-day ₹12.65 cr nett through Sat 26 Dec",
    "pageTitle": "Reality Box Office Collection — Budget, India & Worldwide Collection | ARMOVI",
-   "description": "Reality box office collection: Kiran Abbavaram's Telugu film released Friday 25 December 2026. Budget not officially reported. Day 2 settled ₹6.60 cr India nett, 2-day ₹12.65 cr nett, ₹14.55 cr India gross (BOI24 settled, Sun 27 Dec 2026). Trailer, cast and day-wise table, updated 27 December 2026 (afternoon live update).",
+   "description": "Reality box office collection: Kiran Abbavaram's Telugu film released Friday 25 December 2026. Budget not officially reported. Day 3 early estimate ₹6.97 cr India net, 3-day ~₹20.62 cr (Bolly Bourse live board 10:03 PM IST Sun 27 Dec 2026; may revise tomorrow morning); BOI24 settled 2-day ₹12.65 cr nett. Trailer, cast and day-wise table, updated 27 December 2026 (night early-estimate update).",
    "collectionHeading": "Collection, day by day",
    "collectionIntro": "Reality opened Friday 25 December. The day-wise table carries the settled BOI24 series; Bollywood Hungama's reading and advance booking stay in their own labelled series below.",
    "note2": "Advance booking is tickets sold before release, not settled collection. ARMOVI keeps the reading with its tracker and time and never folds advance figures into the settled day-wise table.",
@@ -421,13 +427,13 @@
    "homeL": "India nett · 2 days settled",
    "home": "₹12.65 cr",
    "homeS": "BOI24 settled through Sat 26 Dec · India gross ₹14.55 cr",
-   "extraL": "Day 3 live · Sun 27 Dec (separate series)",
-   "extra": "₹2.28 cr net so far",
-   "extraS": "Bolly Bourse live, 1:03 PM IST · their live total ₹15.93 cr · BOI24 settled 2-day ₹12.65 cr unchanged",
-   "latest": "Day 3 live ₹2.28 cr net by 1:03 PM IST, live total ₹15.93 cr (Bolly Bourse series, not final); BOI24 settled 2-day ₹12.65 cr unchanged",
-   "verdict": "Day 3 live ₹2.28 cr net so far (Bolly Bourse, 1:03 PM IST, not final) · Day 2 settled ₹6.60 cr nett, 2-day ₹12.65 cr (BOI24)",
+   "extraL": "Day 3 early estimate · Sun 27 Dec night (separate series)",
+   "extra": "₹6.97 cr net",
+   "extraS": "Bolly Bourse live board 10:03 PM IST · 3-day ~₹20.62 cr on that series (Day 1 ₹6.90 cr, Day 2 ₹6.75 cr) · BOI24 settled 2-day ₹12.65 cr unchanged",
+   "latest": "Day 3 early estimate ₹6.97 cr India net, 3-day ~₹20.62 cr (Bolly Bourse live board 10:03 PM IST Sun 27 Dec, may revise tomorrow morning); BOI24 settled 2-day ₹12.65 cr nett unchanged",
+   "verdict": "Day 3 early estimate ₹6.97 cr net, 3-day ~₹20.62 cr (Bolly Bourse, 27 Dec night, may revise) · BOI24 settled 2-day ₹12.65 cr",
    "v": "run",
-   "note": "Kiran Abbavaram writes, directs and stars in Reality (Joy Films, producer Sudhakar Chaganti; Devika Bhatt, Sarath Kumar, Sai Kumar; music Bheems Ceciroleo), released Friday 25 December 2026 in Telugu (2 hours 44 minutes, UA 16+). Day 1 settled at ₹6.05 crore India nett and ₹6.96 crore India gross, with ₹67.9 lakh overseas for ₹7.45 crore worldwide gross (BOI24 final, Fri 25 Dec). Bollywood Hungama's separate series reads Day 1 lower at ₹4.57 crore. Advance booking had stood at ₹2.16 crore from 1.4 lakh tickets on Christmas morning (Bolly Bourse) and stays separate below. The budget is not officially reported — reportedly the biggest of Kiran Abbavaram's career, but no figure is published. Day 2 (Sat 26 Dec) settled at ₹6.60 crore India nett, for a 2-day ₹12.65 crore nett and ₹14.55 crore India gross (BOI24 settled, Sun 27 Dec). Separate series: another trade count reads Day 2 at ₹6.75 crore, total ₹13.65 crore, worldwide ₹17.95 crore; Bollywood Hungama reads Day 2 at ₹4.83 crore — labelled notes only, never mixed into the BOI24 table. Day 3 live (separate series): Bolly Bourse ₹2.28 crore net by 1:03 PM IST, live total ₹15.93 crore, full-day projection ₹8.1–9.2 crore (projection, not collection); tracked gross ₹3.20 crore, 3:21 PM IST (Sacnic). No BOI24 Day 3 net yet.",
+   "note": "Kiran Abbavaram writes, directs and stars in Reality (Joy Films, producer Sudhakar Chaganti; Devika Bhatt, Sarath Kumar, Sai Kumar; music Bheems Ceciroleo), released Friday 25 December 2026 in Telugu (2 hours 44 minutes, UA 16+). Day 1 settled at ₹6.05 crore India nett and ₹6.96 crore India gross, with ₹67.9 lakh overseas for ₹7.45 crore worldwide gross (BOI24 final, Fri 25 Dec). Bollywood Hungama's separate series reads Day 1 lower at ₹4.57 crore. Advance booking had stood at ₹2.16 crore from 1.4 lakh tickets on Christmas morning (Bolly Bourse) and stays separate below. The budget is not officially reported — reportedly the biggest of Kiran Abbavaram's career, but no figure is published. Day 2 (Sat 26 Dec) settled at ₹6.60 crore India nett, for a 2-day ₹12.65 crore nett and ₹14.55 crore India gross (BOI24 settled, Sun 27 Dec). Separate series: another trade count reads Day 2 at ₹6.75 crore, total ₹13.65 crore, worldwide ₹17.95 crore; Bollywood Hungama reads Day 2 at ₹4.83 crore — labelled notes only, never mixed into the BOI24 table. Day 3 early estimate (separate series, Sun 27 Dec night): ₹6.97 crore India net on the Bolly Bourse live board at 10:03 PM IST (Day 1 ₹6.90 crore, Day 2 ₹6.75 crore on that series), 3-day ~₹20.62 crore — may revise tomorrow morning, and never folded into the BOI24 settled table.",
    "src": "Bolly Bourse",
    "url": null,
    "slug": "reality",
@@ -439,7 +445,7 @@
     "channel": "Joy Films"
    },
    "reRelease": null,
-   "lastUpdated": "27 December 2026 (afternoon live update)",
+   "lastUpdated": "27 December 2026 (night early-estimate update)",
    "tables": [
     {
      "heading": "Day-wise box office collection",
@@ -489,7 +495,7 @@
    "faq": [
     [
      "What is the Reality box office collection?",
-     "Reality released on Friday 25 December 2026. Day 1 settled at ₹6.05 crore India nett and Day 2 (Sat 26 Dec) at ₹6.60 crore, for a 2-day ₹12.65 crore nett and ₹14.55 crore India gross (BOI24 settled, Sun 27 Dec). Another trade series reads Day 2 at ₹6.75 crore (total ₹13.65 crore, worldwide ₹17.95 crore) and Bollywood Hungama at ₹4.83 crore. Advance booking was ₹2.16 crore (Bolly Bourse), kept separate."
+     "Reality released on Friday 25 December 2026. Day 3 early estimate ₹6.97 crore India net, 3-day ~₹20.62 crore (Bolly Bourse live board 10:03 PM IST Sun 27 Dec; may revise tomorrow morning). On BOI24's settled series: Day 1 ₹6.05 crore nett, Day 2 ₹6.60 crore, 2-day ₹12.65 crore nett / ₹14.55 crore India gross."
     ],
     [
      "What was the budget of Reality?",
@@ -505,12 +511,12 @@
     ]
    ],
    "liveEstimate": {
-    "label": "Day 3 live estimate — India net so far (Bolly Bourse series)",
-    "value": "₹2.28 cr",
-    "asOf": "Sun 27 Dec 2026, 1:03 PM IST",
+    "label": "Day 3 early estimate — India net (Bolly Bourse series)",
+    "value": "₹6.97 cr",
+    "asOf": "Sun 27 Dec 2026, 10:03 PM IST",
     "source": "Bolly Bourse",
-    "scope": "live tracked figure so far — not a full-day final",
-    "note": "Bolly Bourse live total ₹15.93 cr (their series; Day 1–2 differ from BOI24) — never folded into BOI24 table (2-day ₹12.65 cr). Tracked gross ₹3.20 cr so far, 3:21 PM IST (Sacnic). Full-day projection ₹8.1–9.2 cr — projection, not collection."
+    "scope": "early estimate for the full day — India net",
+    "note": "3-day ~₹20.62 cr on that series (Day 1 ₹6.90 cr, Day 2 ₹6.75 cr; 2-day ₹13.65 cr net, WW ₹17.95–18.35 cr as previously labelled) — never folded into the BOI24 settled table (2-day ₹12.65 cr nett)."
    }
   },
   {
@@ -524,30 +530,30 @@
    "ghost": "J",
    "budget": "$150M",
    "budgetS": "Reported; Sony hasn't confirmed",
-   "ww": "$25.85M",
-   "wwS": "Christmas Day opening day, North America (Variety/TheWrap reports, Sat 26 Dec): $25.85M incl. $5.6M Thursday previews, 3,757 theatres — December 25 opening-day record. No Saturday figure published yet; opening weekend projection $50–56.9M (projection, not collection)",
-   "wwUSD": 25.85,
-   "wwLabel": "Opening day · N. America",
-   "glanceLabel": "Opening day · North America",
+   "ww": "$114M",
+   "wwS": "Global opening weekend estimate ~$114M (Variety/reports, Sun 27 Dec — weekend estimate, not final): North America $56M, international ~$58M; Christmas Day NA $25.85M incl. previews. India release Thu 31 Dec",
+   "wwUSD": 114,
+   "wwLabel": "Global weekend est.",
+   "glanceLabel": "Global opening weekend estimate",
    "ratio": null,
    "ratioNote": "Break-even line: at a reported $150M budget, the rough 2.5× theatrical break-even sits near $375M worldwide. Only Thursday previews are in so far, so no ratio yet.",
-   "statusText": "<b>Opened Christmas Day</b> — Fri 25 Dec 2026 in North America; opening day $25.85M incl. Thursday previews (Variety/TheWrap reports, Sat 26 Dec); no Saturday/Sunday studio figures published yet as of Sun 27 Dec afternoon; India release Thu 31 Dec",
+   "statusText": "<b>Opening weekend estimate</b> — North America $56M, international ~$58M, global ~$114M (Variety/reports, Sun 27 Dec 2026 — weekend estimate/projection, not final); Christmas Day NA $25.85M incl. previews; India release Thu 31 Dec",
    "pageTitle": "Jumanji: Open World Box Office Collection — Budget, India & Worldwide Collection | ARMOVI",
-   "description": "Jumanji: Open World box office collection: Sony's Jumanji finale (director Jake Kasdan; Dwayne Johnson, Kevin Hart, Jack Black) opened Christmas Day 25 December 2026 in North America against a reported $150M budget. Opening day $25.85M incl. $5.6M previews, 3,757 theatres — a December 25 opening-day record (Variety/TheWrap, 26 Dec); weekend projection $50–56.9M, labelled a projection. India release 31 December 2026 (Sony Pictures India, English/Hindi/Tamil/Telugu). Trailer, budget and verdict, updated 27 December 2026 (afternoon live update — no Saturday/Sunday studio figures published yet).",
+   "description": "Jumanji: Open World box office collection: Sony's Jumanji finale (director Jake Kasdan; Dwayne Johnson, Kevin Hart, Jack Black) opened Christmas Day 25 December 2026 in North America against a reported $150M budget. Opening weekend estimate $56M North America, ~$58M international, ~$114M global (Variety/reports, Sun 27 Dec 2026 — estimate, not final); Christmas Day $25.85M incl. previews. India release 31 December 2026. Trailer, budget and verdict, updated 27 December 2026 (night early-estimate update).",
    "collectionHeading": "Collection, day by day",
    "collectionIntro": "Jumanji: Open World opened on Christmas Day in North America. Thursday previews are the first hard figure; the weekend number is a projection and is labelled as one. No India collection figure has been reported yet.",
    "note2": "Previews are Thursday-evening shows counted into the opening weekend; a projection is a forecast, not money collected. ARMOVI keeps the two apart and never adds a projection to a total.",
    "searchTerms": "dwayne johnson the rock kevin hart jack black karen gillan jake kasdan sony jumanji 4",
-   "homeL": "Opening day · North America",
-   "home": "$25.85M",
-   "homeS": "Christmas Day Fri 25 Dec incl. $5.6M Thursday previews · 3,757 theatres · Dec 25 opening-day record (Variety/TheWrap, Sat 26 Dec)",
-   "extraL": "Opening weekend projection",
-   "extra": "$50–56.9M",
-   "extraS": "Projection, not collection — Sony ~$50M vs TheWrap ~$56M vs The Numbers $56.9M; studio estimates due Sun 27 Dec",
-   "latest": "Opening day $25.85M North America incl. $5.6M previews, 3,757 theatres, Dec 25 record (Variety/TheWrap, 26 Dec); no Saturday/Sunday studio figures published yet as of Sun 27 Dec afternoon; weekend projection $50–56.9M; India release 31 Dec",
-   "verdict": "Opened Christmas Day · $25.85M opening day North America (Dec 25 record) · $50–56.9M weekend projection (not collection) · India 31 Dec",
+   "homeL": "Opening weekend · North America (estimate)",
+   "home": "$56M",
+   "homeS": "Christmas weekend estimate (Variety/reports, Sun 27 Dec — not final) · Christmas Day $25.85M incl. $5.6M previews, 3,757 theatres",
+   "extraL": "Global opening weekend estimate",
+   "extra": "~$114M",
+   "extraS": "International ~$58M + North America $56M (Variety/reports, 27 Dec — weekend estimate, not final) · India release 31 Dec",
+   "latest": "Opening weekend estimate $56M North America, ~$58M international, ~$114M global (Variety/reports, Sun 27 Dec — estimate, not final); Christmas Day NA $25.85M incl. previews; India release 31 Dec",
+   "verdict": "Opened Christmas Day · $56M NA opening weekend estimate, ~$114M global (Variety/reports, 27 Dec, not final) · India 31 Dec",
    "v": "run",
-   "note": "Sony's Jumanji finale, directed by Jake Kasdan with Dwayne Johnson, Kevin Hart, Jack Black and Karen Gillan back, opened exclusively in North American theatres on Christmas Day, Friday 25 December 2026, against a reported $150 million budget. Opening day took $25.85 million including $5.6 million Thursday previews, from 3,757 theatres — a December 25 opening-day record (Variety/TheWrap reports, Sat 26 Dec). Trade projections put the opening weekend at ~$50 million (Sony) to ~$56 million (TheWrap) to $56.9 million (The Numbers) — projections, not collection; studio estimates are due Sunday 27 December, and no Saturday figure had been published yet in this update. India release is Thursday 31 December 2026 through Sony Pictures India in English, Hindi, Tamil and Telugu, so there is no India collection figure yet.",
+   "note": "Sony's Jumanji finale, directed by Jake Kasdan with Dwayne Johnson, Kevin Hart, Jack Black and Karen Gillan back, opened exclusively in North American theatres on Christmas Day, Friday 25 December 2026, against a reported $150 million budget. Opening day took $25.85 million including $5.6 million Thursday previews, from 3,757 theatres — a December 25 opening-day record (Variety/TheWrap reports, Sat 26 Dec). India release is Thursday 31 December 2026 through Sony Pictures India in English, Hindi, Tamil and Telugu, so there is no India collection figure yet. Christmas weekend estimates (Variety/reports, Sun 27 Dec — estimates, not finals): North America opening weekend $56 million, international ~$58 million, global ~$114 million. India release remains Thu 31 December.",
    "src": "Deadline / Variety",
    "url": null,
    "slug": "jumanji-open-world",
@@ -559,11 +565,11 @@
     "channel": "Sony Pictures Entertainment"
    },
    "reRelease": null,
-   "lastUpdated": "27 December 2026 (afternoon live update)",
+   "lastUpdated": "27 December 2026 (night early-estimate update)",
    "tables": [
     {
-     "heading": "Opening — opening day and projection",
-     "intro": "The first reported figure and the weekend forecast, kept apart. A new row is added as reported actuals land.",
+     "heading": "Opening weekend — estimates",
+     "intro": "Christmas weekend figures are studio weekend estimates/projections (Variety/reports, Sun 27 Dec), not finals; opening-day figures stay labelled separately.",
      "columns": [
       "Figure",
       "Amount",
@@ -582,18 +588,28 @@
       ],
       [
        "Opening weekend · North America",
-       "$50–56.9M",
-       "PROJECTION — Sony ~$50M / TheWrap ~$56M / The Numbers $56.9M; studio estimates due Sun 27 Dec"
+       "$56M",
+       "Weekend ESTIMATE · Variety/reports, Sun 27 Dec — not final"
+      ],
+      [
+       "Opening weekend · International",
+       "~$58M",
+       "Weekend ESTIMATE · Variety/reports, Sun 27 Dec — not final"
+      ],
+      [
+       "Opening weekend · Global",
+       "~$114M",
+       "Weekend ESTIMATE · Variety/reports, Sun 27 Dec — not final"
       ]
      ],
-     "source": "Variety / TheWrap reports, Sat 26 Dec 2026; previews Deadline / Variety, Thu 24 Dec",
-     "note": "Previews are Thursday-evening shows counted into the opening day and weekend. The $25.85M opening day is a December 25 opening-day record. No Saturday figure had been published yet; the $50–56.9M weekend range is a projection (reports differ), not money collected."
+     "source": "Variety/reports weekend estimates, Sun 27 Dec 2026; opening day Variety/TheWrap, Sat 26 Dec",
+     "note": "Previews are Thursday-evening shows counted into the opening day and weekend. Weekend figures are estimates/projections, not finals, and may revise when studio actuals land. India release is still Thu 31 Dec 2026."
     }
    ],
    "faq": [
     [
      "What is the Jumanji: Open World box office collection?",
-     "It opened in North America on Christmas Day, 25 December 2026. Opening day took $25.85 million including $5.6 million Thursday previews, from 3,757 theatres — a December 25 opening-day record (Variety/TheWrap reports, Sat 26 Dec). No Saturday figure had been published yet; the opening weekend is projected at $50–56.9 million (Sony ~$50M, TheWrap ~$56M, The Numbers $56.9M) — a projection, not collection, with studio estimates due Sun 27 Dec. India release: 31 December 2026 (Sony Pictures India, English/Hindi/Tamil/Telugu)."
+     "It opened in North America on Christmas Day, 25 December 2026. Opening day took $25.85 million including $5.6 million Thursday previews, from 3,757 theatres — a December 25 opening-day record (Variety/TheWrap reports, Sat 26 Dec). Opening weekend estimate $56 million North America, ~$58 million international, ~$114 million global (Variety/reports, Sun 27 Dec — weekend estimate, not final). India release: 31 December 2026 (Sony Pictures India, English/Hindi/Tamil/Telugu)."
     ],
     [
      "What was the budget of Jumanji: Open World?",
@@ -621,30 +637,30 @@
    "ghost": "W",
    "budget": "$50M",
    "budgetS": "Reported; Focus Features hasn't confirmed",
-   "ww": "$9.25M",
-   "wwS": "Christmas Day opening day, North America (Variety/TheWrap reports, Sat 26 Dec): $9.25M incl. $2.35M previews, 2,658 theatres. Opening weekend projection ~$18M (projection, not collection)",
-   "wwUSD": 9.25,
-   "wwLabel": "Opening day · N. America",
-   "glanceLabel": "Opening day · North America",
+   "ww": "$20M",
+   "wwS": "North America opening weekend estimate $20M (Variety/reports, Sun 27 Dec — weekend estimate, not final); Christmas Day NA $9.25M incl. previews",
+   "wwUSD": 20,
+   "wwLabel": "NA weekend est.",
+   "glanceLabel": "NA opening weekend estimate",
    "ratio": null,
    "ratioNote": "Break-even line: at a reported $50M budget, the rough 2.5× theatrical break-even sits near $125M worldwide. Only Thursday previews are in so far, so no ratio yet.",
-   "statusText": "<b>Opened Christmas Day</b> — Fri 25 Dec 2026 in North America; opening day $9.25M incl. previews (Variety/TheWrap reports, Sat 26 Dec); no Saturday/Sunday studio figures published yet as of Sun 27 Dec afternoon; opening weekend projection ~$18M",
+   "statusText": "<b>Opening weekend estimate</b> — North America $20M (Variety/reports, Sun 27 Dec 2026 — weekend estimate/projection, not final); Christmas Day NA $9.25M incl. previews",
    "pageTitle": "Werwulf Box Office Collection — Budget, India & Worldwide Collection | ARMOVI",
-   "description": "Werwulf box office collection: Robert Eggers' werewolf horror (Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe) opened Christmas Day 25 December 2026 in North America against a reported $50M budget. Opening day $9.25M incl. $2.35M previews, 2,658 theatres (Variety/TheWrap reports, Sat 26 Dec); no Saturday figure published yet; opening weekend projection ~$18M, labelled a projection, not collection. No India figure reported yet. Trailer, budget and verdict, updated 27 December 2026 (afternoon live update — no Saturday/Sunday studio figures published yet).",
+   "description": "Werwulf box office collection: Robert Eggers' werewolf horror (Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe) opened Christmas Day 25 December 2026 in North America against a reported $50M budget. Opening weekend estimate $20M North America (Variety/reports, Sun 27 Dec 2026 — estimate, not final); Christmas Day $9.25M incl. previews. No India figure reported yet. Trailer, budget and verdict, updated 27 December 2026 (night early-estimate update).",
    "collectionHeading": "Collection, day by day",
    "collectionIntro": "Werwulf opened on Christmas Day in North America. Thursday previews are the first hard figure; the weekend number is a projection and is labelled as one. No India collection figure has been reported yet.",
    "note2": "Previews are Thursday-evening shows counted into the opening weekend; a projection is a forecast, not money collected. ARMOVI keeps the two apart and never adds a projection to a total.",
    "searchTerms": "robert eggers aaron taylor-johnson lily-rose depp willem dafoe focus features werewolf nosferatu",
-   "homeL": "Opening day · North America",
-   "home": "$9.25M",
-   "homeS": "Christmas Day Fri 25 Dec incl. $2.35M previews · 2,658 theatres (Variety/TheWrap, Sat 26 Dec)",
-   "extraL": "Opening weekend projection",
-   "extra": "~$18M",
-   "extraS": "Projection, not collection (Variety/TheWrap reports, Sat 26 Dec)",
-   "latest": "Opening day $9.25M North America incl. $2.35M previews, 2,658 theatres (Variety/TheWrap, 26 Dec); no Saturday/Sunday studio figures published yet as of Sun 27 Dec afternoon; weekend projection ~$18M",
-   "verdict": "Opened Christmas Day · $9.25M opening day North America · ~$18M weekend projection (not collection)",
+   "homeL": "Opening weekend · North America (estimate)",
+   "home": "$20M",
+   "homeS": "Christmas weekend estimate (Variety/reports, Sun 27 Dec — not final) · Christmas Day $9.25M incl. $2.35M previews, 2,658 theatres",
+   "extraL": "Opening day · North America",
+   "extra": "$9.25M",
+   "extraS": "Christmas Day Fri 25 Dec incl. $2.35M previews · 2,658 theatres (Variety/TheWrap, Sat 26 Dec)",
+   "latest": "Opening weekend estimate $20M North America (Variety/reports, Sun 27 Dec — estimate, not final); Christmas Day NA $9.25M incl. previews",
+   "verdict": "Opened Christmas Day · $20M NA opening weekend estimate (Variety/reports, 27 Dec, not final)",
    "v": "run",
-   "note": "Robert Eggers' medieval werewolf horror for Focus Features, with Aaron Taylor-Johnson, Lily-Rose Depp and Willem Dafoe, opened in North America on Christmas Day, Friday 25 December 2026 — the same holiday slot that made Nosferatu a hit — against a reported $50 million budget. Opening day took $9.25 million including $2.35 million previews, from 2,658 theatres (Variety/TheWrap reports, Sat 26 Dec). Trade projections put the opening weekend at ~$18 million — a projection, not collection. No Saturday figure had been published yet in this update, so none is shown. No India collection figure has been reported yet in this update.",
+   "note": "Robert Eggers' medieval werewolf horror for Focus Features, with Aaron Taylor-Johnson, Lily-Rose Depp and Willem Dafoe, opened in North America on Christmas Day, Friday 25 December 2026 — the same holiday slot that made Nosferatu a hit — against a reported $50 million budget. Opening day took $9.25 million including $2.35 million previews, from 2,658 theatres (Variety/TheWrap reports, Sat 26 Dec). No India collection figure has been reported yet in this update. Christmas weekend estimate (Variety/reports, Sun 27 Dec — estimate, not final): North America opening weekend $20 million.",
    "src": "Trade reports, 26 Dec 2026 morning update",
    "url": null,
    "slug": "werwulf",
@@ -656,11 +672,11 @@
     "channel": "Focus Features"
    },
    "reRelease": null,
-   "lastUpdated": "27 December 2026 (afternoon live update)",
+   "lastUpdated": "27 December 2026 (night early-estimate update)",
    "tables": [
     {
-     "heading": "Opening — opening day and projection",
-     "intro": "The first reported figure and the weekend forecast, kept apart. A new row is added as reported actuals land.",
+     "heading": "Opening weekend — estimates",
+     "intro": "Christmas weekend figures are studio weekend estimates/projections (Variety/reports, Sun 27 Dec), not finals; opening-day figures stay labelled separately.",
      "columns": [
       "Figure",
       "Amount",
@@ -679,12 +695,12 @@
       ],
       [
        "Opening weekend · North America",
-       "~$18M",
-       "PROJECTION — not collection"
+       "$20M",
+       "Weekend ESTIMATE · Variety/reports, Sun 27 Dec — not final"
       ]
      ],
-     "source": "Variety / TheWrap reports, Sat 26 Dec 2026; previews reported Thu 24 Dec",
-     "note": "Previews are Thursday-evening shows counted into the opening day and weekend. The ~$18M weekend figure is a projection, not money collected."
+     "source": "Variety/reports weekend estimate, Sun 27 Dec 2026; opening day Variety/TheWrap, Sat 26 Dec",
+     "note": "Previews are Thursday-evening shows counted into the opening day and weekend. The weekend figure is an estimate/projection, not a final."
     }
    ],
    "faq": [
@@ -718,30 +734,30 @@
    "ghost": "M",
    "budget": "Not officially reported",
    "budgetS": "No reported budget figure found; ARMOVI does not guess one",
-   "ww": "$4.43M",
-   "wwS": "Christmas Day opening day, North America (Variety/TheWrap reports, Sat 26 Dec): $4.43M incl. $1.16M previews, 2,515 theatres. Opening weekend projection ~$10M (projection, not collection); studio estimates due Sun 27 Dec",
-   "wwUSD": 4.43,
-   "wwLabel": "Opening day · N. America",
-   "glanceLabel": "Opening day · North America",
+   "ww": "$9.4M",
+   "wwS": "North America opening weekend estimate $9.4M (Variety/reports, Sun 27 Dec — weekend estimate, not final); Christmas Day NA $4.43M incl. previews",
+   "wwUSD": 9.4,
+   "wwLabel": "NA weekend est.",
+   "glanceLabel": "NA opening weekend estimate",
    "ratio": null,
    "ratioNote": "No break-even line can be drawn: the budget is not officially reported, so ARMOVI does not guess one.",
-   "statusText": "<b>Opened Christmas Day</b> — Fri 25 Dec 2026 in North America; opening day $4.43M incl. previews (Variety/TheWrap reports, Sat 26 Dec); opening weekend projection ~$10M",
+   "statusText": "<b>Opening weekend estimate</b> — North America $9.4M (Variety/reports, Sun 27 Dec 2026 — weekend estimate/projection, not final); Christmas Day NA $4.43M incl. previews",
    "pageTitle": "Mr. Irrelevant Box Office Collection — Budget, India & Worldwide Collection | ARMOVI",
-   "description": "Mr. Irrelevant box office collection: Paramount’s sports biopic (director Jonathan Levine; David Corenswet, Michael Shannon) opened Christmas Day 25 December 2026 in North America. Budget not officially reported. Opening day $4.43M incl. $1.16M previews, 2,515 theatres (Variety/TheWrap reports, Sat 26 Dec); opening weekend projection ~$10M, labelled a projection, not collection; studio estimates due Sun 27 Dec. No India figure reported yet. Trailer and verdict, updated 27 December 2026 (afternoon live update — no Saturday/Sunday studio figures published yet).",
+   "description": "Mr. Irrelevant box office collection: Paramount's sports biopic (director Jonathan Levine; David Corenswet, Michael Shannon) opened Christmas Day 25 December 2026 in North America. Budget not officially reported. Opening weekend estimate $9.4M North America (Variety/reports, Sun 27 Dec 2026 — estimate, not final); Christmas Day $4.43M incl. previews. No India figure reported yet. Trailer and verdict, updated 27 December 2026 (night early-estimate update).",
    "collectionHeading": "Collection, day by day",
    "collectionIntro": "Mr. Irrelevant opened on Christmas Day in North America. Opening day is the first reported figure; the weekend number is a projection and is labelled as one. No India collection figure has been reported yet.",
    "note2": "Previews are Thursday-evening shows counted into the opening weekend; a projection is a forecast, not money collected. ARMOVI keeps the two apart and never adds a projection to a total.",
    "searchTerms": "david corenswet michael shannon jonathan levine paramount sports biopic john tuggle nfl",
-   "homeL": "Opening day · North America",
-   "home": "$4.43M",
-   "homeS": "Christmas Day Fri 25 Dec incl. $1.16M previews · 2,515 theatres (Variety/TheWrap, Sat 26 Dec)",
-   "extraL": "Opening weekend projection",
-   "extra": "~$10M",
-   "extraS": "Projection, not collection (Variety/TheWrap reports, Sat 26 Dec); studio estimates due Sun 27 Dec",
-   "latest": "Opening day $4.43M North America incl. $1.16M previews, 2,515 theatres (Variety/TheWrap, Sat 26 Dec); weekend projection ~$10M",
-   "verdict": "Opened Christmas Day · $4.43M opening day North America · ~$10M weekend projection (not collection)",
+   "homeL": "Opening weekend · North America (estimate)",
+   "home": "$9.4M",
+   "homeS": "Christmas weekend estimate (Variety/reports, Sun 27 Dec — not final) · Christmas Day $4.43M incl. $1.16M previews, 2,515 theatres",
+   "extraL": "Opening day · North America",
+   "extra": "$4.43M",
+   "extraS": "Christmas Day Fri 25 Dec incl. $1.16M previews · 2,515 theatres (Variety/TheWrap, Sat 26 Dec)",
+   "latest": "Opening weekend estimate $9.4M North America (Variety/reports, Sun 27 Dec — estimate, not final); Christmas Day NA $4.43M incl. previews",
+   "verdict": "Opened Christmas Day · $9.4M NA opening weekend estimate (Variety/reports, 27 Dec, not final)",
    "v": "run",
-   "note": "Paramount’s sports biopic from director Jonathan Levine, with David Corenswet and Michael Shannon, opened in North America on Christmas Day, Friday 25 December 2026. Opening day took $4.43 million including $1.16 million previews, from 2,515 theatres (Variety/TheWrap reports, Sat 26 Dec). Trade projections put the opening weekend at ~$10 million — a projection, not collection, with studio estimates due Sunday 27 December. The budget is not officially reported, so ARMOVI shows no break-even line. No India collection figure has been reported yet in this update.",
+   "note": "Paramount’s sports biopic from director Jonathan Levine, with David Corenswet and Michael Shannon, opened in North America on Christmas Day, Friday 25 December 2026. Opening day took $4.43 million including $1.16 million previews, from 2,515 theatres (Variety/TheWrap reports, Sat 26 Dec). The budget is not officially reported, so ARMOVI shows no break-even line. No India collection figure has been reported yet in this update. Christmas weekend estimate (Variety/reports, Sun 27 Dec — estimate, not final): North America opening weekend $9.4 million.",
    "src": "Variety / TheWrap reports, 26 Dec 2026",
    "url": null,
    "slug": "mr-irrelevant",
@@ -753,7 +769,7 @@
     "youtubeId": "JekP9UleNaQ"
    },
    "reRelease": null,
-   "lastUpdated": "27 December 2026 (afternoon live update)",
+   "lastUpdated": "27 December 2026 (night early-estimate update)",
    "tables": [
     {
      "columns": [
@@ -761,9 +777,9 @@
       "Amount",
       "Status"
      ],
-     "heading": "Opening — opening day and projection",
-     "intro": "The first reported figure and the weekend forecast, kept apart. A new row is added as reported actuals land.",
-     "note": "Previews are Thursday-evening shows counted into the opening day and weekend. The ~$10M weekend figure is a projection, not money collected; studio estimates are due Sun 27 Dec.",
+     "heading": "Opening weekend — estimates",
+     "intro": "Christmas weekend figures are studio weekend estimates/projections (Variety/reports, Sun 27 Dec), not finals; opening-day figures stay labelled separately.",
+     "note": "Previews are Thursday-evening shows counted into the opening day and weekend. The weekend figure is an estimate/projection, not a final.",
      "rows": [
       [
        "Thursday previews · North America",
@@ -777,11 +793,11 @@
       ],
       [
        "Opening weekend · North America",
-       "~$10M",
-       "PROJECTION — not collection"
+       "$9.4M",
+       "Weekend ESTIMATE · Variety/reports, Sun 27 Dec — not final"
       ]
      ],
-     "source": "Variety / TheWrap reports, Sat 26 Dec 2026"
+     "source": "Variety/reports weekend estimate, Sun 27 Dec 2026; opening day Variety/TheWrap, Sat 26 Dec"
     }
    ],
    "faq": [
@@ -816,29 +832,29 @@
    "budget": "₹30 cr",
    "budgetS": "Reported/estimated only — not confirmed; some trackers say ₹40 cr",
    "ww": "₹58.50 cr",
-   "wwS": "Worldwide ₹58.50 cr through Day 3, as of 26 Dec (Sacnilk); Day 4 live below is Bolly Bourse",
+   "wwS": "Worldwide ₹58.50 cr gross through Day 3 (Sacnilk, as of 26 Dec) — makers claimed ₹61.08 cr WW in 3 days (Cinema Express, 27 Dec), shown separately; Day 4 early estimate below is Bolly Bourse",
    "wwUSD": 6.5,
    "wwLabel": "Worldwide · through Day 3 (26 Dec)",
    "glanceLabel": "Worldwide collection · through Day 3 (26 Dec)",
    "ratio": null,
    "ratioNote": "Break-even line: at a reported/estimated ₹30 cr budget (some trackers ₹40 cr, not confirmed), the rough 2.5× theatrical break-even sits near ₹75–100 cr worldwide gross; 3 settled days stand at ₹58.50 cr worldwide.",
-   "statusText": "<b>Day 4 live</b> — Sun 27 Dec, ₹3.48 cr India net so far (Bolly Bourse live, afternoon, not final); 3-day settled ₹27.40 cr net / ₹58.50 cr worldwide through Day 3 (Sacnilk)",
+   "statusText": "<b>Day 4 early estimate</b> — Sun 27 Dec night, ₹7.08 cr India net (Bolly Bourse live board 10:03 PM IST, may revise tomorrow morning), 4-day ~₹34.48 cr net; worldwide ₹58.50 cr gross through Day 3 (Sacnilk); makers claimed ₹61.08 cr WW in 3 days (Cinema Express, 27 Dec)",
    "pageTitle": "Athimanoharam Box Office Collection — Budget, India & Worldwide Collection | ARMOVI",
-   "description": "Athimanoharam box office collection day wise: Mohanlal's Malayalam film released Thursday 24 December 2026, against a reported/estimated ₹30 cr budget. Day 3 settled ₹8.50 cr India net, 3-day ₹27.40 cr net, ₹58.50 cr worldwide gross through Day 3 (Sacnilk via Filmibeat, as of 26 Dec). Trailer, budget, verdict and day-wise table, updated 27 December 2026 (afternoon live update).",
+   "description": "Athimanoharam box office collection day wise: Mohanlal's Malayalam film released Thursday 24 December 2026, against a reported/estimated ₹30 cr budget. Day 4 early estimate ₹7.08 cr India net, 4-day ~₹34.48 cr net (Bolly Bourse live board 10:03 PM IST Sun 27 Dec 2026; may revise tomorrow morning; BOI24 projected Day 4 near ₹8.39 cr nett — trackers differ); worldwide ₹58.50 cr gross through Day 3 (Sacnilk). Trailer, budget, verdict and day-wise table, updated 27 December 2026 (night early-estimate update).",
    "collectionHeading": "Collection, day by day",
-   "collectionIntro": "Athimanoharam released on Thursday 24 December. The day-wise table carries the settled Sacnilk series; BOI24's and Bollywood Hungama's readings and the closed advance booking stay in their own labelled series below.",
+   "collectionIntro": "Athimanoharam released on Thursday 24 December. The day-wise table carries the Sacnilk series with the Day 4 row labelled early estimate (Bolly Bourse); BOI24's projection, the makers' worldwide claim and the closed advance booking stay in their own labelled series below.",
    "note2": "Advance booking is tickets sold before release, not settled collection, and trackers count the same day differently. ARMOVI keeps each reading with its tracker, date and scope, shows disagreements side by side, and never folds advance figures into settled totals.",
    "searchTerms": "mohanlal tharun moorthy meera jasmine namitha pramod malayalam lovelajan ashiq usman jakes bejoy advance booking",
-   "homeL": "India net · 4 days incl. Day 4 live",
-   "home": "₹30.88 cr",
-   "homeS": "Incl. Day 4 live ₹3.48 cr so far (Bolly Bourse, Sun afternoon, not final) · settled 3-day ₹27.40 cr (Sacnilk)",
-   "extraL": "Day 4 live · Sun 27 Dec (not final)",
-   "extra": "₹3.48 cr net so far",
-   "extraS": "Bolly Bourse live, Sun afternoon · no Sacnilk Day 4 row yet · WW ₹58.50 cr through Day 3",
-   "latest": "Day 4 live ₹3.48 cr net so far, 4-day ₹30.88 cr incl. live (Bolly Bourse, Sun afternoon, not final); settled 3-day ₹27.40 cr / ₹58.50 cr WW through Day 3",
-   "verdict": "Day 4 live ₹3.48 cr net so far (Bolly Bourse, 27 Dec afternoon, not final) · 3-day settled ₹27.40 cr / ₹58.50 cr WW through Day 3",
+   "homeL": "India net · 4 days incl. Day 4 early estimate",
+   "home": "~₹34.48 cr",
+   "homeS": "Incl. Day 4 early estimate ₹7.08 cr (Bolly Bourse, 10:03 PM IST Sun 27 Dec, may revise) · settled 3-day ₹27.40 cr (Sacnilk) · BOI24 projected Day 4 near ₹8.39 cr nett",
+   "extraL": "Day 4 early estimate · Sun 27 Dec night",
+   "extra": "₹7.08 cr net",
+   "extraS": "Bolly Bourse live board 10:03 PM IST · BOI24 projected ~₹8.39 cr nett — trackers differ · WW ₹58.50 cr gross through Day 3 (Sacnilk); makers claimed ₹61.08 cr WW in 3 days (Cinema Express, 27 Dec)",
+   "latest": "Day 4 early estimate ₹7.08 cr India net, 4-day ~₹34.48 cr incl. estimate (Bolly Bourse, 10:03 PM IST Sun 27 Dec, may revise tomorrow morning; BOI24 projected ~₹8.39 cr nett); WW ₹58.50 cr gross through Day 3 (Sacnilk), makers claimed ₹61.08 cr WW in 3 days (Cinema Express, 27 Dec)",
+   "verdict": "Day 4 early estimate ₹7.08 cr net, 4-day ~₹34.48 cr (Bolly Bourse, 27 Dec night, may revise) · ₹58.50 cr WW gross through Day 3 (Sacnilk)",
    "v": "run",
-   "note": "Mohanlal plays SI T. S. Lovelajan in Athimanoharam (director Tharun Moorthy, Ashiq Usman Productions; Meera Jasmine, Namitha Pramod; music Jakes Bejoy), released Thursday 24 December 2026 (U/A). Day 1 was revised to ₹9.50 crore India net and Day 2 (Christmas Day) settled at ₹9.45 crore, for a 2-day total of ₹18.95 crore net, ₹22.15 crore India gross, ₹19.75 crore overseas and ₹41.90 crore worldwide gross (Sacnilk, Fri 25 Dec). BOI24's separate series reads Day 2 at ₹9.60 crore nett, total ₹19.13 crore; Bollywood Hungama's lower series puts Day 2 at ₹8.05 crore. Day 1 advance had closed at ₹12.37 crore worldwide gross (BOI24). Budget reported/estimated ₹30 crore (some trackers ₹40 crore), not confirmed. Day 3 (Sat 26 Dec) settled at ₹8.50 crore India net from 2,589 shows, for a 3-day ₹27.40 crore net, ₹31.90 crore India gross, ₹26.60 crore overseas and ₹58.50 crore worldwide gross (Sacnilk via Filmibeat, Sun 27 Dec). Separate trackers: BOI24 Day 3 ₹8.75 crore, total ₹27.88 crore; Bollywood Hungama Day 3 ₹7.27 crore, total ₹23.41 crore — labelled notes only, never mixed into the Sacnilk table. Day 4 live: ₹3.48 crore net so far, 4-day ₹30.88 crore incl. live (Bolly Bourse, Sun afternoon, not final); no Sacnilk Day 4 row yet, worldwide stays through Day 3.",
+   "note": "Mohanlal plays SI T. S. Lovelajan in Athimanoharam (director Tharun Moorthy, Ashiq Usman Productions; Meera Jasmine, Namitha Pramod; music Jakes Bejoy), released Thursday 24 December 2026 (U/A). Day 1 was revised to ₹9.50 crore India net and Day 2 (Christmas Day) settled at ₹9.40 crore, for a 2-day total of ₹18.90 crore net, ₹22.15 crore India gross, ₹19.75 crore overseas and ₹41.90 crore worldwide gross (Sacnilk, Fri 25 Dec). BOI24's separate series reads Day 2 at ₹9.60 crore nett, total ₹19.13 crore; Bollywood Hungama's lower series puts Day 2 at ₹8.05 crore. Day 1 advance had closed at ₹12.37 crore worldwide gross (BOI24). Budget reported/estimated ₹30 crore (some trackers ₹40 crore), not confirmed. Day 3 (Sat 26 Dec) settled at ₹8.50 crore India net from 2,589 shows, for a 3-day ₹27.40 crore net, ₹31.90 crore India gross, ₹26.60 crore overseas and ₹58.50 crore worldwide gross (Sacnilk via Filmibeat, Sun 27 Dec). Separate trackers: BOI24 Day 3 ₹8.75 crore, total ₹27.88 crore; Bollywood Hungama Day 3 ₹7.27 crore, total ₹23.41 crore — labelled notes only, never mixed into the Sacnilk table. Day 4 early estimate (Sun 27 Dec night): ₹7.08 crore India net on the Bolly Bourse live board at 10:03 PM IST, 4-day ~₹34.48 crore — may revise tomorrow morning; BOI24 projected Day 4 near ₹8.39 crore nett, so trackers differ. Worldwide stays ₹58.50 crore gross through Day 3 (Sacnilk); the makers claimed ₹61.08 crore worldwide in 3 days (Cinema Express, 27 Dec), shown as a separate labelled claim.",
    "src": "Sacnilk / Bolly Bourse · BOI24",
    "url": "https://www.boxofficeindia24.com/news/india-box-office-collection-2026-12-24",
    "slug": "athimanoharam",
@@ -850,11 +866,11 @@
     "channel": "Sony Music Malayalam"
    },
    "reRelease": null,
-   "lastUpdated": "27 December 2026 (afternoon live update)",
+   "lastUpdated": "27 December 2026 (night early-estimate update)",
    "tables": [
     {
      "heading": "Day-wise box office collection",
-     "intro": "Every settled day of the run in one table, Sacnilk series. Day 1 was revised from ₹9.25 cr to ₹9.50 cr; a new row is added each morning while the film stays in cinemas.",
+     "intro": "Days 1–3 settled, Sacnilk series (Day 1 revised ₹9.25 cr → ₹9.50 cr); the Day 4 row is Sunday's early estimate (Bolly Bourse) and may revise tomorrow morning.",
      "columns": [
       "Day",
       "India net",
@@ -870,19 +886,25 @@
       ],
       [
        "Day 2 · Fri 25 Dec 2026",
-       "₹9.45 cr",
-       "₹18.95 cr",
-       "Settled final · Sacnilk"
+       "₹9.40 cr",
+       "₹18.90 cr",
+       "Settled · Sacnilk"
       ],
       [
        "Day 3 · Sat 26 Dec 2026",
        "₹8.50 cr",
        "₹27.40 cr",
        "Settled · Sacnilk"
+      ],
+      [
+       "Day 4 · Sun 27 Dec 2026",
+       "₹7.08 cr",
+       "~₹34.48 cr",
+       "Early estimate · Bolly Bourse 10:03 PM IST — may revise"
       ]
      ],
-     "source": "Sacnilk settled series, Sun 27 Dec 2026 morning (through Sat 26 Dec)",
-     "note": "3-day India gross ₹31.90 crore, overseas ₹26.60 crore, worldwide ₹58.50 crore. Separate series: BOI24 Day 3 ₹8.75 crore, total ₹27.88 crore; Bollywood Hungama Day 3 ₹7.27 crore, total ₹23.41 crore. Advance booking stays below."
+     "source": "Sacnilk settled series through Sat 26 Dec; Day 4 Bolly Bourse early estimate, Sun 27 Dec 2026 night",
+     "note": "3-day India gross ₹31.90 crore, overseas ₹26.60 crore, worldwide ₹58.50 crore gross through Day 3 (Sacnilk). Makers claimed ₹61.08 crore worldwide in 3 days (Cinema Express, 27 Dec) — a separate claim, not the Sacnilk figure. Day 4 early estimate ₹7.08 crore net (Bolly Bourse, 10:03 PM IST); BOI24 projected Day 4 near ₹8.39 crore nett — trackers differ. Separate series: BOI24 Day 3 ₹8.75 crore, total ₹27.88 crore; Bollywood Hungama Day 3 ₹7.27 crore, total ₹23.41 crore."
     },
     {
      "heading": "Athimanoharam Day 1 advance booking — final (separate advance series)",
@@ -919,7 +941,7 @@
    "faq": [
     [
      "What is the Athimanoharam box office collection?",
-     "Athimanoharam released on Thursday 24 December 2026. Day 1 settled at ₹9.50 crore India net (revised), Day 2 at ₹9.45 crore and Day 3 (Sat 26 Dec) at ₹8.50 crore, for a 3-day total of ₹27.40 crore net, ₹31.90 crore India gross, ₹26.60 crore overseas and ₹58.50 crore worldwide gross (Sacnilk via Filmibeat, Sun 27 Dec). BOI24 reads Day 3 at ₹8.75 crore (total ₹27.88 crore) and Bollywood Hungama at ₹7.27 crore (total ₹23.41 crore) on their own series."
+     "Athimanoharam released on Thursday 24 December 2026. Day 1 ₹9.50 crore India net (revised), Day 2 ₹9.40 crore, Day 3 ₹8.50 crore — 3-day ₹27.40 crore net, ₹58.50 crore worldwide gross through Day 3 (Sacnilk). Day 4 early estimate ₹7.08 crore net, 4-day ~₹34.48 crore (Bolly Bourse live board 10:03 PM IST Sun 27 Dec; may revise tomorrow morning; BOI24 projected Day 4 near ₹8.39 crore nett). Makers claimed ₹61.08 crore worldwide in 3 days (Cinema Express, 27 Dec) — a separate claim."
     ],
     [
      "What was the budget of Athimanoharam?",
@@ -935,12 +957,12 @@
     ]
    ],
    "liveEstimate": {
-    "label": "Day 4 live estimate — India net so far",
-    "value": "₹3.48 cr",
-    "asOf": "Sun 27 Dec 2026, afternoon IST",
+    "label": "Day 4 early estimate — India net",
+    "value": "₹7.08 cr",
+    "asOf": "Sun 27 Dec 2026, 10:03 PM IST",
     "source": "Bolly Bourse",
-    "scope": "live tracked figure so far — not a full-day final",
-    "note": "4-day ₹30.88 cr incl. live. Sacnilk has no Day 4 live row yet — settled table through Day 3 (₹27.40 cr / ₹58.50 cr WW, 26 Dec); this is Bolly Bourse, not Sacnilk."
+    "scope": "early estimate for the full day — India net",
+    "note": "4-day ~₹34.48 cr incl. estimate. BOI24 projected Day 4 near ₹8.39 cr nett — trackers differ. Worldwide ₹58.50 cr gross through Day 3 (Sacnilk, 26 Dec); makers claimed ₹61.08 cr WW in 3 days (Cinema Express, 27 Dec) — a separate labelled claim."
    }
   },
   {
@@ -954,30 +976,30 @@
    "ghost": "D",
    "budget": "Not officially reported",
    "budgetS": "No official budget figure published — ARMOVI does not guess one",
-   "ww": "₹32.60 cr",
-   "wwS": "Worldwide ₹32.60 cr through Day 3, as of 26 Dec (Sacnilk); Day 4 live not yet in WW",
-   "wwUSD": 3.62,
-   "wwLabel": "Worldwide · through Day 3 (26 Dec)",
-   "glanceLabel": "Worldwide collection · through Day 3 (26 Dec)",
+   "ww": "₹35.85 cr",
+   "wwS": "Worldwide gross, 4 days incl. Day 4 early estimate, Sun 27 Dec night (Sacnilk)",
+   "wwUSD": 4.0,
+   "wwLabel": "Worldwide · 4 days incl. Day 4 early estimate",
+   "glanceLabel": "Worldwide collection · 4 days incl. Day 4 early estimate",
    "ratio": null,
    "ratioNote": "No break-even line can be drawn: the budget is not officially reported, so ARMOVI does not guess one.",
-   "statusText": "<b>Day 4 live</b> — Sun 27 Dec, ₹1.31 cr India net so far (Sacnilk live estimate as of 4:03 PM IST, not final); 3-day settled ₹20.80 cr net / ₹32.60 cr worldwide through Day 3",
+   "statusText": "<b>Day 4 early estimate</b> — Sun 27 Dec night, ₹2.60 cr India net (Sacnilk early estimate, may revise tomorrow morning); 4-day ₹23.40 cr net / ₹35.85 cr worldwide gross",
    "pageTitle": "Dada Box Office Collection — Budget, India & Worldwide Collection | ARMOVI",
-   "description": "Dada box office collection day wise: Nandamuri Balakrishna's Telugu film released Thursday 24 December 2026. Budget not officially reported. Day 3 settled ₹3.00 cr India net, 3-day ₹20.80 cr net, ₹32.60 cr worldwide gross through Day 3 (Sacnilk via reports, as of 26 Dec). Trailer, verdict and day-wise table, updated 27 December 2026 (afternoon live update).",
+   "description": "Dada box office collection day wise: Nandamuri Balakrishna's Telugu film released Thursday 24 December 2026. Budget not officially reported. Day 4 early estimate ₹2.60 cr India net, 4-day ₹23.40 cr net, ₹35.85 cr worldwide gross (Sacnilk, Sun 27 Dec 2026 night; may revise tomorrow morning). Trailer, verdict and day-wise table, updated 27 December 2026 (night early-estimate update).",
    "collectionHeading": "Collection, day by day",
    "collectionIntro": "Dada released on Thursday 24 December. The day-wise table carries the settled Sacnilk series; BOI24's reading and the advance booking stay in their own labelled series below.",
    "note2": "Advance booking is tickets sold before release, not settled collection, and trackers count the same day differently. ARMOVI keeps each reading with its tracker, date and scope and never folds advance figures into settled totals.",
    "searchTerms": "balakrishna nbk gopichand malineni kajal aggarwal manchu manoj telugu thaman vriddhi advance booking",
-   "homeL": "India net · 4 days incl. Day 4 live",
-   "home": "₹22.11 cr",
-   "homeS": "Sacnilk incl. Day 4 live ₹1.31 cr so far (4:03 PM IST, not final) · settled 3-day ₹20.80 cr",
-   "extraL": "Day 4 live · Sun 27 Dec (not final)",
-   "extra": "₹1.31 cr net so far",
-   "extraS": "Sacnilk live, 4:03 PM IST · 1,125 shows · gross ₹25.90 cr incl. live · WW through Day 3",
-   "latest": "Day 4 live ₹1.31 cr net so far, 4-day ₹22.11 cr incl. live (Sacnilk, 4:03 PM IST, not final); WW ₹32.60 cr through Day 3",
-   "verdict": "Day 4 live ₹1.31 cr net so far (Sacnilk, 4:03 PM IST, not final) · 4-day ₹22.11 cr incl. live · ₹32.60 cr WW through Day 3",
+   "homeL": "India net · 4 days incl. Day 4 early estimate",
+   "home": "₹23.40 cr",
+   "homeS": "Sacnilk incl. Day 4 early estimate ₹2.60 cr (27 Dec night, may revise) · settled 3-day ₹20.80 cr",
+   "extraL": "Day 4 early estimate · Sun 27 Dec night",
+   "extra": "₹2.60 cr net",
+   "extraS": "Sacnilk early estimate · India gross ₹27.35 cr, overseas total ₹8.50 cr, worldwide gross ₹35.85 cr (4 days incl. estimate)",
+   "latest": "Day 4 early estimate ₹2.60 cr India net, 4-day ₹23.40 cr net / ₹27.35 cr India gross / ₹35.85 cr worldwide gross (Sacnilk, Sun 27 Dec night, may revise tomorrow morning)",
+   "verdict": "Day 4 early estimate ₹2.60 cr net (Sacnilk, 27 Dec night, may revise) · 4-day ₹23.40 cr / ₹35.85 cr WW gross",
    "v": "run",
-   "note": "Nandamuri Balakrishna headlines Dada (director Gopichand Malineni, Vriddhi Cinemas; Manchu Manoj, Kajal Aggarwal; music Thaman S), released Thursday 24 December 2026 (U/A 16+). Day 1 settled at ₹12.50 crore India net and ₹14.75 crore India gross, with ₹7 crore overseas gross for ₹21.75 crore worldwide gross (Sacnilk via reports). BOI24's final reads Day 1 lower at ₹12.10 crore net / ₹13.91 crore gross — a ₹12.10–12.50 crore range; the table stays on Sacnilk via reports. Day 1 advance was ₹9.32 crore gross (BollyBourse), kept separate below. The budget is not officially reported, so ARMOVI shows no break-even line for this film. Christmas Day (Day 2) settled at ₹5.30 crore India net, down 57.6% on Day 1, for a 2-day total of ₹17.80 crore net, ₹8.50 crore overseas and ₹29.40 crore worldwide gross (Sacnilk, Fri 25 Dec). BOI24's separate series reads Day 2 at ₹5.10 crore nett, total ₹17.20 crore. Day 3 (Sat 26 Dec) settled at ₹3.00 crore India net, down 43.4% on Day 2, for a 3-day ₹20.80 crore net, ₹8.25 crore overseas total and ₹32.60 crore worldwide gross (Sacnilk via reports, Sun 27 Dec). Separate trackers: BOI24 Day 3 ₹2.85 crore, total ₹20.05 crore; Bollywood Hungama Day 3 ₹2.41 crore — labelled notes only. Day 4 live: ₹1.31 crore net so far, 4:03 PM IST (Sacnilk, 1,125 shows, not final); 4-day ₹22.11 crore incl. live, worldwide through Day 3.",
+   "note": "Nandamuri Balakrishna headlines Dada (director Gopichand Malineni, Vriddhi Cinemas; Manchu Manoj, Kajal Aggarwal; music Thaman S), released Thursday 24 December 2026 (U/A 16+). Day 1 settled at ₹12.50 crore India net and ₹14.75 crore India gross, with ₹7 crore overseas gross for ₹21.75 crore worldwide gross (Sacnilk via reports). BOI24's final reads Day 1 lower at ₹12.10 crore net / ₹13.91 crore gross — a ₹12.10–12.50 crore range; the table stays on Sacnilk via reports. Day 1 advance was ₹9.32 crore gross (BollyBourse), kept separate below. The budget is not officially reported, so ARMOVI shows no break-even line for this film. Christmas Day (Day 2) settled at ₹5.30 crore India net, down 57.6% on Day 1, for a 2-day total of ₹17.80 crore net, ₹8.50 crore overseas and ₹29.40 crore worldwide gross (Sacnilk, Fri 25 Dec). BOI24's separate series reads Day 2 at ₹5.10 crore nett, total ₹17.20 crore. Day 3 (Sat 26 Dec) settled at ₹3.00 crore India net, down 43.4% on Day 2, for a 3-day ₹20.80 crore net, ₹8.25 crore overseas total and ₹32.60 crore worldwide gross (Sacnilk via reports, Sun 27 Dec). Separate trackers: BOI24 Day 3 ₹2.85 crore, total ₹20.05 crore; Bollywood Hungama Day 3 ₹2.41 crore — labelled notes only. Day 4 early estimate (Sun 27 Dec night, Sacnilk, may revise tomorrow morning): ₹2.60 crore India net, for a 4-day ₹23.40 crore net, ₹27.35 crore India gross, overseas total ₹8.50 crore and ₹35.85 crore worldwide gross.",
    "src": "Sacnilk via reports · BOI24 · Bolly Bourse",
    "url": "https://www.boxofficeindia24.com/news/india-box-office-collection-2026-12-24",
    "slug": "dada",
@@ -989,11 +1011,11 @@
     "channel": "Vriddhi Cinemas"
    },
    "reRelease": null,
-   "lastUpdated": "27 December 2026 (afternoon live update)",
+   "lastUpdated": "27 December 2026 (night early-estimate update)",
    "tables": [
     {
      "heading": "Day-wise box office collection",
-     "intro": "Every settled day of the run in one table, Sacnilk series. A new row is added each morning while the film stays in cinemas.",
+     "intro": "Every day of the run in one table, Sacnilk series. Days 1–3 are settled; the Day 4 row is Sunday's early estimate and may revise tomorrow morning.",
      "columns": [
       "Day",
       "India net",
@@ -1018,10 +1040,16 @@
        "₹3.00 cr",
        "₹20.80 cr",
        "Settled · Sacnilk"
+      ],
+      [
+       "Day 4 · Sun 27 Dec 2026",
+       "₹2.60 cr",
+       "₹23.40 cr",
+       "Early estimate · Sacnilk, 27 Dec night — may revise"
       ]
      ],
-     "source": "Sacnilk settled series, Sun 27 Dec 2026 morning (through Sat 26 Dec)",
-     "note": "Day 1 India gross ₹14.75 crore, worldwide ₹21.75 crore. 3-day overseas ₹8.25 crore, worldwide ₹32.60 crore. Separate series: BOI24 Day 3 ₹2.85 crore, total ₹20.05 crore; Bollywood Hungama Day 3 ₹2.41 crore. Advance booking stays below."
+     "source": "Sacnilk series, Sun 27 Dec 2026 night (Day 4 early estimate)",
+     "note": "Day 1 India gross ₹14.75 crore, worldwide ₹21.75 crore. 3-day overseas ₹8.25 crore, worldwide ₹32.60 crore. Day 4 early estimate ₹2.60 crore net; 4-day ₹23.40 crore net, ₹27.35 crore India gross, overseas total ₹8.50 crore, worldwide gross ₹35.85 crore (Sacnilk, 27 Dec night — may revise tomorrow morning). Separate series: BOI24 Day 3 ₹2.85 crore, total ₹20.05 crore; Bollywood Hungama Day 3 ₹2.41 crore. Advance booking stays below."
     },
     {
      "heading": "Dada Day 1 advance booking (separate advance series)",
@@ -1047,7 +1075,7 @@
    "faq": [
     [
      "What is the Dada box office collection?",
-     "Dada released on Thursday 24 December 2026. Day 1 settled at ₹12.50 crore India net, Day 2 at ₹5.30 crore and Day 3 (Sat 26 Dec) at ₹3.00 crore, for a 3-day total of ₹20.80 crore net, ₹8.25 crore overseas and ₹32.60 crore worldwide gross (Sacnilk via reports, Sun 27 Dec). BOI24 reads Day 3 at ₹2.85 crore (total ₹20.05 crore) and Bollywood Hungama at ₹2.41 crore on their own series."
+     "Dada released on Thursday 24 December 2026. Day 1 ₹12.50 crore India net, Day 2 ₹5.30 crore, Day 3 ₹3.00 crore, Day 4 early estimate ₹2.60 crore — 4-day ₹23.40 crore net, ₹27.35 crore India gross, ₹35.85 crore worldwide gross (Sacnilk, Sun 27 Dec night; Day 4 may revise tomorrow morning)."
     ],
     [
      "What was the budget of Dada?",
@@ -1063,12 +1091,12 @@
     ]
    ],
    "liveEstimate": {
-    "label": "Day 4 live estimate — India net so far",
-    "value": "₹1.31 cr",
-    "asOf": "Sun 27 Dec 2026, 4:03 PM IST",
+    "label": "Day 4 early estimate — India net",
+    "value": "₹2.60 cr",
+    "asOf": "Sun 27 Dec 2026, night IST",
     "source": "Sacnilk",
-    "scope": "tracked-shows running estimate — shows reported so far only (1,125 shows)",
-    "note": "4-day ₹22.11 cr net / ₹25.90 cr gross incl. live; settled table through Day 3. WW ₹32.60 cr through Day 3 (26 Dec)."
+    "scope": "early estimate for the full day — India net",
+    "note": "4-day ₹23.40 cr India net, ₹27.35 cr India gross, overseas total ₹8.50 cr, worldwide gross ₹35.85 cr."
    }
   },
   {
@@ -1088,14 +1116,14 @@
    "ratio": 1.06,
    "homeL": "Worldwide",
    "home": "$287.1M",
-   "homeS": "Worldwide as of 25 Dec 2026 (stale) · North America Christmas Day $11.6M (Variety/TheWrap), 2nd weekend projection ~$36M",
+   "homeS": "Worldwide as of 25 Dec 2026 (stale) · North America 2nd weekend estimate $38M, NA cumulative ~$154M (Variety/reports, Sun 27 Dec — estimate, not final)",
    "extraL": "India net · 9 days settled (Sacnilk)",
    "extra": "₹38.79 cr",
    "extraS": "Sacnilk settled through Sat 26 Dec · Day 9 ₹3.35 cr (+47.6%) · India gross ₹45.87 cr",
-   "latest": "Day 10 tracked gross ₹1.45 cr so far, 1:04 PM IST (TrackTollywood, not final); Day 9 settled ₹3.35 cr net, 9-day ₹38.79 cr (Sacnilk); WW $287.1M as of 25 Dec (stale)",
-   "verdict": "Running · Day 10 tracked gross ₹1.45 cr so far (TrackTollywood, 1:04 PM IST, not final) · Day 9 settled ₹3.35 cr net, 9-day ₹38.79 cr (Sacnilk) · $287.1M WW as of 25 Dec (stale)",
+   "latest": "NA 2nd weekend estimate $38M, NA cumulative ~$154M (Variety/reports, Sun 27 Dec — estimate, not final); Day 9 settled ₹3.35 cr India net, 9-day ₹38.79 cr (Sacnilk); WW $287.1M as of 25 Dec (stale)",
+   "verdict": "Running · NA 2nd weekend estimate $38M, NA cumulative ~$154M (Variety/reports, 27 Dec, not final) · Day 9 settled ₹3.35 cr India net (Sacnilk) · $287.1M WW as of 25 Dec (stale)",
    "v": "run",
-   "note": "Worldwide stands at $287.1 million as of Friday 25 December 2026 — that as-of date applies and the total is stale until a newer one publishes. North America took $11.6 million on Christmas Day (Variety/TheWrap reports), with a second-weekend projection of ~$36 million, labelled a projection. In India, Day 9 (Sat 26 Dec) settled at ₹3.35 crore India net, up 47.6% on the previous day’s ₹2.27 crore, for a 9-day ₹38.79 crore net and ₹45.87 crore India gross (Sacnilk settled, Sun 27 Dec morning). The day-wise table below stays on Sacnilk through Tuesday 22 December (₹28.75 crore net incl. previews); the intervening days were published by other trackers and are not split or invented here. BOI24 counts previews as Day 1, so its day numbers run one ahead — the series are never mixed. The budget is still the problem: at about $270 million reported (some reports say $250 million) it needs several strong weeks, and Shah Rukh Khan’s King opened in India on Thursday 24 December.",
+   "note": "Worldwide stands at $287.1 million as of Friday 25 December 2026 — that as-of date applies and the total is stale until a newer one publishes. North America took $11.6 million on Christmas Day (Variety/TheWrap reports), with a second-weekend projection of ~$36 million, labelled a projection. In India, Day 9 (Sat 26 Dec) settled at ₹3.35 crore India net, up 47.6% on the previous day’s ₹2.27 crore, for a 9-day ₹38.79 crore net and ₹45.87 crore India gross (Sacnilk settled, Sun 27 Dec morning). The day-wise table below stays on Sacnilk through Tuesday 22 December (₹28.75 crore net incl. previews); the intervening days were published by other trackers and are not split or invented here. BOI24 counts previews as Day 1, so its day numbers run one ahead — the series are never mixed. The budget is still the problem: at about $270 million reported (some reports say $250 million) it needs several strong weeks, and Shah Rukh Khan’s King opened in India on Thursday 24 December. North America Christmas weekend: 2nd weekend estimate $38 million, NA cumulative ~$154 million (Variety/reports, Sun 27 Dec — weekend estimate, not final). Worldwide stays $287.1 million as of 25 December (stale/as-of).",
    "src": "The Week",
    "url": "http://www.theweek.in/news/entertainment/2026/12/21/dune-part-three-global-box-office-opening-weekend.html",
    "slug": "dune-part-three",
@@ -1107,7 +1135,7 @@
     "channel": "Warner Bros."
    },
    "reRelease": null,
-   "lastUpdated": "27 December 2026 (afternoon live update)",
+   "lastUpdated": "27 December 2026 (night early-estimate update)",
    "daily": {
     "start": "2026-12-18",
     "days": [
@@ -1622,19 +1650,19 @@
    "budget": "₹85 cr",
    "budgetS": "Trade estimate incl. P&A; not official",
    "ww": "₹178.97 cr",
-   "wwS": "Worldwide ₹178.97 cr through Day 23, 26 Dec; Day 24 live not yet in WW",
+   "wwS": "Worldwide ₹178.97 cr gross through Day 23, 26 Dec; Day 24 early estimate not yet in WW",
    "wwUSD": 19.9,
    "ratio": 2.11,
-   "homeL": "India net · 24 days incl. Day 24 live (Bolly Bourse)",
-   "home": "₹138.23 cr",
-   "homeS": "Bolly Bourse incl. Day 24 live ₹1.53 cr so far (3:03 PM IST, not final) · settled Day 23 total ₹136.70 cr",
-   "extraL": "Day 24 live · Sun 27 Dec (not final)",
-   "extra": "₹1.53 cr net so far",
-   "extraS": "Bolly Bourse live, 3:03 PM IST · total ₹138.23 cr incl. live · WW through Day 23",
-   "latest": "Day 24 live ₹1.53 cr net so far, total ₹138.23 cr incl. live (Bolly Bourse, 3:03 PM IST, not final); WW ₹178.97 cr through Day 23",
-   "verdict": "Success · Running · Day 24 live ₹1.53 cr net so far (Bolly Bourse, 3:03 PM IST, not final) · total ₹138.23 cr incl. live · ₹178.97 cr WW through Day 23",
+   "homeL": "India net · 24 days incl. Day 24 early estimate (Bolly Bourse)",
+   "home": "~₹139.64 cr",
+   "homeS": "Bolly Bourse incl. Day 24 early estimate ₹2.94 cr (10:03 PM IST Sun 27 Dec, may revise) · settled Day 23 total ₹136.70 cr on that series",
+   "extraL": "Day 24 early estimate · Sun 27 Dec night",
+   "extra": "₹2.94 cr net",
+   "extraS": "Bolly Bourse live board 10:03 PM IST · Bollywood Hungama ₹2.96 cr at 8:30 PM IST (separate) · total ~₹139.64 cr incl. estimate · WW through Day 23",
+   "latest": "Day 24 early estimate ₹2.94 cr India net, total ~₹139.64 cr incl. estimate (Bolly Bourse, 10:03 PM IST Sun 27 Dec, may revise tomorrow morning; Bollywood Hungama ₹2.96 cr at 8:30 PM IST); WW ₹178.97 cr gross through Day 23",
+   "verdict": "Success · Running · Day 24 early estimate ₹2.94 cr net (Bolly Bourse, 27 Dec night, may revise) · total ~₹139.64 cr incl. estimate · ₹178.97 cr WW through Day 23",
    "v": "good",
-   "note": "The Lavani musical drama is behaving like a word-of-mouth hit: a ₹6 crore opening, a second week nearly as big as the first, and ₹167.99 crore worldwide in 19 days (Sacnilk, through Tuesday 22 December — that worldwide total is as-of Day 19 and stale until a newer one is published). Day 21, Thursday 24 December, settled at ₹1.21 crore India net for a ₹131.61 crore India net total on Bolly Bourse's series; BOI24's separate series reads the day at ₹1.26 crore and the total at ₹129.64 crore. The table below stays on Sacnilk through Day 19 (₹127.90 crore net). The ₹85 crore budget is a trade estimate incl. P&A, not official. Christmas Day (Day 22) settled at ₹2.62 crore India nett, total ₹132.26 crore on BOI24's series (BOI24 final, Fri 25 Dec). Day 23 (Sat 26 Dec) settled at ₹2.72 crore India net for a total of ~₹132.88 crore on Bollywood Hungama’s series, up from Christmas Day’s ₹2.64 crore on that series. Bolly Bourse’s separate series reads Day 23 at ₹2.60 crore, total ₹136.70 crore. The table below stays on Sacnilk through Day 19, so neither Day 23 figure is folded into it. Day 24 live: ₹1.53 crore net so far, 3:03 PM IST (Bolly Bourse, not final), total ₹138.23 crore incl. live; worldwide ₹178.97 crore through Day 23.",
+   "note": "The Lavani musical drama is behaving like a word-of-mouth hit: a ₹6 crore opening, a second week nearly as big as the first, and ₹167.99 crore worldwide in 19 days (Sacnilk, through Tuesday 22 December — that worldwide total is as-of Day 19 and stale until a newer one is published). Day 21, Thursday 24 December, settled at ₹1.21 crore India net for a ₹131.61 crore India net total on Bolly Bourse's series; BOI24's separate series reads the day at ₹1.26 crore and the total at ₹129.64 crore. The table below stays on Sacnilk through Day 19 (₹127.90 crore net). The ₹85 crore budget is a trade estimate incl. P&A, not official. Christmas Day (Day 22) settled at ₹2.62 crore India nett, total ₹132.26 crore on BOI24's series (BOI24 final, Fri 25 Dec). Day 23 (Sat 26 Dec) settled at ₹2.72 crore India net for a total of ~₹132.88 crore on Bollywood Hungama’s series, up from Christmas Day’s ₹2.64 crore on that series. Bolly Bourse’s separate series reads Day 23 at ₹2.60 crore, total ₹136.70 crore. The table below stays on Sacnilk through Day 19, so neither Day 23 figure is folded into it. Day 24 early estimate (Sun 27 Dec night): ₹2.94 crore India net on the Bolly Bourse live board at 10:03 PM IST, total ~₹139.64 crore — may revise tomorrow morning; Bollywood Hungama read ₹2.96 crore at 8:30 PM IST on its separate series. Worldwide ₹178.97 crore gross through Day 23.",
    "src": "Koimoi",
    "url": "https://www.koimoi.com/box-office/eetha-box-office-day-17-surpasses-border-2-to-become-the-8th-most-profitable-bollywood-film-of-2026/",
    "slug": "eetha",
@@ -1646,7 +1674,7 @@
     "channel": "Maddock Films"
    },
    "reRelease": null,
-   "lastUpdated": "27 December 2026 (afternoon live update)",
+   "lastUpdated": "27 December 2026 (night early-estimate update)",
    "daily": {
     "start": "2026-12-04",
     "days": [
@@ -1674,16 +1702,16 @@
     "unit": "₹ cr",
     "source": "Sacnilk day-wise table",
     "sourceUrl": "https://thefilmy.in/eetha-box-office-collection-day-wise/",
-    "note": "India net collection (Sacnilk). Day 19, Tuesday 22 December, settled at ₹3.15 crore net (Sacnilk final; Bollywood Hungama ₹2.93 crore). Sacnilk's 19-day totals: ₹127.90 crore India net, ₹151.74 crore India gross, ₹16.25 crore overseas, ₹167.99 crore worldwide. Day 21 (Thu 24 Dec) settled at ₹1.21 crore India net on Bolly Bourse's series, total ₹131.61 crore — a different tracker, so it is not folded into this Sacnilk table; BOI24 reads Day 21 at ₹1.26 crore, total ₹129.64 crore. Day 22 (Fri 25 Dec) settled at ₹2.62 cr India nett on BOI24's series, total ₹132.26 cr — a different tracker, kept out of this table. Day 23 (Sat 26 Dec) settled at ₹2.72 crore on Bollywood Hungama's series (total ~₹132.88 crore) and ₹2.60 crore on Bolly Bourse's (total ₹136.70 crore) — different trackers, kept out of this Sacnilk table."
+    "note": "India net collection (Sacnilk). Day 19, Tuesday 22 December, settled at ₹3.15 crore net (Sacnilk final; Bollywood Hungama ₹2.93 crore). Sacnilk's 19-day totals: ₹127.90 crore India net, ₹151.74 crore India gross, ₹16.25 crore overseas, ₹167.99 crore worldwide. Day 21 (Thu 24 Dec) settled at ₹1.21 crore India net on Bolly Bourse's series, total ₹131.61 crore — a different tracker, so it is not folded into this Sacnilk table; BOI24 reads Day 21 at ₹1.26 crore, total ₹129.64 crore. Day 22 (Fri 25 Dec) settled at ₹2.62 cr India nett on BOI24's series, total ₹132.26 cr — a different tracker, kept out of this table. Day 23 (Sat 26 Dec) settled at ₹2.72 crore on Bollywood Hungama's series (total ~₹132.88 crore) and ₹2.60 crore on Bolly Bourse's (total ₹136.70 crore) — different trackers, kept out of this Sacnilk table. Day 24 early estimate ₹2.94 crore India net (Bolly Bourse live board 10:03 PM IST Sun 27 Dec, may revise tomorrow morning), total ~₹139.64 crore on that series — in the banner above, not this settled table."
    },
    "cardPoster": "eetha-card",
    "liveEstimate": {
-    "label": "Day 24 live estimate — India net so far",
-    "value": "₹1.53 cr",
-    "asOf": "Sun 27 Dec 2026, 3:03 PM IST",
+    "label": "Day 24 early estimate — India net",
+    "value": "₹2.94 cr",
+    "asOf": "Sun 27 Dec 2026, 10:03 PM IST",
     "source": "Bolly Bourse",
-    "scope": "live tracked figure so far — not a full-day final",
-    "note": "Total ₹138.23 cr (Bolly Bourse series) incl. live; settled Sacnilk table through Day 19. WW ₹178.97 cr through Day 23 (26 Dec)."
+    "scope": "early estimate for the full day — India net",
+    "note": "India net total ~₹139.64 cr incl. estimate (Bolly Bourse series); Bollywood Hungama read Day 24 at ₹2.96 cr at 8:30 PM IST — separate series. Settled Sacnilk table through Day 19. WW ₹178.97 cr gross through Day 23 (26 Dec)."
    },
    "wwLabel": "Worldwide · through Day 23 (26 Dec)",
    "glanceLabel": "Worldwide collection · through Day 23 (26 Dec)"
@@ -1810,13 +1838,13 @@
    "homeL": "India net · BOI24 series, 9 days settled",
    "home": "₹19.87 cr",
    "homeS": "BOI24 through Sat 26 Dec (Day 9 ₹2.17 cr) · Sacnilk table: ₹12.25 cr in 5 days",
-   "extraL": "Day 9 · Sat 26 Dec settled (BOI24)",
-   "extra": "₹2.17 cr",
-   "extraS": "BOI24 settled · 9-day ₹19.87 cr net · Bollywood Hungama Day 9 ₹1.74 cr (separate)",
-   "latest": "Day 9 settled ₹2.17 cr net, 9-day ₹19.87 cr (BOI24); Day 10 tracked gross ₹37.2 lakh so far, 12:39 PM IST (MovieMint, not final)",
-   "verdict": "Running · Promising · Day 9 settled ₹2.17 cr net, 9-day ₹19.87 cr (BOI24) · Day 10 tracked gross ₹37.2 lakh so far (MovieMint, 12:39 PM IST, not final)",
+   "extraL": "Day 10 early estimate · Sun 27 Dec night",
+   "extra": "₹2.00 cr net",
+   "extraS": "Bolly Bourse live board, Sun 27 Dec night (early estimate, may revise) · BOI24 settled 9-day ₹19.87 cr net unchanged",
+   "latest": "Day 10 early estimate ₹2.00 cr India net (Bolly Bourse live board, Sun 27 Dec night, may revise tomorrow morning); Day 9 settled ₹2.17 cr net, 9-day ₹19.87 cr (BOI24)",
+   "verdict": "Running · Promising · Day 10 early estimate ₹2.00 cr net (Bolly Bourse, 27 Dec night, may revise) · Day 9 settled ₹2.17 cr, 9-day ₹19.87 cr (BOI24)",
    "v": "run",
-   "note": "A zombie horror-comedy that opened small against two Hollywood tentpoles, climbed through the weekend and held ₹1.75 crore on Tuesday 22 December, Day 5 (Sacnilk via Filmibeat / Zoom) — the pattern small Tamil films need for a profitable second week. Day 7, Thursday 24 December, settled at ₹1.57 crore net / ₹1.81 crore gross on BOI24's final count, taking the BOI24 series total to ₹15.22 crore India net against a reported budget of about ₹10 crore. The settled day-wise table below stays on Sacnilk through Day 5 (₹12.25 crore net, ₹14.18 crore India gross) rather than mixing trackers; BOI24 had put Day 5 at ₹1.59 crore and worldwide at ₹14.92 crore including ₹1.25 crore overseas, which Sacnilk does not report separately. Christmas Day (Day 8) settled at ₹2.48 crore India nett, cumulative ₹17.70 crore on BOI24's series (BOI24 final, Fri 25 Dec). Day 9 settled at ₹2.17 crore net, 9-day ₹19.87 crore (BOI24; Bollywood Hungama Day 9 ₹1.74 crore, separate). Day 10 tracked gross ₹37.2 lakh so far, 12:39 PM IST (MovieMint, not final).",
+   "note": "A zombie horror-comedy that opened small against two Hollywood tentpoles, climbed through the weekend and held ₹1.75 crore on Tuesday 22 December, Day 5 (Sacnilk via Filmibeat / Zoom) — the pattern small Tamil films need for a profitable second week. Day 7, Thursday 24 December, settled at ₹1.57 crore net / ₹1.81 crore gross on BOI24's final count, taking the BOI24 series total to ₹15.22 crore India net against a reported budget of about ₹10 crore. The settled day-wise table below stays on Sacnilk through Day 5 (₹12.25 crore net, ₹14.18 crore India gross) rather than mixing trackers; BOI24 had put Day 5 at ₹1.59 crore and worldwide at ₹14.92 crore including ₹1.25 crore overseas, which Sacnilk does not report separately. Christmas Day (Day 8) settled at ₹2.48 crore India nett, cumulative ₹17.70 crore on BOI24's series (BOI24 final, Fri 25 Dec). Day 9 settled at ₹2.17 crore net, 9-day ₹19.87 crore (BOI24; Bollywood Hungama Day 9 ₹1.74 crore, separate). Day 10 early estimate (Sun 27 Dec night): ₹2.00 crore India net on the Bolly Bourse live board — may revise tomorrow morning.",
    "src": "Variety India",
    "url": "https://varietyindia.com/box-office-weekend-winners-avengers-doomsday-breaks-records-dune-part-three-and-eetha-add-to-the-collections/",
    "slug": "love-bite",
@@ -1828,7 +1856,7 @@
     "channel": "Think Music India"
    },
    "reRelease": null,
-   "lastUpdated": "27 December 2026 (afternoon live update)",
+   "lastUpdated": "27 December 2026 (night early-estimate update)",
    "daily": {
     "start": "2026-12-18",
     "days": [
@@ -1842,14 +1870,14 @@
     "unit": "₹ cr",
     "source": "Sacnilk day-wise series via Filmibeat / Zoom (23 December 2026)",
     "sourceUrl": "https://www.filmibeat.com/tamil/news/2026/love-bite-box-office-collection-monday-test-is-santhanam-film-set-to-become-biggest-career-grosser-541927.html",
-    "note": "India net collection (Sacnilk, revised day-wise series). Day 5, Tuesday 22 December: ₹1.75 crore (Sacnilk via Filmibeat / Zoom). Five-day totals: ₹12.25 crore India net and ₹14.18 crore India gross; Sacnilk does not report overseas separately. Day 7 (Thu 24 Dec) settled at ₹1.57 crore net / ₹1.81 crore gross on BOI24's final count, BOI24 total ₹15.22 crore net — a different tracker, kept out of this Sacnilk table. Day 8 (Fri 25 Dec) settled at ₹2.48 cr India nett on BOI24's series, total ₹17.70 cr — a different tracker, kept out of this table. Day 9 settled ₹2.17 crore net, 9-day ₹19.87 crore (BOI24, separate series). Day 10 tracked gross ₹37.2 lakh so far, 12:39 PM IST (MovieMint, not final)."
+    "note": "India net collection (Sacnilk, revised day-wise series). Day 5, Tuesday 22 December: ₹1.75 crore (Sacnilk via Filmibeat / Zoom). Five-day totals: ₹12.25 crore India net and ₹14.18 crore India gross; Sacnilk does not report overseas separately. Day 7 (Thu 24 Dec) settled at ₹1.57 crore net / ₹1.81 crore gross on BOI24's final count, BOI24 total ₹15.22 crore net — a different tracker, kept out of this Sacnilk table. Day 8 (Fri 25 Dec) settled at ₹2.48 cr India nett on BOI24's series, total ₹17.70 cr — a different tracker, kept out of this table. Day 9 settled ₹2.17 crore net, 9-day ₹19.87 crore (BOI24, separate series). Day 10 early estimate ₹2.00 crore India net (Bolly Bourse live board, Sun 27 Dec night, may revise tomorrow morning) — in the banner above, not this settled table."
    },
    "liveEstimate": {
-    "label": "Day 10 live estimate — tracked gross so far",
-    "value": "₹37.2 lakh gross",
-    "asOf": "Sun 27 Dec 2026, 12:39 PM IST",
-    "source": "MovieMint",
-    "scope": "tracked gross so far — not a full-day final, and gross, not net",
+    "label": "Day 10 early estimate — India net",
+    "value": "₹2.00 cr",
+    "asOf": "Sun 27 Dec 2026, night IST",
+    "source": "Bolly Bourse",
+    "scope": "early estimate for the full day — India net",
     "note": "Day 9 settled ₹2.17 cr net, 9-day ₹19.87 cr (BOI24); Bollywood Hungama Day 9 ₹1.74 cr — separate series. Settled Sacnilk table through Day 5."
    }
   },
