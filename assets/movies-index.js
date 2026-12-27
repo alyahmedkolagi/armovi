@@ -6,7 +6,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Tamil · Telugu · Shah Rukh Khan, Suhana Khan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹256.55 cr",
+  "ww": "₹257.75 cr",
   "href": "king-box-office-collection.html",
   "poster": "king"
  },
@@ -106,7 +106,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Jiiva, Rajisha Vijayan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹3.67 cr",
+  "ww": "₹4.26 cr",
   "href": "thagappan-box-office-collection.html",
   "poster": "thagappan"
  },
@@ -136,7 +136,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Shraddha Kapoor",
   "rel": "4 Dec 2026",
   "running": true,
-  "ww": "₹167.99 cr",
+  "ww": "₹178.97 cr",
   "href": "eetha-box-office-collection.html",
   "poster": "eetha"
  },
