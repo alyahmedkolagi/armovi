@@ -16,7 +16,7 @@ var ARMOVI_MOVIES = [
   "lang": "English · Marvel",
   "rel": "17 Dec 2026 (India)",
   "running": true,
-  "ww": "$1.253B",
+  "ww": "~$1.32B",
   "href": "avengers-doomsday-box-office-collection.html",
   "poster": "avengers-doomsday"
  },
@@ -26,7 +26,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Vishnu Vishal, Mamitha Baiju",
   "rel": "25 Dec 2026",
   "running": true,
-  "ww": "₹3.50 cr",
+  "ww": "₹9.27 cr",
   "href": "irandu-vaanam-box-office-collection.html",
   "poster": "irandu-vaanam"
  },
@@ -36,7 +36,7 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu · Kiran Abbavaram, Devika Bhatt",
   "rel": "25 Dec 2026",
   "running": true,
-  "ww": "₹7.45 cr",
+  "ww": "₹12.65 cr",
   "href": "reality-box-office-collection.html",
   "poster": "reality"
  },
@@ -61,12 +61,22 @@ var ARMOVI_MOVIES = [
   "poster": "werwulf"
  },
  {
+  "t": "Mr. Irrelevant",
+  "ind": "Hollywood",
+  "lang": "English · Paramount Pictures · David Corenswet, Michael Shannon",
+  "rel": "25 Dec 2026 (North America)",
+  "running": true,
+  "ww": "$4.43M",
+  "href": "mr-irrelevant-box-office-collection.html",
+  "poster": "mr-irrelevant"
+ },
+ {
   "t": "Athimanoharam",
   "ind": "South",
   "lang": "Malayalam · Mohanlal, Meera Jasmine",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹41.90 cr",
+  "ww": "₹58.50 cr",
   "href": "athimanoharam-box-office-collection.html",
   "poster": "athimanoharam"
  },
@@ -76,7 +86,7 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu · Nandamuri Balakrishna, Kajal Aggarwal",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹29.40 cr",
+  "ww": "₹32.60 cr",
   "href": "dada-box-office-collection.html",
   "poster": "dada"
  },
@@ -86,7 +96,7 @@ var ARMOVI_MOVIES = [
   "lang": "English · Warner Bros.",
   "rel": "18 Dec 2026",
   "running": true,
-  "ww": "$251.67M",
+  "ww": "$287.1M",
   "href": "dune-part-three-box-office-collection.html",
   "poster": "dune-part-three"
  },
@@ -96,7 +106,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Jiiva, Rajisha Vijayan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹2.46 cr",
+  "ww": "₹3.67 cr",
   "href": "thagappan-box-office-collection.html",
   "poster": "thagappan"
  },
@@ -106,7 +116,7 @@ var ARMOVI_MOVIES = [
   "lang": "Kannada · Dhananjaya, Reeshma Nanaiah",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹1.91 cr",
+  "ww": "₹2.89 cr",
   "href": "anna-from-mexico-box-office-collection.html",
   "poster": "anna-from-mexico"
  },
@@ -116,7 +126,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Prabhu Deva, Yogi Babu",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹0.94 cr",
+  "ww": "₹1.41 cr",
   "href": "moonwalk-box-office-collection.html",
   "poster": "moonwalk"
  },
