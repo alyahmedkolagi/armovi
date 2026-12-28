@@ -16,7 +16,7 @@ var ARMOVI_MOVIES = [
   "lang": "English · Marvel",
   "rel": "17 Dec 2026 (India)",
   "running": true,
-  "ww": "~$1.32B",
+  "ww": "~$1.545B",
   "href": "avengers-doomsday-box-office-collection.html",
   "poster": "avengers-doomsday"
  },
@@ -26,7 +26,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Vishnu Vishal, Mamitha Baiju",
   "rel": "25 Dec 2026",
   "running": true,
-  "ww": "₹9.27 cr",
+  "ww": "₹20.35 cr",
   "href": "irandu-vaanam-box-office-collection.html",
   "poster": "irandu-vaanam"
  },
@@ -36,7 +36,7 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu · Kiran Abbavaram, Devika Bhatt",
   "rel": "25 Dec 2026",
   "running": true,
-  "ww": "₹12.65 cr",
+  "ww": "₹21.10 cr",
   "href": "reality-box-office-collection.html",
   "poster": "reality"
  },
@@ -66,9 +66,29 @@ var ARMOVI_MOVIES = [
   "lang": "English · Paramount Pictures · David Corenswet, Michael Shannon",
   "rel": "25 Dec 2026 (North America)",
   "running": true,
-  "ww": "$9.4M",
+  "ww": "$9.5M",
   "href": "mr-irrelevant-box-office-collection.html",
   "poster": "mr-irrelevant"
+ },
+ {
+  "t": "The Angry Birds Movie 3",
+  "ind": "Hollywood",
+  "lang": "English · Paramount Pictures · Jason Sudeikis, Josh Gad, Rachel Bloom, Danny McBride",
+  "rel": "23 Dec 2026 (North America)",
+  "running": true,
+  "ww": "$26M",
+  "href": "the-angry-birds-movie-3-box-office-collection.html",
+  "poster": "the-angry-birds-movie-3"
+ },
+ {
+  "t": "The Debut",
+  "ind": "Hollywood",
+  "lang": "English · A24 · Julianne Moore, Paul Giamatti, Halle Bailey",
+  "rel": "11 Dec 2026 (limited) · wide 25 Dec",
+  "running": true,
+  "ww": "~$10.3M",
+  "href": "the-debut-box-office-collection.html",
+  "poster": "the-debut"
  },
  {
   "t": "Athimanoharam",
@@ -76,7 +96,7 @@ var ARMOVI_MOVIES = [
   "lang": "Malayalam · Mohanlal, Meera Jasmine",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹58.50 cr",
+  "ww": "₹73.65 cr",
   "href": "athimanoharam-box-office-collection.html",
   "poster": "athimanoharam"
  },
@@ -96,7 +116,7 @@ var ARMOVI_MOVIES = [
   "lang": "English · Warner Bros.",
   "rel": "18 Dec 2026",
   "running": true,
-  "ww": "$287.1M",
+  "ww": "$348M",
   "href": "dune-part-three-box-office-collection.html",
   "poster": "dune-part-three"
  },
@@ -106,7 +126,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Jiiva, Rajisha Vijayan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹4.26 cr",
+  "ww": "₹5.97 cr",
   "href": "thagappan-box-office-collection.html",
   "poster": "thagappan"
  },
@@ -116,7 +136,7 @@ var ARMOVI_MOVIES = [
   "lang": "Kannada · Dhananjaya, Reeshma Nanaiah",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹2.89 cr",
+  "ww": "₹3.89 cr",
   "href": "anna-from-mexico-box-office-collection.html",
   "poster": "anna-from-mexico"
  },
@@ -126,7 +146,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Prabhu Deva, Yogi Babu",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹1.41 cr",
+  "ww": "~₹1.80 cr",
   "href": "moonwalk-box-office-collection.html",
   "poster": "moonwalk"
  },
@@ -136,7 +156,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Shraddha Kapoor",
   "rel": "4 Dec 2026",
   "running": true,
-  "ww": "₹178.97 cr",
+  "ww": "₹186.55 cr",
   "href": "eetha-box-office-collection.html",
   "poster": "eetha"
  },
@@ -156,7 +176,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Santhanam",
   "rel": "18 Dec 2026",
   "running": true,
-  "ww": "₹14.18 cr",
+  "ww": "₹22.78 cr",
   "href": "love-bite-box-office-collection.html",
   "poster": "love-bite"
  },
