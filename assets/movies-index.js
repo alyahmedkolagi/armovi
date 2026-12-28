@@ -6,7 +6,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Tamil · Telugu · Shah Rukh Khan, Suhana Khan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹328.32 cr",
+  "ww": "₹352.73 cr",
   "href": "king-box-office-collection.html",
   "poster": "king"
  },
@@ -26,7 +26,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Vishnu Vishal, Mamitha Baiju",
   "rel": "25 Dec 2026",
   "running": true,
-  "ww": "₹23.26 cr",
+  "ww": "₹31.10 cr",
   "href": "irandu-vaanam-box-office-collection.html",
   "poster": "irandu-vaanam"
  },
@@ -36,7 +36,7 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu · Kiran Abbavaram, Devika Bhatt",
   "rel": "25 Dec 2026",
   "running": true,
-  "ww": "₹22.07 cr",
+  "ww": "₹24.60 cr",
   "href": "reality-box-office-collection.html",
   "poster": "reality"
  },
@@ -96,7 +96,7 @@ var ARMOVI_MOVIES = [
   "lang": "Malayalam · Mohanlal, Meera Jasmine",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹73.65 cr",
+  "ww": "₹78.30 cr",
   "href": "athimanoharam-box-office-collection.html",
   "poster": "athimanoharam"
  },
@@ -136,7 +136,7 @@ var ARMOVI_MOVIES = [
   "lang": "Kannada · Dhananjaya, Reeshma Nanaiah",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹3.89 cr",
+  "ww": "₹4.04 cr",
   "href": "anna-from-mexico-box-office-collection.html",
   "poster": "anna-from-mexico"
  },
@@ -176,7 +176,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Santhanam",
   "rel": "18 Dec 2026",
   "running": true,
-  "ww": "₹23.18 cr",
+  "ww": "₹23.71 cr",
   "href": "love-bite-box-office-collection.html",
   "poster": "love-bite"
  },
