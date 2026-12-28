@@ -6,7 +6,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Tamil · Telugu · Shah Rukh Khan, Suhana Khan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹326.82 cr",
+  "ww": "₹328.32 cr",
   "href": "king-box-office-collection.html",
   "poster": "king"
  },
@@ -26,7 +26,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Vishnu Vishal, Mamitha Baiju",
   "rel": "25 Dec 2026",
   "running": true,
-  "ww": "₹20.35 cr",
+  "ww": "₹23.26 cr",
   "href": "irandu-vaanam-box-office-collection.html",
   "poster": "irandu-vaanam"
  },
@@ -36,7 +36,7 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu · Kiran Abbavaram, Devika Bhatt",
   "rel": "25 Dec 2026",
   "running": true,
-  "ww": "₹21.10 cr",
+  "ww": "₹22.07 cr",
   "href": "reality-box-office-collection.html",
   "poster": "reality"
  },
@@ -116,7 +116,7 @@ var ARMOVI_MOVIES = [
   "lang": "English · Warner Bros.",
   "rel": "18 Dec 2026",
   "running": true,
-  "ww": "$348M",
+  "ww": "$348.8M",
   "href": "dune-part-three-box-office-collection.html",
   "poster": "dune-part-three"
  },
@@ -156,7 +156,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Shraddha Kapoor",
   "rel": "4 Dec 2026",
   "running": true,
-  "ww": "₹186.55 cr",
+  "ww": "₹182.90 cr",
   "href": "eetha-box-office-collection.html",
   "poster": "eetha"
  },
@@ -176,7 +176,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Santhanam",
   "rel": "18 Dec 2026",
   "running": true,
-  "ww": "₹22.78 cr",
+  "ww": "₹23.18 cr",
   "href": "love-bite-box-office-collection.html",
   "poster": "love-bite"
  },
