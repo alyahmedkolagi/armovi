@@ -6,7 +6,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Tamil · Telugu · Shah Rukh Khan, Suhana Khan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹352.73 cr",
+  "ww": "₹353.73 cr",
   "href": "king-box-office-collection.html",
   "poster": "king"
  },
@@ -26,7 +26,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Vishnu Vishal, Mamitha Baiju",
   "rel": "25 Dec 2026",
   "running": true,
-  "ww": "₹31.10 cr",
+  "ww": "₹31.20 cr",
   "href": "irandu-vaanam-box-office-collection.html",
   "poster": "irandu-vaanam"
  },
@@ -46,7 +46,7 @@ var ARMOVI_MOVIES = [
   "lang": "English · Sony Pictures · Dwayne Johnson, Kevin Hart, Jack Black",
   "rel": "25 Dec 2026 (North America)",
   "running": true,
-  "ww": "$114M",
+  "ww": "~$113.6M",
   "href": "jumanji-open-world-box-office-collection.html",
   "poster": "jumanji-open-world"
  },
@@ -56,7 +56,7 @@ var ARMOVI_MOVIES = [
   "lang": "English · Focus Features · Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe",
   "rel": "25 Dec 2026 (North America)",
   "running": true,
-  "ww": "$20M",
+  "ww": "$20.05M",
   "href": "werwulf-box-office-collection.html",
   "poster": "werwulf"
  },
@@ -136,7 +136,7 @@ var ARMOVI_MOVIES = [
   "lang": "Kannada · Dhananjaya, Reeshma Nanaiah",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹4.04 cr",
+  "ww": "₹4.59 cr",
   "href": "anna-from-mexico-box-office-collection.html",
   "poster": "anna-from-mexico"
  },
@@ -146,7 +146,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Prabhu Deva, Yogi Babu",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "~₹1.80 cr",
+  "ww": "₹1.96 cr",
   "href": "moonwalk-box-office-collection.html",
   "poster": "moonwalk"
  },
@@ -156,7 +156,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Shraddha Kapoor",
   "rel": "4 Dec 2026",
   "running": true,
-  "ww": "₹182.90 cr",
+  "ww": "₹184.55 cr",
   "href": "eetha-box-office-collection.html",
   "poster": "eetha"
  },
@@ -176,7 +176,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Santhanam",
   "rel": "18 Dec 2026",
   "running": true,
-  "ww": "₹23.71 cr",
+  "ww": "₹23.91 cr",
   "href": "love-bite-box-office-collection.html",
   "poster": "love-bite"
  },
