@@ -6,7 +6,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Tamil · Telugu · Shah Rukh Khan, Suhana Khan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹353.73 cr",
+  "ww": "₹357.73 cr",
   "href": "king-box-office-collection.html",
   "poster": "king"
  },
@@ -26,7 +26,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Vishnu Vishal, Mamitha Baiju",
   "rel": "25 Dec 2026",
   "running": true,
-  "ww": "₹31.20 cr",
+  "ww": "₹36.78 cr",
   "href": "irandu-vaanam-box-office-collection.html",
   "poster": "irandu-vaanam"
  },
@@ -36,7 +36,7 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu · Kiran Abbavaram, Devika Bhatt",
   "rel": "25 Dec 2026",
   "running": true,
-  "ww": "₹24.60 cr",
+  "ww": "₹25.87 cr",
   "href": "reality-box-office-collection.html",
   "poster": "reality"
  },
@@ -136,7 +136,7 @@ var ARMOVI_MOVIES = [
   "lang": "Kannada · Dhananjaya, Reeshma Nanaiah",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹4.59 cr",
+  "ww": "₹5.11 cr",
   "href": "anna-from-mexico-box-office-collection.html",
   "poster": "anna-from-mexico"
  },
@@ -146,7 +146,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Prabhu Deva, Yogi Babu",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹1.96 cr",
+  "ww": "₹2.07 cr",
   "href": "moonwalk-box-office-collection.html",
   "poster": "moonwalk"
  },
@@ -176,7 +176,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Santhanam",
   "rel": "18 Dec 2026",
   "running": true,
-  "ww": "₹23.91 cr",
+  "ww": "₹24.28 cr",
   "href": "love-bite-box-office-collection.html",
   "poster": "love-bite"
  },
