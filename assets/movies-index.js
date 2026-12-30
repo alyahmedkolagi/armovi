@@ -6,7 +6,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Tamil · Telugu · Shah Rukh Khan, Suhana Khan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹383.68 cr",
+  "ww": "₹400 cr+",
   "href": "king-box-office-collection.html",
   "poster": "king"
  },
@@ -126,7 +126,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Jiiva, Rajisha Vijayan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹5.97 cr",
+  "ww": "₹6.90 cr",
   "href": "thagappan-box-office-collection.html",
   "poster": "thagappan"
  },
@@ -136,7 +136,7 @@ var ARMOVI_MOVIES = [
   "lang": "Kannada · Dhananjaya, Reeshma Nanaiah",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹5.11 cr",
+  "ww": "₹5.58 cr",
   "href": "anna-from-mexico-box-office-collection.html",
   "poster": "anna-from-mexico"
  },
@@ -146,7 +146,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Prabhu Deva, Yogi Babu",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹2.07 cr",
+  "ww": "₹2.00 cr",
   "href": "moonwalk-box-office-collection.html",
   "poster": "moonwalk"
  },
@@ -176,7 +176,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Santhanam",
   "rel": "18 Dec 2026",
   "running": true,
-  "ww": "₹24.54 cr",
+  "ww": "₹25.17 cr",
   "href": "love-bite-box-office-collection.html",
   "poster": "love-bite"
  },
