@@ -6,7 +6,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Tamil · Telugu · Shah Rukh Khan, Suhana Khan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹357.73 cr",
+  "ww": "₹383.68 cr",
   "href": "king-box-office-collection.html",
   "poster": "king"
  },
@@ -16,7 +16,7 @@ var ARMOVI_MOVIES = [
   "lang": "English · Marvel",
   "rel": "17 Dec 2026 (India)",
   "running": true,
-  "ww": "~$1.545B",
+  "ww": "~$1.54–1.545B",
   "href": "avengers-doomsday-box-office-collection.html",
   "poster": "avengers-doomsday"
  },
@@ -26,7 +26,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Vishnu Vishal, Mamitha Baiju",
   "rel": "25 Dec 2026",
   "running": true,
-  "ww": "₹36.78 cr",
+  "ww": "₹54.00 cr",
   "href": "irandu-vaanam-box-office-collection.html",
   "poster": "irandu-vaanam"
  },
@@ -36,7 +36,7 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu · Kiran Abbavaram, Devika Bhatt",
   "rel": "25 Dec 2026",
   "running": true,
-  "ww": "₹25.87 cr",
+  "ww": "₹37.10 cr",
   "href": "reality-box-office-collection.html",
   "poster": "reality"
  },
@@ -96,7 +96,7 @@ var ARMOVI_MOVIES = [
   "lang": "Malayalam · Mohanlal, Meera Jasmine",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹78.30 cr",
+  "ww": "₹78.05–83.45 cr",
   "href": "athimanoharam-box-office-collection.html",
   "poster": "athimanoharam"
  },
@@ -106,7 +106,7 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu · Nandamuri Balakrishna, Kajal Aggarwal",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹35.85 cr",
+  "ww": "₹35.20–36.30 cr",
   "href": "dada-box-office-collection.html",
   "poster": "dada"
  },
@@ -156,7 +156,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Shraddha Kapoor",
   "rel": "4 Dec 2026",
   "running": true,
-  "ww": "₹184.55 cr",
+  "ww": "₹186.50 cr",
   "href": "eetha-box-office-collection.html",
   "poster": "eetha"
  },
@@ -176,7 +176,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Santhanam",
   "rel": "18 Dec 2026",
   "running": true,
-  "ww": "₹24.28 cr",
+  "ww": "₹24.54 cr",
   "href": "love-bite-box-office-collection.html",
   "poster": "love-bite"
  },
