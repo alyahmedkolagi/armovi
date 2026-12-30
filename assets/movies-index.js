@@ -6,7 +6,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Tamil · Telugu · Shah Rukh Khan, Suhana Khan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹400 cr+",
+  "ww": "₹410.53 cr",
   "href": "king-box-office-collection.html",
   "poster": "king"
  },
@@ -26,7 +26,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Vishnu Vishal, Mamitha Baiju",
   "rel": "25 Dec 2026",
   "running": true,
-  "ww": "₹54.00 cr",
+  "ww": "₹70.10 cr",
   "href": "irandu-vaanam-box-office-collection.html",
   "poster": "irandu-vaanam"
  },
@@ -36,7 +36,7 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu · Kiran Abbavaram, Devika Bhatt",
   "rel": "25 Dec 2026",
   "running": true,
-  "ww": "₹37.10 cr",
+  "ww": "₹40.60 cr",
   "href": "reality-box-office-collection.html",
   "poster": "reality"
  },
@@ -96,7 +96,7 @@ var ARMOVI_MOVIES = [
   "lang": "Malayalam · Mohanlal, Meera Jasmine",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹78.05–83.45 cr",
+  "ww": "₹87.78 cr",
   "href": "athimanoharam-box-office-collection.html",
   "poster": "athimanoharam"
  },
