@@ -6,7 +6,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Tamil · Telugu · Shah Rukh Khan, Suhana Khan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹410.53 cr",
+  "ww": "₹412.38 cr",
   "href": "king-box-office-collection.html",
   "poster": "king"
  },
