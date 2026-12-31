@@ -51,6 +51,16 @@ var ARMOVI_MOVIES = [
   "poster": "jumanji-open-world"
  },
  {
+  "t": "Kabali Re-Release",
+  "ind": "South",
+  "lang": "Tamil · Rajinikanth, Radhika Apte, Nassar, Dhansika · dir. Pa. Ranjith",
+  "rel": "31 Dec 2026 (re-release)",
+  "running": true,
+  "ww": "Awaiting final",
+  "href": "kabali-re-release-box-office-collection.html",
+  "poster": "kabali-re-release"
+ },
+ {
   "t": "Werwulf",
   "ind": "Hollywood",
   "lang": "English · Focus Features · Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe",
