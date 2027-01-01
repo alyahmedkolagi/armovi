@@ -6,7 +6,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Tamil · Telugu · Shah Rukh Khan, Suhana Khan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹432.50 cr",
+  "ww": "₹432.51 cr",
   "href": "king-box-office-collection.html",
   "poster": "king"
  },
@@ -36,7 +36,7 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu · Kiran Abbavaram, Devika Bhatt",
   "rel": "25 Dec 2026",
   "running": true,
-  "ww": "₹40.60 cr",
+  "ww": "₹43.36 cr",
   "href": "reality-box-office-collection.html",
   "poster": "reality"
  },
@@ -56,9 +56,49 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Rajinikanth, Radhika Apte, Nassar, Dhansika · dir. Pa. Ranjith",
   "rel": "31 Dec 2026 (re-release)",
   "running": true,
-  "ww": "Awaiting final",
+  "ww": "₹3.8 lakh",
   "href": "kabali-re-release-box-office-collection.html",
   "poster": "kabali-re-release"
+ },
+ {
+  "t": "Mysaa",
+  "ind": "South",
+  "lang": "Telugu · Hindi · Tamil · Kannada · Malayalam · Rashmika Mandanna",
+  "rel": "1 Jan 2027",
+  "running": true,
+  "ww": "₹2.06 cr net",
+  "href": "mysaa-box-office-collection.html",
+  "poster": "mysaa"
+ },
+ {
+  "t": "Father",
+  "ind": "South",
+  "lang": "Kannada · Darling Krishna, Prakash Raj · dir. Rajamohan",
+  "rel": "1 Jan 2027",
+  "running": true,
+  "ww": "₹0.18 cr net",
+  "href": "father-box-office-collection.html",
+  "poster": "father"
+ },
+ {
+  "t": "Bairavaa Re-Release",
+  "ind": "South",
+  "lang": "Tamil · Vijay, Keerthy Suresh · dir. Bharathan (2017 film)",
+  "rel": "1 Jan 2027 (re-release)",
+  "running": true,
+  "ww": "₹2.6 lakh",
+  "href": "bairavaa-re-release-box-office-collection.html",
+  "poster": "bairavaa-re-release"
+ },
+ {
+  "t": "Citizen Re-Release",
+  "ind": "South",
+  "lang": "Tamil · Ajith Kumar, Meena, Vasundhara Das · dir. Saravana Subbiah (2001 film)",
+  "rel": "1 Jan 2027 (re-release)",
+  "running": true,
+  "ww": "Day 1 pending",
+  "href": "citizen-re-release-box-office-collection.html",
+  "poster": "citizen-re-release"
  },
  {
   "t": "Werwulf",
@@ -106,7 +146,7 @@ var ARMOVI_MOVIES = [
   "lang": "Malayalam · Mohanlal, Meera Jasmine",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹87.78 cr",
+  "ww": "₹90.53 cr",
   "href": "athimanoharam-box-office-collection.html",
   "poster": "athimanoharam"
  },
@@ -116,7 +156,7 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu · Nandamuri Balakrishna, Kajal Aggarwal",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹35.20–36.30 cr",
+  "ww": "₹35.20 cr",
   "href": "dada-box-office-collection.html",
   "poster": "dada"
  },
@@ -126,7 +166,7 @@ var ARMOVI_MOVIES = [
   "lang": "English · Warner Bros.",
   "rel": "18 Dec 2026",
   "running": true,
-  "ww": "$348.8M",
+  "ww": "$405M",
   "href": "dune-part-three-box-office-collection.html",
   "poster": "dune-part-three"
  },
