@@ -6,7 +6,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Tamil · Telugu · Shah Rukh Khan, Suhana Khan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹432.51 cr",
+  "ww": "₹432.89 cr",
   "href": "king-box-office-collection.html",
   "poster": "king"
  },
@@ -16,7 +16,7 @@ var ARMOVI_MOVIES = [
   "lang": "English · Marvel",
   "rel": "17 Dec 2026 (India)",
   "running": true,
-  "ww": "~$1.54–1.545B",
+  "ww": "~$1.68B",
   "href": "avengers-doomsday-box-office-collection.html",
   "poster": "avengers-doomsday"
  },
@@ -26,7 +26,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Vishnu Vishal, Mamitha Baiju",
   "rel": "25 Dec 2026",
   "running": true,
-  "ww": "₹91.50 cr",
+  "ww": "₹100 cr+ crossed",
   "href": "irandu-vaanam-box-office-collection.html",
   "poster": "irandu-vaanam"
  },
@@ -66,7 +66,7 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu · Hindi · Tamil · Kannada · Malayalam · Rashmika Mandanna",
   "rel": "1 Jan 2027",
   "running": true,
-  "ww": "₹2.06 cr net",
+  "ww": "₹2.75 cr net",
   "href": "mysaa-box-office-collection.html",
   "poster": "mysaa"
  },
@@ -76,7 +76,7 @@ var ARMOVI_MOVIES = [
   "lang": "Kannada · Darling Krishna, Prakash Raj · dir. Rajamohan",
   "rel": "1 Jan 2027",
   "running": true,
-  "ww": "₹0.18 cr net",
+  "ww": "₹29.3 lakh net",
   "href": "father-box-office-collection.html",
   "poster": "father"
  },
@@ -86,7 +86,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Vijay, Keerthy Suresh · dir. Bharathan (2017 film)",
   "rel": "1 Jan 2027 (re-release)",
   "running": true,
-  "ww": "₹2.6 lakh",
+  "ww": "₹3.4 lakh",
   "href": "bairavaa-re-release-box-office-collection.html",
   "poster": "bairavaa-re-release"
  },
