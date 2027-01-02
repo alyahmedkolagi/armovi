@@ -6,7 +6,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Vishnu Vishal, Mamitha Baiju",
   "rel": "25 Dec 2026",
   "running": true,
-  "ww": "₹121.85 cr",
+  "ww": "₹139.10 cr",
   "href": "irandu-vaanam-box-office-collection.html",
   "poster": "irandu-vaanam"
  },
@@ -16,7 +16,7 @@ var ARMOVI_MOVIES = [
   "lang": "Hindi · Tamil · Telugu · Shah Rukh Khan, Suhana Khan",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹462.89 cr",
+  "ww": "₹463.19 cr",
   "href": "king-box-office-collection.html",
   "poster": "king"
  },
@@ -26,7 +26,7 @@ var ARMOVI_MOVIES = [
   "lang": "English · Marvel",
   "rel": "17 Dec 2026 (India)",
   "running": true,
-  "ww": "~$1.68B",
+  "ww": "~$1.71B",
   "href": "avengers-doomsday-box-office-collection.html",
   "poster": "avengers-doomsday"
  },
@@ -36,7 +36,7 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu · Kiran Abbavaram, Devika Bhatt",
   "rel": "25 Dec 2026",
   "running": true,
-  "ww": "₹43.36 cr",
+  "ww": "₹50.85 cr",
   "href": "reality-box-office-collection.html",
   "poster": "reality"
  },
@@ -56,7 +56,7 @@ var ARMOVI_MOVIES = [
   "lang": "Tamil · Rajinikanth, Radhika Apte, Nassar, Dhansika · dir. Pa. Ranjith",
   "rel": "31 Dec 2026 (re-release)",
   "running": true,
-  "ww": "₹3.8 lakh",
+  "ww": "₹5.5 lakh",
   "href": "kabali-re-release-box-office-collection.html",
   "poster": "kabali-re-release"
  },
@@ -66,7 +66,7 @@ var ARMOVI_MOVIES = [
   "lang": "Telugu · Hindi · Tamil · Kannada · Malayalam · Rashmika Mandanna",
   "rel": "1 Jan 2027",
   "running": true,
-  "ww": "₹3.75 cr net",
+  "ww": "₹4.50 cr gross",
   "href": "mysaa-box-office-collection.html",
   "poster": "mysaa"
  },
@@ -76,7 +76,7 @@ var ARMOVI_MOVIES = [
   "lang": "Kannada · Darling Krishna, Prakash Raj · dir. Rajamohan",
   "rel": "1 Jan 2027",
   "running": true,
-  "ww": "₹36.4 lakh net",
+  "ww": "₹0.54 cr gross",
   "href": "father-box-office-collection.html",
   "poster": "father"
  },
@@ -86,7 +86,7 @@ var ARMOVI_MOVIES = [
   "lang": "Marathi · Siddharth Chandekar, Amey Wagh · dir. Hemant Dhome",
   "rel": "1 Jan 2027",
   "running": true,
-  "ww": "₹2.23 cr net",
+  "ww": "₹2.75 cr gross",
   "href": "jhimma-3-box-office-collection.html",
   "poster": "jhimma-3"
  },
@@ -156,7 +156,7 @@ var ARMOVI_MOVIES = [
   "lang": "Malayalam · Mohanlal, Meera Jasmine",
   "rel": "24 Dec 2026",
   "running": true,
-  "ww": "₹90.53 cr",
+  "ww": "₹93.08 cr",
   "href": "athimanoharam-box-office-collection.html",
   "poster": "athimanoharam"
  },
